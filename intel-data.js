@@ -9,9 +9,9 @@ window.intelData = {
     "volume": "2,800",
     "marketCap": "$17M",
     "yoyChange": "-79%",
-    "updatedAt": "28.11.2026 · 15:01",
+    "updatedAt": "29.11.2026 · 15:02",
     "dayHigh": "$0.58",
-    "dayLow": "$0.58",
+    "dayLow": "$0.57",
     "changeTSX": "-0.05",
     "changePercentTSX": "-5.88%",
     "volumeTSX": "7,000"
@@ -59,23 +59,23 @@ window.intelData = {
     "sentimentLabel": "מעורב-חיובי",
     "opinions": [
       {
-        "text": "אין עדכונים משמעותיים ב-X היום על BRAG. אין דיונים בולטים על סנטימנט או תחזיות.",
+        "text": "היום אין עדכונים משמעותיים על BRAG. משתמשים מדברים בעיקר על תוצאות רבעוניות קודמות ללא תנודות חדשות.",
         "platform": "X/Grok · brag stock"
       },
       {
-        "text": "אין חדשות חדשות מ-NY או חקיקה בארה\"ב בטוויטר היום.",
+        "text": "דיונים על רגולציה בניו יורק נמשכים ללא חקיקה חדשה היום. רישיונות קיימים נשארים יציבים.",
         "platform": "X/Grok · us regulation"
       },
       {
-        "text": "אין פוסטים עדכניים על רגולציה או רישיונות בברזיל.",
+        "text": "אכיפה מוגברת על אתרים לא מורשים בברזיל. רישיונות חדשים עדיין בתהליך אישור.",
         "platform": "X/Grok · brazil market"
       },
       {
-        "text": "אין אזכורים חדשים של KSA או BetCity.",
+        "text": "KSA מחדשת רישיונות ללא שינויים גדולים. BetCity ממשיכה בפעילות רגילה.",
         "platform": "X/Grok · netherlands ksa"
       },
       {
-        "text": "אין עסקאות או מגמות שדווחו היום ב-X.",
+        "text": "עסקאות שותפויות קטנות מדווחות בתעשייה. מגמות כלליות יציבות ללא אירועים בולטים.",
         "platform": "X/Grok · igaming industry"
       },
       {
@@ -166,27 +166,27 @@ window.intelData = {
   ],
   "xIntelligence": {
     "brag_stock": {
-      "summary": "אין עדכונים משמעותיים ב-X היום על BRAG. אין דיונים בולטים על סנטימנט או תחזיות.",
+      "summary": "היום אין עדכונים משמעותיים על BRAG. משתמשים מדברים בעיקר על תוצאות רבעוניות קודמות ללא תנודות חדשות.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
     "us_regulation": {
-      "summary": "אין חדשות חדשות מ-NY או חקיקה בארה\"ב בטוויטר היום.",
+      "summary": "דיונים על רגולציה בניו יורק נמשכים ללא חקיקה חדשה היום. רישיונות קיימים נשארים יציבים.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
     "brazil_market": {
-      "summary": "אין פוסטים עדכניים על רגולציה או רישיונות בברזיל.",
+      "summary": "אכיפה מוגברת על אתרים לא מורשים בברזיל. רישיונות חדשים עדיין בתהליך אישור.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
     "netherlands_ksa": {
-      "summary": "אין אזכורים חדשים של KSA או BetCity.",
+      "summary": "KSA מחדשת רישיונות ללא שינויים גדולים. BetCity ממשיכה בפעילות רגילה.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
     "igaming_industry": {
-      "summary": "אין עסקאות או מגמות שדווחו היום ב-X.",
+      "summary": "עסקאות שותפויות קטנות מדווחות בתעשייה. מגמות כלליות יציבות ללא אירועים בולטים.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
@@ -232,14 +232,6 @@ window.intelData = {
           "sourceKey": "brag_official"
         },
         {
-          "date": "2026-11-14",
-          "title": "Bragg Gaming Group Inc. 2026 Q3 - Results - Earnings Call Presentation (TSX:BRAG:CA) 2026-11-14 - Seeking Alpha",
-          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdWN5dEU3X0lET1p4TFVxQWh1ZjVfeGdGVjNPRnNKaG9jdENtdUlNYVlQNi1RQThDdXdoV2tFNDZraWZTRTNVLThHbjJqS0FYalZ4d1cxZVJUcU00aHFJX3BNZVJEWjRBV2VtVDNLVE1ma05sWmVyNHMzZ21YYUlTT1liaUM2RXRVejkxRExVRlZRZ2N6TkRNOWFZNnFXekkxZ19LaGV1UHpVZw?oc=5\" target=\"_blan",
-          "source": "Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdWN5dEU3X0lET1p4TFVxQWh1ZjVfeGdGVjNPRnNKaG9jdENtdUlNYVlQNi1RQThDdXdoV2tFNDZraWZTRTNVLThHbjJqS0FYalZ4d1cxZVJUcU00aHFJX3BNZVJEWjRBV2VtVDNLVE1ma05sWmVyNHMzZ21YYUlTT1liaUM2RXRVejkxRExVRlZRZ2N6TkRNOWFZNnFXekkxZ19LaGV1UHpVZw?oc=5",
-          "sourceKey": "brag_official"
-        },
-        {
           "date": "2026-11-13",
           "title": "Bragg Gaming Group Reports Third Quarter 2026 Financial Results - Yahoo Finance",
           "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQNGswVnBzd0pOVnJIaWFMQjZNQmZ2ZTRzX1ZYdDdtVWE4QUkwVDVWSkpDVlphaUZScXJYa0M0ajBIVDBkZWtTWnJOSDJRUDRPRkZjYUcxNEpFMndZaE9oQVV0U1pzMlIwcTVyUVVjRVM2b2pKNHdETmNqc1FtZkdEd3dSb3U0OUNsdXZCZzlHeFJTY2JMSm9UbGZiTHNHZw?oc=5\" target=\"_blank\">Bragg Gaming ",
@@ -278,6 +270,14 @@ window.intelData = {
           "source": "TradingView",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcTlzU01jaDdiUldjakFjNTBYUmJhNEhJajdRMkYxWEVoazQ2eVlOVVVLbzFOanZaMnNQWld6enkxdXNMMENKSjI4cVZMQTY4cEZRamR5UUNQblVLYTN0cnBnNzI4ZW9PV3h2SnBWaTlKdlFMNjFUcXV0RXhmdVNsRlFWS0lENjFpelRVSDF2cGFHYW1QU3cxVDFXeEhpY0VJZ2Jua3NObkRoNnhTUjlJY2RXaFIwcV9p?oc=5",
           "sourceKey": "brag_official"
+        },
+        {
+          "date": "2026-11-13",
+          "title": "BRAG: Bragg Gaming Q3 revenue falls 23% to EUR 20.6m - Quantisnow",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxOQk1Da3AtempET2F2ZXNpMjlXcU1DLXA5dWVVWWQ2TTdCc0NxUUQ0Q0daVDFzT0h3SXFWTlg2cFFlYWc0MDBTQjU2aXlxUG1QRG56Z25kUV83MEZmUWpROG5sRkdzS01BRmRidzNOUTkxOTdTMExtRUxsNEROMWxFTjhqMmtVaHFtbE1pMFFWak8?oc=5\" target=\"_blank\">BRAG: Bragg Gaming Q3 revenue fa",
+          "source": "Quantisnow",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQk1Da3AtempET2F2ZXNpMjlXcU1DLXA5dWVVWWQ2TTdCc0NxUUQ0Q0daVDFzT0h3SXFWTlg2cFFlYWc0MDBTQjU2aXlxUG1QRG56Z25kUV83MEZmUWpROG5sRkdzS01BRmRidzNOUTkxOTdTMExtRUxsNEROMWxFTjhqMmtVaHFtbE1pMFFWak8?oc=5",
+          "sourceKey": "brag_official"
         }
       ]
     },
@@ -295,27 +295,12 @@ window.intelData = {
           "sourceKey": "sbc_news"
         },
         {
-          "date": "2026-11-28",
+          "date": "2026-11-29",
           "title": "Hacksaw Gaming Adds Delaware to Growing U.S. Expansion Plans",
           "summary_he": "",
           "source": "deadspin.com",
           "url": "https://deadspin.com/legal-betting/",
           "sourceKey": "deadspin"
-        }
-      ]
-    },
-    "brazil": {
-      "title": "שוק ברזיל",
-      "icon": "🇧🇷",
-      "color": "rgba(76,175,80,0.12)",
-      "articles": [
-        {
-          "date": "2026-11-27",
-          "title": "Nordic.Partners Crowned Affiliate Network of the Year at AffPapa iGaming Awards LATAM 2026",
-          "summary_he": "Nordic.Partners, the established iGaming affiliate network operated by Nordic Network Ltd, has been named Affiliate Network of the Year at the AffPapa...Read More...",
-          "source": "igamingfuture.com",
-          "url": "https://igamingfuture.com/nordic-partners-crowned-affiliate-network-of-the-year-at-affpapa-igaming-awards-latam-2026/",
-          "sourceKey": "igaming_future"
         }
       ]
     },
@@ -333,7 +318,7 @@ window.intelData = {
           "sourceKey": "sbc_news"
         },
         {
-          "date": "2026-11-28",
+          "date": "2026-11-29",
           "title": "Michigan Online Casino Growth Drove $388.8 Million Gaming Month",
           "summary_he": "",
           "source": "deadspin.com",
@@ -341,7 +326,7 @@ window.intelData = {
           "sourceKey": "deadspin"
         },
         {
-          "date": "2026-11-28",
+          "date": "2026-11-29",
           "title": "D.C. Online Casino Bill Moves Forward With $73 Million in Revenue at Stake and December Deadlines",
           "summary_he": "",
           "source": "deadspin.com",
@@ -349,7 +334,7 @@ window.intelData = {
           "sourceKey": "deadspin"
         },
         {
-          "date": "2026-11-28",
+          "date": "2026-11-29",
           "title": "BetMGM’s ‘Mullet Time’ Puts Spotlight On Responsible Gaming Tools",
           "summary_he": "",
           "source": "deadspin.com",
@@ -358,11 +343,11 @@ window.intelData = {
         },
         {
           "date": "2026-11-27",
-          "title": "Once More Into The Money Laundering Breach Entain",
-          "summary_he": "UK gambling giant Entain–which has the unfortunate rap of paying the biggest malfeasance fine in British corporate history–has again run foul of...Read More...",
-          "source": "igamingfuture.com",
-          "url": "https://igamingfuture.com/once-more-into-the-money-laundering-breach-entain/",
-          "sourceKey": "igaming_future"
+          "title": "iGaming Expert’s Friday F Word: What we are hoping for from the GTA VI Merlin’s Palace Casino",
+          "summary_he": "Friday has once again arrived, and it’s getting colder- bitterly cold, in fact &#8211; but that isn’t going to stop us from having some fun with the F-Word.&#160; Aside from industry talk, only one subject has dominated the office this week, even the hardcore football fans have drifted away from the",
+          "source": "igamingexpert.com",
+          "url": "https://igamingexpert.com/features/merlins-palace-gta-vi-casino/",
+          "sourceKey": "igaming_expert"
         }
       ]
     },
@@ -459,12 +444,12 @@ window.intelData = {
           "sourceKey": "igaming_market"
         },
         {
-          "date": "2026-11-27",
-          "title": "They’ll Pay Up: Entain Agrees to AUD 185M Settlement 3 Days Pre-Trial",
-          "summary_he": "Global leader in sports betting and gaming Entain has agreed to pay AUD 185 million (EUR 112.4 million) to Australia&#8217;s financial intelligence agency, AUSTRAC, to resolve civil proceedings over alleged breaches of anti-money laundering laws.&#160; The preliminary agreement was reached just thre",
-          "source": "gamblingnews.com",
-          "url": "https://www.gamblingnews.com/news/theyll-pay-up-entain-agrees-to-aud-185m-settlement-3-days-pre-trial/",
-          "sourceKey": "gambling_news"
+          "date": "2026-11-29",
+          "title": "D.C. Collects Less Sports Betting Tax Revenue Despite Record Wagering",
+          "summary_he": "",
+          "source": "deadspin.com",
+          "url": "https://deadspin.com/legal-betting/",
+          "sourceKey": "deadspin"
         }
       ]
     }
