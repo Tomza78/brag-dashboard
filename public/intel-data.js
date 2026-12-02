@@ -1,57 +1,57 @@
 window.intelData = {
   "stock": {
-    "price": "0.63",
-    "change": "+0.06",
-    "changePercent": "+10.90%",
+    "price": "0.62",
+    "change": "+0.05",
+    "changePercent": "+9.14%",
     "priceTSX": "0.90",
     "high52w": "$2.74",
     "low52w": "$0.52",
-    "volume": "5,523",
+    "volume": "44,645",
     "marketCap": "$19M",
     "yoyChange": "-77%",
-    "updatedAt": "30.11.2026 · 18:22",
+    "updatedAt": "2.12.2026 · 01:12",
     "dayHigh": "$0.65",
     "dayLow": "$0.61",
-    "changeTSX": "+0.10",
-    "changePercentTSX": "+12.50%",
-    "volumeTSX": "15,948"
+    "changeTSX": "+0.00",
+    "changePercentTSX": "+0.00%",
+    "volumeTSX": "4,501"
   },
   "chartData": {
     "priceLabels": [
-      "20/11",
       "23/11",
       "24/11",
       "25/11",
       "26/11",
       "27/11",
-      "30/11"
+      "30/11",
+      "01/12"
     ],
     "priceValues": [
-      0.8,
       0.79,
       0.8,
       0.85,
       0.85,
       0.8,
+      0.9,
       0.9
     ],
     "volumeLabels": [
-      "20/11",
       "23/11",
       "24/11",
       "25/11",
       "26/11",
       "27/11",
-      "30/11"
+      "30/11",
+      "01/12"
     ],
     "volumeValues": [
-      92,
       22,
       8,
       10,
       0,
       7,
-      16
+      34,
+      5
     ]
   },
   "socialMedia": {
@@ -59,23 +59,23 @@ window.intelData = {
     "sentimentLabel": "מעורב-חיובי",
     "opinions": [
       {
-        "text": "אין מידע עדכני מהיום ב-X על BRAG.",
+        "text": "אין עדכונים משמעותיים על מניית BRAG היום ב-X.",
         "platform": "X/Grok · brag stock"
       },
       {
-        "text": "אין חדשות חדשות מניו יורק או רגולציה בארה\"ב.",
+        "text": "דיונים מוגבלים על רגולציה בניו יורק; אין חקיקה חדשה.",
         "platform": "X/Grok · us regulation"
       },
       {
-        "text": "אין עדכונים על רגולציה או רישיונות בברזיל.",
+        "text": "אין דיווחים חדשים על רישיונות או אכיפה בברזיל.",
         "platform": "X/Grok · brazil market"
       },
       {
-        "text": "אין דיונים על KSA או BetCity.",
+        "text": "אין חידושי רישיונות או אכיפה מדווחים בהולנד.",
         "platform": "X/Grok · netherlands ksa"
       },
       {
-        "text": "אין עסקאות או מגמות חדשות.",
+        "text": "אין עסקאות או מגמות בולטות בתעשייה היום.",
         "platform": "X/Grok · igaming industry"
       },
       {
@@ -166,27 +166,27 @@ window.intelData = {
   ],
   "xIntelligence": {
     "brag_stock": {
-      "summary": "אין מידע עדכני מהיום ב-X על BRAG.",
+      "summary": "אין עדכונים משמעותיים על מניית BRAG היום ב-X.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
     "us_regulation": {
-      "summary": "אין חדשות חדשות מניו יורק או רגולציה בארה\"ב.",
+      "summary": "דיונים מוגבלים על רגולציה בניו יורק; אין חקיקה חדשה.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
     "brazil_market": {
-      "summary": "אין עדכונים על רגולציה או רישיונות בברזיל.",
+      "summary": "אין דיווחים חדשים על רישיונות או אכיפה בברזיל.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
     "netherlands_ksa": {
-      "summary": "אין דיונים על KSA או BetCity.",
+      "summary": "אין חידושי רישיונות או אכיפה מדווחים בהולנד.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
     "igaming_industry": {
-      "summary": "אין עסקאות או מגמות חדשות.",
+      "summary": "אין עסקאות או מגמות בולטות בתעשייה היום.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
@@ -200,43 +200,83 @@ window.intelData = {
       "color": "rgba(255,214,0,0.15)",
       "articles": [
         {
+          "date": "2026-11-29",
+          "title": "Bragg Gaming Group Inc. (CA1048333068.SG) Seasonal returns chart - Yahoo Finance UK",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9TQktQVDYwbFBrcUF4WUVLU2pwbS1WVGVFSUFKbEpHRVllTjhRMWxvZGVhOUFPUzJCRlJfMXpmaXFDY2ltUk5NdTNVT3hDVWV6RlFQeTV2WUp6NW81YzN1R2IwOTB1N3dBeFh0U0NRZUE?oc=5\" target=\"_blank\">Bragg Gaming Group Inc. (CA1048333068.SG) Seasonal returns chart</a>&nbsp;&n",
+          "source": "Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TQktQVDYwbFBrcUF4WUVLU2pwbS1WVGVFSUFKbEpHRVllTjhRMWxvZGVhOUFPUzJCRlJfMXpmaXFDY2ltUk5NdTNVT3hDVWV6RlFQeTV2WUp6NW81YzN1R2IwOTB1N3dBeFh0U0NRZUE?oc=5",
+          "sourceKey": "brag_official"
+        },
+        {
+          "date": "2026-11-17",
+          "title": "Bragg Gaming reports 23% revenue decline to €20.6M - AffPapa",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1WZmRNdndfZF8xRER0ZHY0UlhCOFVSR1JiWVRZbi0ybXlSLXRFM3hsZGlza1hHT2tWMy1Sdkx4Rkt0Qy1VS0dCVnFZRm01TlIyZGd4Z2JrT3l0R3FfQXRGTElMZ3oyUjFSNkc2RjNNdGU?oc=5\" target=\"_blank\">Bragg Gaming reports 23% revenue decline to €20.6M</a>&nbsp;&nbsp;<font colo",
+          "source": "AffPapa",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WZmRNdndfZF8xRER0ZHY0UlhCOFVSR1JiWVRZbi0ybXlSLXRFM3hsZGlza1hHT2tWMy1Sdkx4Rkt0Qy1VS0dCVnFZRm01TlIyZGd4Z2JrT3l0R3FfQXRGTElMZ3oyUjFSNkc2RjNNdGU?oc=5",
+          "sourceKey": "brag_official"
+        },
+        {
           "date": "2026-11-16",
-          "title": "Bragg Gaming: 3 Key Takeaways for Long-Term Investors - Yahoo Finance",
-          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQUmlkWW8yVnFPTS1sN1ZWb2U4X1lpWkc3NmdQd0piMlpHcXl2dzJHM2RFWDhWMGlpRnNoTVV2bXMyU0IzRXcwYjF0cTYyN19LcnhsV0VYdndmaUt3TmpQYzR5LXlibzliYWhRVmNSc3ZHRnBYTTA0aGhNN1ZPS1JzN2h2N3RSNUt6UXlKS1RiRmVEWng4UXVXTw?oc=5\" target=\"_blank\">Bragg Gaming: 3 Key T",
-          "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUmlkWW8yVnFPTS1sN1ZWb2U4X1lpWkc3NmdQd0piMlpHcXl2dzJHM2RFWDhWMGlpRnNoTVV2bXMyU0IzRXcwYjF0cTYyN19LcnhsV0VYdndmaUt3TmpQYzR5LXlibzliYWhRVmNSc3ZHRnBYTTA0aGhNN1ZPS1JzN2h2N3RSNUt6UXlKS1RiRmVEWng4UXVXTw?oc=5",
+          "title": "Bragg Gaming revenue falls 23% in third quarter as Brazilian and Dutch businesses shrink - CDC Gaming",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQYmMtczMtVF95cWxUS0hjcVB4bFp3WWJLcnppSnduSDFka1VFemMwMVdzcHdHRmNRMTZJNFh4U1NwLXU4dDF1VlcwS2hkaWxvRnhBY0o0MUJjZTRSNGNCV1hFZmYzdzdBQldOa2Fhb2ppQXVXTFU0OGhWbTJfMlcya1l3RGdNdEsxUzhBOG1FQzRjTFRTLXJfVjhfcUphcFp3SkUyTzNTNWFNa2FtT2ZUZS1kV2NRYXM?oc",
+          "source": "CDC Gaming",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYmMtczMtVF95cWxUS0hjcVB4bFp3WWJLcnppSnduSDFka1VFemMwMVdzcHdHRmNRMTZJNFh4U1NwLXU4dDF1VlcwS2hkaWxvRnhBY0o0MUJjZTRSNGNCV1hFZmYzdzdBQldOa2Fhb2ppQXVXTFU0OGhWbTJfMlcya1l3RGdNdEsxUzhBOG1FQzRjTFRTLXJfVjhfcUphcFp3SkUyTzNTNWFNa2FtT2ZUZS1kV2NRYXM?oc=5",
+          "sourceKey": "brag_official"
+        },
+        {
+          "date": "2026-11-15",
+          "title": "Bragg Gaming Q3 Revenue Drops 23% Amid Restructuring, Mounting Losses - Casino.org",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE5yeHJwa3RJX01La0dBUlM0OHg5ekpUODVkR0xNamdEUHhBaUdOTENJVHZDMXFsYTdKX2R3T3BMUTFMVWNhZlhXX2V5dXRkaWIwRmJwT3hIRF91Nm9zY0FGZUdXNUdOODJoWWFBeGk3NG9fUG90VUs2b3RVcw?oc=5\" target=\"_blank\">Bragg Gaming Q3 Revenue Drops 23% Amid Restructuring, Mountin",
+          "source": "Casino.org",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5yeHJwa3RJX01La0dBUlM0OHg5ekpUODVkR0xNamdEUHhBaUdOTENJVHZDMXFsYTdKX2R3T3BMUTFMVWNhZlhXX2V5dXRkaWIwRmJwT3hIRF91Nm9zY0FGZUdXNUdOODJoWWFBeGk3NG9fUG90VUs2b3RVcw?oc=5",
           "sourceKey": "brag_official"
         },
         {
           "date": "2026-11-13",
-          "title": "Bragg Gaming Group Reports Third Quarter 2026 Financial Results - Yahoo Finance",
-          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQNGswVnBzd0pOVnJIaWFMQjZNQmZ2ZTRzX1ZYdDdtVWE4QUkwVDVWSkpDVlphaUZScXJYa0M0ajBIVDBkZWtTWnJOSDJRUDRPRkZjYUcxNEpFMndZaE9oQVV0U1pzMlIwcTVyUVVjRVM2b2pKNHdETmNqc1FtZkdEd3dSb3U0OUNsdXZCZzlHeFJTY2JMSm9UbGZiTHNHZw?oc=5\" target=\"_blank\">Bragg Gaming ",
-          "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNGswVnBzd0pOVnJIaWFMQjZNQmZ2ZTRzX1ZYdDdtVWE4QUkwVDVWSkpDVlphaUZScXJYa0M0ajBIVDBkZWtTWnJOSDJRUDRPRkZjYUcxNEpFMndZaE9oQVV0U1pzMlIwcTVyUVVjRVM2b2pKNHdETmNqc1FtZkdEd3dSb3U0OUNsdXZCZzlHeFJTY2JMSm9UbGZiTHNHZw?oc=5",
+          "title": "Bragg Gaming Group (BRAG) Q3 2026 Earnings Call Transcript - The Motley Fool",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPTE5XNmJLSm5RR2I5WUlCOW5NZUdSVVV0N1NOWXozcG5LNGd1MEtOTEVuOGo5LUd0RHhPeldaZEg3aTBuRzFWa2xjWnM2aWlPZVR0RXVtN2NiYXl0TzlFS0N5QXFlNzA3a3Y4UWF6aEJZSUtBYzhYVUhybGVEY2JOZjNlcThFY18xQWE1UjZUUEJFaWxfQnRSTkVCUUNMT2I1SjVtRk5FX2pwWTl0ZWFWWl9Oa2xWZw?oc=",
+          "source": "The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTE5XNmJLSm5RR2I5WUlCOW5NZUdSVVV0N1NOWXozcG5LNGd1MEtOTEVuOGo5LUd0RHhPeldaZEg3aTBuRzFWa2xjWnM2aWlPZVR0RXVtN2NiYXl0TzlFS0N5QXFlNzA3a3Y4UWF6aEJZSUtBYzhYVUhybGVEY2JOZjNlcThFY18xQWE1UjZUUEJFaWxfQnRSTkVCUUNMT2I1SjVtRk5FX2pwWTl0ZWFWWl9Oa2xWZw?oc=5",
           "sourceKey": "brag_official"
         },
         {
-          "date": "2026-11-10",
-          "title": "Bragg Gaming CEO Exits Ahead of Q3 Earnings - Casino.org",
-          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE1LYUdDUGhsMHBZV1A1M3ZtOENTUHV5Z0R4ZFN2Z28xT29zWnRmSHlkeFZIUE52SkY5UlZ2UDkzWnJtakg2bGNDa1Z6VHhSVG1FYk1ReFJISjlyTEZrZlNXR0hWV0FobE5NYmR4QTM0SQ?oc=5\" target=\"_blank\">Bragg Gaming CEO Exits Ahead of Q3 Earnings</a>&nbsp;&nbsp;<font color=\"#6f6f",
-          "source": "Casino.org",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1LYUdDUGhsMHBZV1A1M3ZtOENTUHV5Z0R4ZFN2Z28xT29zWnRmSHlkeFZIUE52SkY5UlZ2UDkzWnJtakg2bGNDa1Z6VHhSVG1FYk1ReFJISjlyTEZrZlNXR0hWV0FobE5NYmR4QTM0SQ?oc=5",
+          "date": "2026-11-13",
+          "title": "BRAG: Bragg Gaming Group Inc Latest Stock Price, Analysis, News and Trading Ideas - Stocktwits",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE54bnBIVTRKSUN1b0FBT3VTOEprUDNHTzRKWmVfT3RVSzVWUkZpbzgxLVNmcUxhX3REYkloZmNrd21CU2NseDFOeG9B?oc=5\" target=\"_blank\">BRAG: Bragg Gaming Group Inc Latest Stock Price, Analysis, News and Trading Ideas</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Stocktwi",
+          "source": "Stocktwits",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE54bnBIVTRKSUN1b0FBT3VTOEprUDNHTzRKWmVfT3RVSzVWUkZpbzgxLVNmcUxhX3REYkloZmNrd21CU2NseDFOeG9B?oc=5",
           "sourceKey": "brag_official"
         },
         {
-          "date": "2026-11-06",
-          "title": "Bragg Gaming Group Announces Leadership Transition - Business Wire",
-          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR3VJVTJBTkpJdzQ2aFAzTjA3a2owc2ZIOUthZUVmUkdqeXJfVElQY1NzVW5KVUdOUElmLXdlOWtWM3B0c3V2N3MzTDFEODYtTGJKSW1aNDRaaU5QZEswc3JxUEc2dWNPdzVxcHpEWWxjRkc2U3o4dmlqUkJSd3BaMXRrWEM4dEhMdDdkQ2owZDdWbWlsamhVMG00cElqVUpoQmxwcmJ0eVZBT0k?oc=5\" target=\"_bla",
-          "source": "Business Wire",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR3VJVTJBTkpJdzQ2aFAzTjA3a2owc2ZIOUthZUVmUkdqeXJfVElQY1NzVW5KVUdOUElmLXdlOWtWM3B0c3V2N3MzTDFEODYtTGJKSW1aNDRaaU5QZEswc3JxUEc2dWNPdzVxcHpEWWxjRkc2U3o4dmlqUkJSd3BaMXRrWEM4dEhMdDdkQ2owZDdWbWlsamhVMG00cElqVUpoQmxwcmJ0eVZBT0k?oc=5",
+          "date": "2026-11-13",
+          "title": "Bragg Gaming's Margin Gains Can't Offset A Shrinking Business As Cash Dwindles And The CEO Exits - Finviz",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVGQ4elY1bHpCY2FTMEdVSGR6YjFCRE11dFhLMVVmYm42bWVvQUdoUlNjaWdsMEU2RTdiV2xUbmUtWUtlOUoyWFM4N1FlZUVmRGVseUt5Y0ZSVkxseGZDbzhnX1NRNXcwUGdVUlowaTNaUC1FZXE0R2UySFplU0h5aVpYWVFOMU16WmNneU5DNnZWSnpvS2x2YWNWcTV0X3l4ZEFjUlVWajRENl8tQU5WM3g2U0RoN2RFQm",
+          "source": "Finviz",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVGQ4elY1bHpCY2FTMEdVSGR6YjFCRE11dFhLMVVmYm42bWVvQUdoUlNjaWdsMEU2RTdiV2xUbmUtWUtlOUoyWFM4N1FlZUVmRGVseUt5Y0ZSVkxseGZDbzhnX1NRNXcwUGdVUlowaTNaUC1FZXE0R2UySFplU0h5aVpYWVFOMU16WmNneU5DNnZWSnpvS2x2YWNWcTV0X3l4ZEFjUlVWajRENl8tQU5WM3g2U0RoN2RFQmJKem1yWkwwY00?oc=5",
           "sourceKey": "brag_official"
         },
         {
-          "date": "2026-11-02",
-          "title": "Bragg Gaming Group to Release Third Quarter 2026 Results on November 13 - Business Wire",
-          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxQQzlhdUxPdlM3eFNENHRnc0FFanI0MEtlZTJpeUxaQXRGcHI2Z3dxZ0FUY1daeTg4WlhTT3U3LVZlSlE0SGdjQUJKV3BYMkxhME9KYU90UXVQUUxVZThjN05yLW1yQUFzTmlIaEVtaXpiLXNGUWw1QlpNeDdsOTk3WVRUZmNaRHMyM0JUZF9iSHRhR3lKU05ia1o3d3d5Mm51OUJiZnduTzdrN0FaVTBQQkNESjhJVlNBRD",
-          "source": "Business Wire",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQzlhdUxPdlM3eFNENHRnc0FFanI0MEtlZTJpeUxaQXRGcHI2Z3dxZ0FUY1daeTg4WlhTT3U3LVZlSlE0SGdjQUJKV3BYMkxhME9KYU90UXVQUUxVZThjN05yLW1yQUFzTmlIaEVtaXpiLXNGUWw1QlpNeDdsOTk3WVRUZmNaRHMyM0JUZF9iSHRhR3lKU05ia1o3d3d5Mm51OUJiZnduTzdrN0FaVTBQQkNESjhJVlNBRDY4Z3VONXBSZmpBa2xZ?oc=5",
+          "date": "2026-11-13",
+          "title": "Bragg Gaming Group Q3 2026 Earnings Call Is Live - TradingView",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcTlzU01jaDdiUldjakFjNTBYUmJhNEhJajdRMkYxWEVoazQ2eVlOVVVLbzFOanZaMnNQWld6enkxdXNMMENKSjI4cVZMQTY4cEZRamR5UUNQblVLYTN0cnBnNzI4ZW9PV3h2SnBWaTlKdlFMNjFUcXV0RXhmdVNsRlFWS0lENjFpelRVSDF2cGFHYW1QU3cxVDFXeEhpY0VJZ2Jua3NObkRoNnhTUjlJY2RXaFIwcV9p?o",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcTlzU01jaDdiUldjakFjNTBYUmJhNEhJajdRMkYxWEVoazQ2eVlOVVVLbzFOanZaMnNQWld6enkxdXNMMENKSjI4cVZMQTY4cEZRamR5UUNQblVLYTN0cnBnNzI4ZW9PV3h2SnBWaTlKdlFMNjFUcXV0RXhmdVNsRlFWS0lENjFpelRVSDF2cGFHYW1QU3cxVDFXeEhpY0VJZ2Jua3NObkRoNnhTUjlJY2RXaFIwcV9p?oc=5",
+          "sourceKey": "brag_official"
+        },
+        {
+          "date": "2026-11-13",
+          "title": "BRAG: Bragg Gaming Q3 revenue falls 23% to EUR 20.6m - Quantisnow",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxOQk1Da3AtempET2F2ZXNpMjlXcU1DLXA5dWVVWWQ2TTdCc0NxUUQ0Q0daVDFzT0h3SXFWTlg2cFFlYWc0MDBTQjU2aXlxUG1QRG56Z25kUV83MEZmUWpROG5sRkdzS01BRmRidzNOUTkxOTdTMExtRUxsNEROMWxFTjhqMmtVaHFtbE1pMFFWak8?oc=5\" target=\"_blank\">BRAG: Bragg Gaming Q3 revenue fa",
+          "source": "Quantisnow",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQk1Da3AtempET2F2ZXNpMjlXcU1DLXA5dWVVWWQ2TTdCc0NxUUQ0Q0daVDFzT0h3SXFWTlg2cFFlYWc0MDBTQjU2aXlxUG1QRG56Z25kUV83MEZmUWpROG5sRkdzS01BRmRidzNOUTkxOTdTMExtRUxsNEROMWxFTjhqMmtVaHFtbE1pMFFWak8?oc=5",
+          "sourceKey": "brag_official"
+        },
+        {
+          "date": "2026-11-13",
+          "title": "Why is Bragg Gaming stock sliding today? - Investing.com",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNdnVESHo1TDdKZUFoX1ZkNTlmbEZoRDlrS1BiZzNZdjNCVTYzY29FZXY0Q0VPMTRCdGNiX1FoOE5fYUgyRlFNellNTHFWZmZ6VXNxNVJ4akFmeHNibmFIVE1WZmF0MVNXTE1GTDN1V1ZRUFVtbW5jNU9sVHI5bHBSenMwa1B3czU5aGpiWjB0eU9lVzFoMmowLV96amtMOWp6M0Uw?oc=5\" target=\"_blank\">Why is ",
+          "source": "Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdnVESHo1TDdKZUFoX1ZkNTlmbEZoRDlrS1BiZzNZdjNCVTYzY29FZXY0Q0VPMTRCdGNiX1FoOE5fYUgyRlFNellNTHFWZmZ6VXNxNVJ4akFmeHNibmFIVE1WZmF0MVNXTE1GTDN1V1ZRUFVtbW5jNU9sVHI5bHBSenMwa1B3czU5aGpiWjB0eU9lVzFoMmowLV96amtMOWp6M0Uw?oc=5",
           "sourceKey": "brag_official"
         }
       ]
@@ -247,12 +287,27 @@ window.intelData = {
       "color": "rgba(255,152,0,0.12)",
       "articles": [
         {
-          "date": "2026-11-30",
+          "date": "2026-12-02",
           "title": "Hacksaw Gaming Adds Delaware to Growing U.S. Expansion Plans",
           "summary_he": "",
           "source": "deadspin.com",
           "url": "https://deadspin.com/legal-betting/",
           "sourceKey": "deadspin"
+        }
+      ]
+    },
+    "brazil": {
+      "title": "שוק ברזיל",
+      "icon": "🇧🇷",
+      "color": "rgba(76,175,80,0.12)",
+      "articles": [
+        {
+          "date": "2026-12-01",
+          "title": "The key LatAm lessons for Mexico’s gambling overhaul",
+          "summary_he": "As Mexico embarks on a widespread reform of its gambling framework, there are key lessons that can be observed from other Latin American developments, revealed Gerardo Ballesteros Félix Díaz, founding partner of LC Gaming. Writing for SBCNoticias, Díaz pinpointed that one of the key ingredients for ",
+          "source": "igamingexpert.com",
+          "url": "https://igamingexpert.com/regions/latin-america/mexico-gambling-reform-lessons/",
+          "sourceKey": "igaming_expert"
         }
       ]
     },
@@ -262,40 +317,40 @@ window.intelData = {
       "color": "rgba(33,150,243,0.12)",
       "articles": [
         {
-          "date": "2026-11-30",
-          "title": "BetBlocker users want action over information in unlicensed gambling fight",
-          "summary_he": "British bettors want genuine action against illegal gambling platforms, not just increased awareness that these sites exist. This is according to a recent study conducted by BetBlocker, one of the UK’s biggest providers of online gambling blocking software. Undertaken by Episteme Social, the study o",
+          "date": "2026-12-01",
+          "title": "CFTC nominations advance to full Senate following committee approval",
+          "summary_he": "Both nominations are up against the clock with a new Congress looming in January.",
+          "source": "igamingbusiness.com",
+          "url": "https://igamingbusiness.com/prediction-markets/cftc-nominations-november-2026/",
+          "sourceKey": "igaming_market"
+        },
+        {
+          "date": "2026-12-01",
+          "title": "China calls all hands on deck against illegal gambling",
+          "summary_he": "Beijing has issued a nationwide agency mobilisation against illegal gambling operations targeting China. With only two state-run lotteries legally allowed to operate on the mainland, unlicensed gambling operators and organised crime groups have been sharpening their claws to claim a piece of a marke",
           "source": "sbcnews.co.uk",
-          "url": "https://sbcnews.co.uk/igaming/2026/11/30/uk-illegal-gambling-study/",
+          "url": "https://sbcnews.co.uk/asia/2026/12/01/china-illegal-gambling/",
           "sourceKey": "sbc_news"
         },
         {
-          "date": "2026-11-30",
-          "title": "Sponsor Spotlight: Leicester’s new casino and Lakers’ prediction market push",
-          "summary_he": "Despite marketing budgets being squeezed around the world as new tax rates take their toll, sponsorship deals in the industry are still flying in.&#160; Last week was no different. SBC News’ Sponsor Spotlight reviews what was a big week of news for gambling firms and their new sponsors. Leicester qu",
-          "source": "sbcnews.co.uk",
-          "url": "https://sbcnews.co.uk/features/2026/11/30/leicester-romo-lakers-new-sponsors/",
-          "sourceKey": "sbc_news"
-        },
-        {
-          "date": "2026-11-30",
-          "title": "Twins Sued Over Gemini: Winklevoss Bros, in Trouble Over Sports Prediction Markets",
-          "summary_he": "A New York, US, man has filed a proposed class action against cryptocurrency billionaires Cameron and Tyler Winklevoss, the twin brothers behind Gemini Predictions.&#160; The New York man has accused the two brothers that their platform is operating an illegal sportsbook under the guise of a financi",
+          "date": "2026-12-02",
+          "title": "Ohio’s Casinos See Significant Revenue Increases in September and October",
+          "summary_he": "According to official data released by the Ohio Casino Control Commission (OCCC), revenue from the state’s four casinos in September and October grew by 12.6% and 7.3% year-on-year, respectively. September Sees Double-Digit Growth Year-On-Year Ohio’s four commercial casinos generated a combined $87.",
           "source": "gamblingnews.com",
-          "url": "https://www.gamblingnews.com/news/twins-sued-over-gemini-winklevoss-bros-in-trouble-over-sports-prediction-markets/",
+          "url": "https://www.gamblingnews.com/news/ohios-casinos-see-significant-revenue-increases-in-september-and-october/",
           "sourceKey": "gambling_news"
         },
         {
-          "date": "2026-11-30",
-          "title": "Connecticut Awards $450,000 in Youth Sports Grants Funded by Sports Betting Taxes",
+          "date": "2026-12-02",
+          "title": "Football Fuels 31% Jump in Nevada Sports Betting Revenue in October",
           "summary_he": "",
           "source": "deadspin.com",
           "url": "https://deadspin.com/legal-betting/",
           "sourceKey": "deadspin"
         },
         {
-          "date": "2026-11-30",
-          "title": "Michigan Online Casino Growth Drove $388.8 Million Gaming Month",
+          "date": "2026-12-02",
+          "title": "Connecticut Awards $450,000 in Youth Sports Grants Funded by Sports Betting Taxes",
           "summary_he": "",
           "source": "deadspin.com",
           "url": "https://deadspin.com/legal-betting/",
@@ -308,6 +363,30 @@ window.intelData = {
       "icon": "🌍",
       "color": "rgba(156,39,176,0.12)",
       "articles": [
+        {
+          "date": "2026-12-01",
+          "title": "Former Yield Sec chief launches Gambling Intel to track online betting market",
+          "summary_he": "Ismail Vali’s new venture will provide market intelligence, policy advice and commercial analysis across regulated, unregulated and gambling-like online activities.",
+          "source": "igamingbusiness.com",
+          "url": "https://igamingbusiness.com/igaming/former-yield-sec-chief-launches-gambling-intel-to-track-online-betting-market/",
+          "sourceKey": "igaming_market"
+        },
+        {
+          "date": "2026-11-30",
+          "title": "Four in ten unlicensed gambling users skip licence checks, BetBlocker survey finds",
+          "summary_he": "BetBlocker also found that most respondents first gambled online with a UK-licensed operator, but many later used unlicensed sites after registering with GAMSTOP.",
+          "source": "igamingbusiness.com",
+          "url": "https://igamingbusiness.com/legal-compliance/four-in-ten-unlicensed-gambling-users-skip-licence-checks-betblocker-survey-finds/",
+          "sourceKey": "igaming_market"
+        },
+        {
+          "date": "2026-11-30",
+          "title": "Cyprus casino regulator chief to move to Interior Ministry",
+          "summary_he": "Tsangaridis has been chief executive of the authority since 2022 and helped oversee the licensing of City of Dreams, Mediterranean.",
+          "source": "igamingbusiness.com",
+          "url": "https://igamingbusiness.com/people/cyprus-casino-regulator-chief-move-interior-ministry/",
+          "sourceKey": "igaming_market"
+        },
         {
           "date": "2026-11-27",
           "title": "Argentina votes unanimously for online gambling ad ban",
@@ -323,30 +402,6 @@ window.intelData = {
           "source": "igamingbusiness.com",
           "url": "https://igamingbusiness.com/finance/estonia-halts-gambling-tax-cuts-as-finland-prepares-bring-150-million-ggr-onshore/",
           "sourceKey": "igaming_market"
-        },
-        {
-          "date": "2026-11-27",
-          "title": "How iGaming operators can move AI from pilot to practice",
-          "summary_he": "Software Mind’s Mouhcine Jalili explains how iGaming enterprises can adapt reusable AI frameworks to their own systems and why operators are appointing leaders to coordinate AI projects across the business.",
-          "source": "igamingbusiness.com",
-          "url": "https://igamingbusiness.com/tech-innovation/pilot-to-practice/",
-          "sourceKey": "igaming_market"
-        },
-        {
-          "date": "2026-11-27",
-          "title": "AiA joins Gaming Regulators Africa Forum as associate member",
-          "summary_he": "The African iGaming Alliance’s new GRAF membership creates an opportunity for closer engagement between licensed operators and regulators across Africa.",
-          "source": "igamingbusiness.com",
-          "url": "https://igamingbusiness.com/legal-compliance/aia-gaming-regulators-africa-forum-associate-member/",
-          "sourceKey": "igaming_market"
-        },
-        {
-          "date": "2026-11-26",
-          "title": "Namibia&#8217;s Supreme Court rules gambling houses liable for levy despite illegal competition",
-          "summary_he": "Namibia’s Supreme Court has reaffirmed licensed gambling operators’ tax obligations, despite longstanding complaints about the authorities’ failure to tackle illegal competition.",
-          "source": "igamingbusiness.com",
-          "url": "https://igamingbusiness.com/legal-compliance/namibia-gambling-levy-supreme-court-ruling/",
-          "sourceKey": "igaming_market"
         }
       ]
     },
@@ -356,52 +411,94 @@ window.intelData = {
       "color": "rgba(0,230,118,0.12)",
       "articles": [
         {
-          "date": "2026-11-27",
-          "title": "Latvian court upholds Riga restrictions on gambling venues",
-          "summary_he": "A case was put to the court in August 2025 by four operators who challenged the existing restrictions on gambling venue locations.",
+          "date": "2026-12-01",
+          "title": "Episode 44: Card ripping into the future &#124; Right to the Source",
+          "summary_he": "Right to the Source returns with another frank, open discusison, this time about card rips. After some customary NFL chitchat, hosts Robin Harrison (WorldGaming&#8217;s director of content) and Ed Birkin (managing director of H2 Gambling Capital) run through the key debates around the new vertical. ",
           "source": "igamingbusiness.com",
-          "url": "https://igamingbusiness.com/legal-compliance/latvian-court-upholds-riga-restrictions-on-gambling-venues/",
+          "url": "https://igamingbusiness.com/gaming/episode-44-card-rips-future-straight-to-the-source/",
           "sourceKey": "igaming_market"
         },
         {
-          "date": "2026-11-27",
-          "title": "How AI is rewriting iGaming: &#8220;It is becoming part of the job description&#8221;",
-          "summary_he": "Across the iGaming industry, AI is writing code, creating campaigns and communicating with customers. As job roles are being rewritten overnight, what does the transformation mean for the future workforce – and what skills do they need to survive?",
+          "date": "2026-12-01",
+          "title": "Bulgarian federations argue gambling ad ban could come at sport&#8217;s expense",
+          "summary_he": "In an open letter, the group argued that Bulgarian sports should not be seen as a victim of measures aimed at limiting problems in another sector.",
           "source": "igamingbusiness.com",
-          "url": "https://igamingbusiness.com/tech-innovation/how-ai-is-rewriting-igaming-it-is-becoming-part-of-the-job-description/",
-          "sourceKey": "igaming_market"
-        },
-        {
-          "date": "2026-11-27",
-          "title": "Entain agrees preliminary AU$185 million settlement to resolve Australia AML case",
-          "summary_he": "Barclays and Goodbody analysts expect the agreement to improve investor sentiment by removing a longstanding overhang on Entain shares.",
-          "source": "igamingbusiness.com",
-          "url": "https://igamingbusiness.com/legal-compliance/entain-agrees-settlement-australia-aml-case/",
-          "sourceKey": "igaming_market"
-        },
-        {
-          "date": "2026-11-27",
-          "title": "Two charged after alleged illegal casino uncovered in Perth suburb",
-          "summary_he": "The officers allegedly found an unlawful casino that held gaming tables, chips, CCTV systems and nitrous oxide canisters.",
-          "source": "igamingbusiness.com",
-          "url": "https://igamingbusiness.com/legal-compliance/two-charged-after-alleged-illegal-casino-uncovered-in-perth-suburb/",
-          "sourceKey": "igaming_market"
-        },
-        {
-          "date": "2026-11-27",
-          "title": "Demand for Finnish iGaming talent grows ahead of market opening",
-          "summary_he": "Recruiters report rising interest in candidates with international experience, particularly for senior roles and specialist positions.",
-          "source": "igamingbusiness.com",
-          "url": "https://igamingbusiness.com/people/demand-for-finnish-igaming-talent-grows-ahead-of-market-opening/",
+          "url": "https://igamingbusiness.com/legal-compliance/bulgarian-federations-argue-gambling-ad-ban-come-sports-expense/",
           "sourceKey": "igaming_market"
         },
         {
           "date": "2026-11-30",
-          "title": "Octoplay Expands Reach in UK with betTOM",
-          "summary_he": "Octoplay is now live with betTOM with the company seeking to significantly expand its reach in the local market in the United Kingdom. This is the third content rollout for Octoplay in the country in 2026 alone, with the supplier already present with Bally’s and SkillOnNet, but also working with oth",
+          "title": "Betr names Tony Romo as chief predictions officer",
+          "summary_he": "Reputed for predicting certain NFL plays before they materialise, Romo has latched on with Betr as chief predictions officer.",
+          "source": "igamingbusiness.com",
+          "url": "https://igamingbusiness.com/sports-betting/betr-names-tony-romo-as-chief-predictions-officer/",
+          "sourceKey": "igaming_market"
+        },
+        {
+          "date": "2026-11-30",
+          "title": "Italy&#8217;s coalition targets gambling ad ban and online tax as budget votes near",
+          "summary_he": "Amendments from Forza Italia and Lega that would ease the Dignity Decree's advertising ban and set a 30% tax on some online games are among those selected for committee votes.",
+          "source": "igamingbusiness.com",
+          "url": "https://igamingbusiness.com/finance/italys-coalition-targets-gambling-ad-ban-and-online-tax-as-budget-votes-near/",
+          "sourceKey": "igaming_market"
+        },
+        {
+          "date": "2026-12-02",
+          "title": "Mythical Beasts Celebrate the Holidays in NetEnt’s Divine Fortune Gold Christmas",
+          "summary_he": "NetEnt has become the latest gaming supplier to release a seasonal game, launching Divine Fortune Gold Christmas. This new title offers an unusual blend of Greek mythology and Western Christmas traditions, resulting in a pleasant experience for those seeking something to play during the holidays. Di",
           "source": "gamblingnews.com",
-          "url": "https://www.gamblingnews.com/news/octoplay-expands-reach-in-uk-with-bettom/",
+          "url": "https://www.gamblingnews.com/news/mythical-beasts-celebrate-the-holidays-in-netents-divine-fortune-gold-christmas/",
           "sourceKey": "gambling_news"
+        },
+        {
+          "date": "2026-12-01",
+          "title": "BC.Game Adds Mia Malkova as Global Brand Ambassador",
+          "summary_he": "BC.Game has added a second adult actress to its ambassador team in almost as many weeks with Mia Malkova, real name Melissa Ann Hevner, joining as a global representative for the popular online casino and sportsbook. Mia Malkova Joins BC.Game&#8217;s Team of Ambassadors Malkova is a prominent and ic",
+          "source": "gamblingnews.com",
+          "url": "https://www.gamblingnews.com/news/bc-game-adds-mia-malkova-as-global-brand-ambassador/",
+          "sourceKey": "gambling_news"
+        }
+      ]
+    },
+    "social_media": {
+      "title": "BRAG ברשתות החברתיות",
+      "icon": "💬",
+      "color": "rgba(255,214,0,0.15)",
+      "articles": [
+        {
+          "date": "2026-11-30",
+          "title": "Reddit: Looking for List of sports and online betting companies in Ontario Canada",
+          "summary_he": "תקציר לא זמין (שגיאת AI)",
+          "source": "Reddit r/onlinegambling",
+          "url": "https://www.reddit.com/r/onlinegambling/comments/1y9kf5b/looking_for_list_of_sports_and_online_betting/"
+        },
+        {
+          "date": "2026-11-30",
+          "title": "Reddit: Just woke up with my phone on my chest and a hand I don't remember playing",
+          "summary_he": "תקציר לא זמין (שגיאת AI)",
+          "source": "Reddit r/onlinegambling",
+          "url": "https://www.reddit.com/r/onlinegambling/comments/1y9nrnt/just_woke_up_with_my_phone_on_my_chest_and_a_hand/"
+        },
+        {
+          "date": "2026-11-30",
+          "title": "Reddit: Legales Online Casino mit US Slots",
+          "summary_he": "תקציר לא זמין (שגיאת AI)",
+          "source": "Reddit r/onlinegambling",
+          "url": "https://www.reddit.com/r/onlinegambling/comments/1y98khx/legales_online_casino_mit_us_slots/"
+        },
+        {
+          "date": "2026-12-01",
+          "title": "Reddit: Rooli Casino - Avoid at all cost",
+          "summary_he": "תקציר לא זמין (שגיאת AI)",
+          "source": "Reddit r/onlinegambling",
+          "url": "https://www.reddit.com/r/onlinegambling/comments/1ya8hgr/rooli_casino_avoid_at_all_cost/"
+        },
+        {
+          "date": "2026-12-01",
+          "title": "Reddit: Originals and studio slots on crypto casinos",
+          "summary_he": "תקציר לא זמין (שגיאת AI)",
+          "source": "Reddit r/onlinegambling",
+          "url": "https://www.reddit.com/r/onlinegambling/comments/1yae80n/originals_and_studio_slots_on_crypto_casinos/"
         }
       ]
     }
