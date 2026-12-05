@@ -1,15 +1,15 @@
 window.dashboardData = {
   "trends": [
     {
-      "id": "1ybk1a8",
+      "id": "1ycq2ka",
       "source": "reddit",
-      "title": "Online gambling investors",
-      "url": "https://www.reddit.com/r/onlinegambling/comments/1ybk1a8/online_gambling_investors/",
-      "author": "Silver_Bottle_5325",
+      "title": "New York legal Online table games?",
+      "url": "https://www.reddit.com/r/onlinegambling/comments/1ycq2ka/new_york_legal_online_table_games/",
+      "author": "JaredDisss",
       "score": 1,
-      "selftext": "When will some rich tycoon invest in an online casino with me involved as an agent? ",
+      "selftext": "I’ve seen the industry change from a distance over the years.\n\nThe MGM app pops up on my App Store a lot.\n\nAre there any legit legal state regulated sites or apps for playing blackjack, roulette, poker, etc? \n\nI’ve always been a table game person, don’t care for sports betting. I remember my friends use to play games online that were overseas ( thought it was dumb and would never trust, my personal opinion).\n\nWhat’s the environment like today and is there actual options?",
       "subreddit": "onlinegambling",
-      "created_utc": 1796270151,
+      "created_utc": 1796395907,
       "top_comments": [
         {
           "body": "\nThank you for posting to /r/onlinegambling! If you are new here, please remember to read the rules in the sidebar. Don't forget to subscribe and [join our Discord](https://discord.gg/dZCqv4P4DG)!\n\n*Have a gambling problem? We strive to promote healthy, responsible gambling in this subreddit. If you feel like your gambling habits are getting out of control, please read our [Problem Gambling Wiki](https://www.reddit.com/r/gambling/wiki/problem-gambling/).*\n\n*I am a bot, and this action was performed automatically. Please [contact the moderators of this subreddit](/message/compose/?to=/r/onlinegambling) if you have any questions or concerns.*",
@@ -19,39 +19,37 @@ window.dashboardData = {
       ],
       "summary_he": "תקציר לא זמין (שגיאת AI)",
       "category_he": "כללי",
-      "comments_summary_he": "סיכום תגובות לא זמין כרגע.",
-      "date_string": "2026-12-03",
-      "saved_at": "2026-12-03T06:14:17.159+00:00"
+      "comments_summary_he": "סיכום תגובות לא זמין כרגע."
     }
   ],
   "xIntelligence": {
     "brag_stock": {
-      "summary": "אין עדכונים משמעותיים היום על מניית BRAG. אין דיונים בולטים על תחזיות מחיר או חדשות.",
+      "summary": "לא נמצאו דיונים עדכניים משמעותיים ב-X היום על BRAG. אין תחזיות מחיר או חדשות בולטות.",
       "sentiment": "ניטרלי",
-      "breaking": ""
+      "breaking": "אין"
     },
     "us_regulation": {
-      "summary": "דיונים מוגבלים על רגולציית ניו יורק. אין חקיקה חדשה מדווחת היום.",
+      "summary": "דיונים מוגבלים על רגולציה בניו יורק; אין עדכונים על חקיקה חדשה או רישיונות.",
       "sentiment": "ניטרלי",
-      "breaking": ""
+      "breaking": "אין"
     },
     "brazil_market": {
-      "summary": "אין אזכורים עדכניים על רגולציה או רישיונות בברזיל.",
+      "summary": "אין התייחסויות חדשות לרגולציה או אכיפה בברזיל בטוויטר היום.",
       "sentiment": "ניטרלי",
-      "breaking": ""
+      "breaking": "אין"
     },
     "netherlands_ksa": {
-      "summary": "אין חידושי רישיונות או אכיפה מדווחים היום בהולנד.",
+      "summary": "אין עדכונים על חידוש רישיונות או BetCity בהולנד.",
       "sentiment": "ניטרלי",
-      "breaking": ""
+      "breaking": "אין"
     },
     "igaming_industry": {
-      "summary": "אין עסקאות או שותפויות חדשות בולטות בתעשייה.",
+      "summary": "פעילות נמוכה; אין עסקאות או מגמות חדשות שדווחו היום.",
       "sentiment": "ניטרלי",
-      "breaking": ""
+      "breaking": "אין"
     },
     "overall_sentiment": "ניטרלי",
-    "top_alert": ""
+    "top_alert": "אין התראות"
   },
-  "generatedAt": "2026-12-04T14:19:53.965Z"
+  "generatedAt": "2026-12-05T15:13:21.687Z"
 };
