@@ -9,7 +9,7 @@ window.intelData = {
     "volume": "510,500",
     "marketCap": "$19M",
     "yoyChange": "-77%",
-    "updatedAt": "5.12.2026 · 15:12",
+    "updatedAt": "6.12.2026 · 15:15",
     "dayHigh": "$0.65",
     "dayLow": "$0.57",
     "changeTSX": "-0.10",
@@ -59,23 +59,23 @@ window.intelData = {
     "sentimentLabel": "מעורב-חיובי",
     "opinions": [
       {
-        "text": "לא נמצאו דיונים עדכניים משמעותיים ב-X היום על BRAG. אין תחזיות מחיר או חדשות בולטות.",
+        "text": "אין דיונים משמעותיים ב-X היום על BRAG.",
         "platform": "X/Grok · brag stock"
       },
       {
-        "text": "דיונים מוגבלים על רגולציה בניו יורק; אין עדכונים על חקיקה חדשה או רישיונות.",
+        "text": "אין עדכונים חדשים מניו יורק או חקיקה.",
         "platform": "X/Grok · us regulation"
       },
       {
-        "text": "אין התייחסויות חדשות לרגולציה או אכיפה בברזיל בטוויטר היום.",
+        "text": "אין מידע על רגולציה או רישיונות חדשים.",
         "platform": "X/Grok · brazil market"
       },
       {
-        "text": "אין עדכונים על חידוש רישיונות או BetCity בהולנד.",
+        "text": "אין דיווחים על חידוש רישיונות או BetCity.",
         "platform": "X/Grok · netherlands ksa"
       },
       {
-        "text": "פעילות נמוכה; אין עסקאות או מגמות חדשות שדווחו היום.",
+        "text": "אין עסקאות או מגמות בולטות.",
         "platform": "X/Grok · igaming industry"
       },
       {
@@ -166,32 +166,32 @@ window.intelData = {
   ],
   "xIntelligence": {
     "brag_stock": {
-      "summary": "לא נמצאו דיונים עדכניים משמעותיים ב-X היום על BRAG. אין תחזיות מחיר או חדשות בולטות.",
+      "summary": "אין דיונים משמעותיים ב-X היום על BRAG.",
       "sentiment": "ניטרלי",
-      "breaking": "אין"
+      "breaking": "אין חדשות"
     },
     "us_regulation": {
-      "summary": "דיונים מוגבלים על רגולציה בניו יורק; אין עדכונים על חקיקה חדשה או רישיונות.",
+      "summary": "אין עדכונים חדשים מניו יורק או חקיקה.",
       "sentiment": "ניטרלי",
-      "breaking": "אין"
+      "breaking": "אין חדשות"
     },
     "brazil_market": {
-      "summary": "אין התייחסויות חדשות לרגולציה או אכיפה בברזיל בטוויטר היום.",
+      "summary": "אין מידע על רגולציה או רישיונות חדשים.",
       "sentiment": "ניטרלי",
-      "breaking": "אין"
+      "breaking": "אין חדשות"
     },
     "netherlands_ksa": {
-      "summary": "אין עדכונים על חידוש רישיונות או BetCity בהולנד.",
+      "summary": "אין דיווחים על חידוש רישיונות או BetCity.",
       "sentiment": "ניטרלי",
-      "breaking": "אין"
+      "breaking": "אין חדשות"
     },
     "igaming_industry": {
-      "summary": "פעילות נמוכה; אין עסקאות או מגמות חדשות שדווחו היום.",
+      "summary": "אין עסקאות או מגמות בולטות.",
       "sentiment": "ניטרלי",
-      "breaking": "אין"
+      "breaking": "אין חדשות"
     },
     "overall_sentiment": "ניטרלי",
-    "top_alert": "אין התראות"
+    "top_alert": "אין מידע עדכני מהיום ב-X"
   },
   "sections": {
     "brag_official": {
@@ -199,6 +199,14 @@ window.intelData = {
       "icon": "🏢",
       "color": "rgba(255,214,0,0.15)",
       "articles": [
+        {
+          "date": "2026-12-05",
+          "title": "Bragg Gaming Plans Nasdaq Exit, Keeps Toronto Listing - GamingToday",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPeXJXUkhSbTFmLU1TQVZEcFJlamdhUVJoS3k5RlB3MS1XNXNDdlVqYTA0VzR1cVJZTjBPMkxCZE03OVZ4Z0dwS2h3YThDdm9Ud0lDTzJXZTBQNXB3QktfS3N2bFR1cEhLVWoyZzRpcFVELWhyQTFndE1ZZVNUWGtDVGNJbnp4ZXlqbWNnUEI5SW5tMkxDNnc?oc=5\" target=\"_blank\">Bragg Gaming Plans Nasda",
+          "source": "GamingToday",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeXJXUkhSbTFmLU1TQVZEcFJlamdhUVJoS3k5RlB3MS1XNXNDdlVqYTA0VzR1cVJZTjBPMkxCZE03OVZ4Z0dwS2h3YThDdm9Ud0lDTzJXZTBQNXB3QktfS3N2bFR1cEhLVWoyZzRpcFVELWhyQTFndE1ZZVNUWGtDVGNJbnp4ZXlqbWNnUEI5SW5tMkxDNnc?oc=5",
+          "sourceKey": "brag_official"
+        },
         {
           "date": "2026-12-04",
           "title": "Bragg Gaming Group Announces Up To Us$3.0 Million Financing Led By Chair Matt Davey - TradingView",
@@ -232,22 +240,6 @@ window.intelData = {
           "sourceKey": "brag_official"
         },
         {
-          "date": "2026-12-04",
-          "title": "Despite a planned Nasdaq exit, Bragg Gaming (Nasdaq: BRAG) will keep its Toronto listing. - Stock Titan",
-          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNVVZtMVVsTUJYRG91akVkdlNNLVJIMEN2UFk4MUNjNXlSMzVLZl8tTHE4aG1YVUdzS2JjRV84Sjg4dTQyemt3b3g1bEx4dVJzbV9VTTlzQzFORlBWZzFfLUZvWklMSFNjb3RwcHJJLXB2cXVGQ3ZOQ2kwSmQtQVJPSU41VEZ0bWVMZkFfSGVwREt4V2NzaEdkQlYzNV9nNUgxYk8zc2I2eWZjOFJYZG9fLUNkWlRSRHU4SX",
-          "source": "Stock Titan",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVVZtMVVsTUJYRG91akVkdlNNLVJIMEN2UFk4MUNjNXlSMzVLZl8tTHE4aG1YVUdzS2JjRV84Sjg4dTQyemt3b3g1bEx4dVJzbV9VTTlzQzFORlBWZzFfLUZvWklMSFNjb3RwcHJJLXB2cXVGQ3ZOQ2kwSmQtQVJPSU41VEZ0bWVMZkFfSGVwREt4V2NzaEdkQlYzNV9nNUgxYk8zc2I2eWZjOFJYZG9fLUNkWlRSRHU4SXc?oc=5",
-          "sourceKey": "brag_official"
-        },
-        {
-          "date": "2026-12-04",
-          "title": "Bragg Gaming raises up to $3M in insider-led note offering - StreetInsider",
-          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ3FtRUNPRGtHRXhFNmJFdHVmMnB5OTBnYmdhUzRyclBoWm1PYnpGSGhuWW1ieEJPUllFdjdpczFSNjZGRHZIUlNGNHloc2VCQ2F3SlllRlgtSmdqQU1QNGc0eXRNWlJRelBTcTVET2FiRjk1eFBPTnlTZVFvUDdFM3FRUThhM3FVV1lQWDNJV0hDdVNnSklZWTYxVDBpZkwwWm5CSmlDOFYxU1Z3di1FQzNaLWZhaG5QbX",
-          "source": "StreetInsider",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ3FtRUNPRGtHRXhFNmJFdHVmMnB5OTBnYmdhUzRyclBoWm1PYnpGSGhuWW1ieEJPUllFdjdpczFSNjZGRHZIUlNGNHloc2VCQ2F3SlllRlgtSmdqQU1QNGc0eXRNWlJRelBTcTVET2FiRjk1eFBPTnlTZVFvUDdFM3FRUThhM3FVV1lQWDNJV0hDdVNnSklZWTYxVDBpZkwwWm5CSmlDOFYxU1Z3di1FQzNaLWZhaG5QbXRv?oc=5",
-          "sourceKey": "brag_official"
-        },
-        {
           "date": "2026-11-16",
           "title": "Bragg Gaming: 3 Key Takeaways for Long-Term Investors - Yahoo Finance",
           "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQUmlkWW8yVnFPTS1sN1ZWb2U4X1lpWkc3NmdQd0piMlpHcXl2dzJHM2RFWDhWMGlpRnNoTVV2bXMyU0IzRXcwYjF0cTYyN19LcnhsV0VYdndmaUt3TmpQYzR5LXlibzliYWhRVmNSc3ZHRnBYTTA0aGhNN1ZPS1JzN2h2N3RSNUt6UXlKS1RiRmVEWng4UXVXTw?oc=5\" target=\"_blank\">Bragg Gaming: 3 Key T",
@@ -265,10 +257,18 @@ window.intelData = {
         },
         {
           "date": "2026-11-13",
-          "title": "Bragg Gaming Group Reports Third Quarter 2026 Financial Results - Yahoo Finance",
-          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQNGswVnBzd0pOVnJIaWFMQjZNQmZ2ZTRzX1ZYdDdtVWE4QUkwVDVWSkpDVlphaUZScXJYa0M0ajBIVDBkZWtTWnJOSDJRUDRPRkZjYUcxNEpFMndZaE9oQVV0U1pzMlIwcTVyUVVjRVM2b2pKNHdETmNqc1FtZkdEd3dSb3U0OUNsdXZCZzlHeFJTY2JMSm9UbGZiTHNHZw?oc=5\" target=\"_blank\">Bragg Gaming ",
-          "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNGswVnBzd0pOVnJIaWFMQjZNQmZ2ZTRzX1ZYdDdtVWE4QUkwVDVWSkpDVlphaUZScXJYa0M0ajBIVDBkZWtTWnJOSDJRUDRPRkZjYUcxNEpFMndZaE9oQVV0U1pzMlIwcTVyUVVjRVM2b2pKNHdETmNqc1FtZkdEd3dSb3U0OUNsdXZCZzlHeFJTY2JMSm9UbGZiTHNHZw?oc=5",
+          "title": "Bragg Gaming Group (BRAG) Q3 2026 Earnings Call Transcript - The Motley Fool",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPTE5XNmJLSm5RR2I5WUlCOW5NZUdSVVV0N1NOWXozcG5LNGd1MEtOTEVuOGo5LUd0RHhPeldaZEg3aTBuRzFWa2xjWnM2aWlPZVR0RXVtN2NiYXl0TzlFS0N5QXFlNzA3a3Y4UWF6aEJZSUtBYzhYVUhybGVEY2JOZjNlcThFY18xQWE1UjZUUEJFaWxfQnRSTkVCUUNMT2I1SjVtRk5FX2pwWTl0ZWFWWl9Oa2xWZw?oc=",
+          "source": "The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTE5XNmJLSm5RR2I5WUlCOW5NZUdSVVV0N1NOWXozcG5LNGd1MEtOTEVuOGo5LUd0RHhPeldaZEg3aTBuRzFWa2xjWnM2aWlPZVR0RXVtN2NiYXl0TzlFS0N5QXFlNzA3a3Y4UWF6aEJZSUtBYzhYVUhybGVEY2JOZjNlcThFY18xQWE1UjZUUEJFaWxfQnRSTkVCUUNMT2I1SjVtRk5FX2pwWTl0ZWFWWl9Oa2xWZw?oc=5",
+          "sourceKey": "brag_official"
+        },
+        {
+          "date": "2026-11-13",
+          "title": "BRAG: Bragg Gaming Group Inc Latest Stock Price, Analysis, News and Trading Ideas - Stocktwits",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE54bnBIVTRKSUN1b0FBT3VTOEprUDNHTzRKWmVfT3RVSzVWUkZpbzgxLVNmcUxhX3REYkloZmNrd21CU2NseDFOeG9B?oc=5\" target=\"_blank\">BRAG: Bragg Gaming Group Inc Latest Stock Price, Analysis, News and Trading Ideas</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Stocktwi",
+          "source": "Stocktwits",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE54bnBIVTRKSUN1b0FBT3VTOEprUDNHTzRKWmVfT3RVSzVWUkZpbzgxLVNmcUxhX3REYkloZmNrd21CU2NseDFOeG9B?oc=5",
           "sourceKey": "brag_official"
         }
       ]
@@ -304,19 +304,19 @@ window.intelData = {
         },
         {
           "date": "2026-12-04",
+          "title": "The Brazilian government is racing against the clock, but the betting ban doesn't even have a committee set up yet",
+          "summary_he": "",
+          "source": "yogonet.com",
+          "url": "https://www.yogonet.com/international/news/2026/12/04/127627-the-brazilian-government-is-racing-against-the-clock-but-the-betting-ban-doesn-39t-even-have-a-committee-set-up-yet",
+          "sourceKey": "yogonet"
+        },
+        {
+          "date": "2026-12-04",
           "title": "Colombia Switches VAT Tax Proposal to Hit GGR Instead of Deposits",
           "summary_he": "Colombia’s government is proposing to impose 19 percent VAT on online betting and iGaming with a major change in how the tax...Read More...",
           "source": "igamingfuture.com",
           "url": "https://igamingfuture.com/colombia-switches-vat-tax-proposal-to-hit-ggr-instead-of-deposits/",
           "sourceKey": "igaming_future"
-        },
-        {
-          "date": "2026-12-04",
-          "title": "Colombian gaming gets partial relief with VAT shift in Economic Rescue Bill",
-          "summary_he": "Colombia’s gaming market is bracing for a tax hike as part of Colombia’s Economic Rescue Bill, but it may not be as damaging as first thought. Plans to place a 19% value-added tax on online gambling deposits have now been shifted to the same level of tax but on gross gaming revenue (GGR) following t",
-          "source": "igamingexpert.com",
-          "url": "https://igamingexpert.com/regions/latin-america/colombia-gaming-vat-shift-economic-rescue-bill/",
-          "sourceKey": "igaming_expert"
         }
       ]
     },
@@ -358,12 +358,12 @@ window.intelData = {
           "sourceKey": "gambling_news"
         },
         {
-          "date": "2026-12-05",
-          "title": "ESPN and DraftKings Partner on Responsible Sports Betting Campaign",
+          "date": "2026-12-03",
+          "title": "New York regulators approve merger that gives bet365 a path to online sports betting in the state",
           "summary_he": "",
-          "source": "deadspin.com",
-          "url": "https://deadspin.com/legal-betting/",
-          "sourceKey": "deadspin"
+          "source": "yogonet.com",
+          "url": "https://www.yogonet.com/international/news/2026/12/03/127610-new-york-regulators-approve-merger-that-gives-bet365-a-path-to-online-sports-betting-in-the-state",
+          "sourceKey": "yogonet"
         }
       ]
     },
@@ -466,20 +466,6 @@ window.intelData = {
           "source": "gamblingnews.com",
           "url": "https://www.gamblingnews.com/news/entain-data-shows-soccer-betting-quickly-gaining-popularity-in-the-usa-canada/",
           "sourceKey": "gambling_news"
-        }
-      ]
-    },
-    "social_media": {
-      "title": "BRAG ברשתות החברתיות",
-      "icon": "💬",
-      "color": "rgba(255,214,0,0.15)",
-      "articles": [
-        {
-          "date": "2026-12-04",
-          "title": "Reddit: New York legal Online table games?",
-          "summary_he": "תקציר לא זמין (שגיאת AI)",
-          "source": "Reddit r/onlinegambling",
-          "url": "https://www.reddit.com/r/onlinegambling/comments/1ycq2ka/new_york_legal_online_table_games/"
         }
       ]
     }
