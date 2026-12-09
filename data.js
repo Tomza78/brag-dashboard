@@ -2,32 +2,32 @@ window.dashboardData = {
   "trends": [],
   "xIntelligence": {
     "brag_stock": {
-      "summary": "לא נמצא מידע עדכני ב-X מהיום על BRAG.",
+      "summary": "אין עדכונים משמעותיים על מניית BRAG ב-X מהיום. אין חדשות או תחזיות חדשות.",
       "sentiment": "ניטרלי",
-      "breaking": ""
+      "breaking": "אין"
     },
     "us_regulation": {
-      "summary": "לא נמצא מידע עדכני ב-X מהיום על רגולציה בניו יורק.",
+      "summary": "אין דיונים בולטים על רגולציית iGaming בניו יורק או חקיקה חדשה מהיום.",
       "sentiment": "ניטרלי",
-      "breaking": ""
+      "breaking": "אין"
     },
     "brazil_market": {
-      "summary": "לא נמצא מידע עדכני ב-X מהיום על שוק ברזיל.",
+      "summary": "אין מידע עדכני על רגולציה או רישיונות חדשים בשוק ההימורים בברזיל.",
       "sentiment": "ניטרלי",
-      "breaking": ""
+      "breaking": "אין"
     },
     "netherlands_ksa": {
-      "summary": "לא נמצא מידע עדכני ב-X מהיום על KSA.",
+      "summary": "אין עדכונים על חידוש רישיונות או אכיפה של KSA בהולנד מהיום.",
       "sentiment": "ניטרלי",
-      "breaking": ""
+      "breaking": "אין"
     },
     "igaming_industry": {
-      "summary": "לא נמצא מידע עדכני ב-X מהיום על עסקאות.",
+      "summary": "אין חדשות על עסקאות או שותפויות בתעשיית iGaming מהשעות האחרונות.",
       "sentiment": "ניטרלי",
-      "breaking": ""
+      "breaking": "אין"
     },
     "overall_sentiment": "ניטרלי",
-    "top_alert": "אין גישה למידע בזמן אמת מ-X."
+    "top_alert": "אין התראות חשובות מהיום"
   },
-  "generatedAt": "2026-12-08T17:40:20.182Z"
+  "generatedAt": "2026-12-09T19:58:19.046Z"
 };
