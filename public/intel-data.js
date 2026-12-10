@@ -1,57 +1,57 @@
 window.intelData = {
   "stock": {
-    "price": "0.40",
-    "change": "-0.00",
-    "changePercent": "-0.74%",
+    "price": "0.41",
+    "change": "+0.00",
+    "changePercent": "+0.00%",
     "priceTSX": "0.63",
     "high52w": "$2.74",
     "low52w": "$0.36",
-    "volume": "18,892",
-    "marketCap": "$12M",
+    "volume": "85,265",
+    "marketCap": "$13M",
     "yoyChange": "-85%",
-    "updatedAt": "9.12.2026 · 19:57",
-    "dayHigh": "$0.44",
-    "dayLow": "$0.39",
-    "changeTSX": "+0.02",
-    "changePercentTSX": "+3.28%",
-    "volumeTSX": "1,613"
+    "updatedAt": "10.12.2026 · 21:57",
+    "dayHigh": "$0.43",
+    "dayLow": "$0.40",
+    "changeTSX": "+0.06",
+    "changePercentTSX": "+10.53%",
+    "volumeTSX": "81,986"
   },
   "chartData": {
     "priceLabels": [
-      "01/12",
       "02/12",
       "03/12",
       "04/12",
       "07/12",
       "08/12",
-      "09/12"
+      "09/12",
+      "10/12"
     ],
     "priceValues": [
-      0.9,
       0.93,
       0.94,
       0.84,
       0.64,
       0.61,
+      0.57,
       0.63
     ],
     "volumeLabels": [
-      "01/12",
       "02/12",
       "03/12",
       "04/12",
       "07/12",
       "08/12",
-      "09/12"
+      "09/12",
+      "10/12"
     ],
     "volumeValues": [
-      5,
       15,
       1,
       4,
       71,
       22,
-      2
+      8,
+      82
     ]
   },
   "socialMedia": {
@@ -59,23 +59,23 @@ window.intelData = {
     "sentimentLabel": "מעורב-חיובי",
     "opinions": [
       {
-        "text": "אין עדכונים משמעותיים על מניית BRAG ב-X מהיום. אין חדשות או תחזיות חדשות.",
+        "text": "אין עדכונים משמעותיים על מניית BRAG היום. אין דיונים בולטים על תחזיות מחיר או חדשות.",
         "platform": "X/Grok · brag stock"
       },
       {
-        "text": "אין דיונים בולטים על רגולציית iGaming בניו יורק או חקיקה חדשה מהיום.",
+        "text": "דיונים מוגבלים על רגולציית iGaming בניו יורק. אין חקיקה חדשה מדווחת.",
         "platform": "X/Grok · us regulation"
       },
       {
-        "text": "אין מידע עדכני על רגולציה או רישיונות חדשים בשוק ההימורים בברזיל.",
+        "text": "אין פוסטים עדכניים על רגולציה או רישיונות בברזיל מהיום.",
         "platform": "X/Grok · brazil market"
       },
       {
-        "text": "אין עדכונים על חידוש רישיונות או אכיפה של KSA בהולנד מהיום.",
+        "text": "אין מידע חדש על חידוש רישיונות או אכיפה בהולנד.",
         "platform": "X/Grok · netherlands ksa"
       },
       {
-        "text": "אין חדשות על עסקאות או שותפויות בתעשיית iGaming מהשעות האחרונות.",
+        "text": "אין עסקאות או שותפויות מדווחות בתעשייה היום.",
         "platform": "X/Grok · igaming industry"
       },
       {
@@ -166,32 +166,32 @@ window.intelData = {
   ],
   "xIntelligence": {
     "brag_stock": {
-      "summary": "אין עדכונים משמעותיים על מניית BRAG ב-X מהיום. אין חדשות או תחזיות חדשות.",
+      "summary": "אין עדכונים משמעותיים על מניית BRAG היום. אין דיונים בולטים על תחזיות מחיר או חדשות.",
       "sentiment": "ניטרלי",
-      "breaking": "אין"
+      "breaking": ""
     },
     "us_regulation": {
-      "summary": "אין דיונים בולטים על רגולציית iGaming בניו יורק או חקיקה חדשה מהיום.",
+      "summary": "דיונים מוגבלים על רגולציית iGaming בניו יורק. אין חקיקה חדשה מדווחת.",
       "sentiment": "ניטרלי",
-      "breaking": "אין"
+      "breaking": ""
     },
     "brazil_market": {
-      "summary": "אין מידע עדכני על רגולציה או רישיונות חדשים בשוק ההימורים בברזיל.",
+      "summary": "אין פוסטים עדכניים על רגולציה או רישיונות בברזיל מהיום.",
       "sentiment": "ניטרלי",
-      "breaking": "אין"
+      "breaking": ""
     },
     "netherlands_ksa": {
-      "summary": "אין עדכונים על חידוש רישיונות או אכיפה של KSA בהולנד מהיום.",
+      "summary": "אין מידע חדש על חידוש רישיונות או אכיפה בהולנד.",
       "sentiment": "ניטרלי",
-      "breaking": "אין"
+      "breaking": ""
     },
     "igaming_industry": {
-      "summary": "אין חדשות על עסקאות או שותפויות בתעשיית iGaming מהשעות האחרונות.",
+      "summary": "אין עסקאות או שותפויות מדווחות בתעשייה היום.",
       "sentiment": "ניטרלי",
-      "breaking": "אין"
+      "breaking": ""
     },
     "overall_sentiment": "ניטרלי",
-    "top_alert": "אין התראות חשובות מהיום"
+    "top_alert": ""
   },
   "sections": {
     "brag_official": {
@@ -200,11 +200,19 @@ window.intelData = {
       "color": "rgba(255,214,0,0.15)",
       "articles": [
         {
+          "date": "2026-12-10",
+          "title": "Bragg Gaming Group Inc. (TSX:BRAG) Details Nasdaq Delisting Timeline in Shareholder Q&amp;A, Keeps Toronto Listing - kalkine.ca",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTEp2em1VbmlCWXZ0OGliQ0JzN2Q2LTZ6VWVJQXdwcmJZc2JCS1dnNlJQMG42RC1iV1Z4N1N2LUJUcmVzZHYyT1N2dzlGejRFRVk5R3hzUHBXQkZSVUh6Q2tvUzZtMlFUMjdqVF9KUzN5bkQ5aF9taDFvU0xPSkV2eHc1Vy1vVThHcWJuQ3VLaVFqMnQxZC1USHl2LXp4bVRodUV1WF9GSDg5RmlTWXlWdVROSTJuMFVXYU",
+          "source": "kalkine.ca",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTEp2em1VbmlCWXZ0OGliQ0JzN2Q2LTZ6VWVJQXdwcmJZc2JCS1dnNlJQMG42RC1iV1Z4N1N2LUJUcmVzZHYyT1N2dzlGejRFRVk5R3hzUHBXQkZSVUh6Q2tvUzZtMlFUMjdqVF9KUzN5bkQ5aF9taDFvU0xPSkV2eHc1Vy1vVThHcWJuQ3VLaVFqMnQxZC1USHl2LXp4bVRodUV1WF9GSDg5RmlTWXlWdVROSTJuMFVXYU9UcG83cHYyU3hTSXVUbmNmUFYyYkFBaUtaMWtR?oc=5",
+          "sourceKey": "brag_official"
+        },
+        {
           "date": "2026-12-09",
-          "title": "Bragg Gaming Group downgraded by Maxim Group - Quantisnow",
-          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxOVkZPemx0engtYjY1eU5DMEZtTzdMelQ2LVhNZGVTZFFmNElBN19MZU5zbHZSbEE4alJkeG4zQU1reFlqczlZYUdybUsxd0xUR0FkbUhKaHhJanY0UHN6UVJKdVBaUmkzTHd4WXZVNXRLc05wY2pFN3dZWXVYa1BzNDBoYmdfQWxiQW9jMlhqVVg?oc=5\" target=\"_blank\">Bragg Gaming Group downgraded by",
-          "source": "Quantisnow",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVkZPemx0engtYjY1eU5DMEZtTzdMelQ2LVhNZGVTZFFmNElBN19MZU5zbHZSbEE4alJkeG4zQU1reFlqczlZYUdybUsxd0xUR0FkbUhKaHhJanY0UHN6UVJKdVBaUmkzTHd4WXZVNXRLc05wY2pFN3dZWXVYa1BzNDBoYmdfQWxiQW9jMlhqVVg?oc=5",
+          "title": "Maxim Group downgrades Bragg Gaming Group to Hold from Buy - TradingView",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQY0VjcDhuTmRPYV9aMTBwbkthcFV1VXQ4YXhGdExvSDNPeklDSFU5Z2JkVDdaNVp5TkFjdEtTOEFXUGVXeXRtdVFxeFZJTXZTODEtdXhkX1Mwa1F3Y05BR2NQX0g3eEozNTFqOXAyYjVFczBRMFdLdWd3UDdFeXY5MHdENkVuRUhkcFhRWEkxOVd5azB3NV9TZ3ZSbTNPdzdmZjhLbmlQZk9xYnNsSVJqQUVvVS1iSU85R1",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY0VjcDhuTmRPYV9aMTBwbkthcFV1VXQ4YXhGdExvSDNPeklDSFU5Z2JkVDdaNVp5TkFjdEtTOEFXUGVXeXRtdVFxeFZJTXZTODEtdXhkX1Mwa1F3Y05BR2NQX0g3eEozNTFqOXAyYjVFczBRMFdLdWd3UDdFeXY5MHdENkVuRUhkcFhRWEkxOVd5azB3NV9TZ3ZSbTNPdzdmZjhLbmlQZk9xYnNsSVJqQUVvVS1iSU85R1hOTg?oc=5",
           "sourceKey": "brag_official"
         },
         {
@@ -221,14 +229,6 @@ window.intelData = {
           "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFBiZ2pVeEsxdnhCTnFBN3NROWs3cVVFYW1PSmMyTkVyLVNJS1hIWFlzQW56MHdocXI1UW8zWGY0OG4taHBCeGpuVGc4TXdVTmp1d2FYNk5HSHFoTjlzT1JuLTlMR3hHRHcyc1lycWdvTlRKSTEyOVRKMFl3?oc=5\" target=\"_blank\">Bragg Gaming to stop trading on Nasdaq from December 23</a>&nbs",
           "source": "AffPapa",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBiZ2pVeEsxdnhCTnFBN3NROWs3cVVFYW1PSmMyTkVyLVNJS1hIWFlzQW56MHdocXI1UW8zWGY0OG4taHBCeGpuVGc4TXdVTmp1d2FYNk5HSHFoTjlzT1JuLTlMR3hHRHcyc1lycWdvTlRKSTEyOVRKMFl3?oc=5",
-          "sourceKey": "brag_official"
-        },
-        {
-          "date": "2026-12-07",
-          "title": "Bragg Gaming Group Publishes Shareholder Q&amp;A on Nasdaq Delisting - Yahoo Finance UK",
-          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxONXNpRW1kTm9NcnAwd3lRZWR4dUVrUjQxeHQ1aElGSlhtREFabWhrUnpldW8xNXRaUnV5ZzdTZGczSENYVEU2a1IycDBNTXQ3bGs0LS1PS1MxNXduVzBGaV9mcUExY3B2a3VSRmt5THhVZi03MGR5SFFCU1RkU05MWFRFcmwzRzlWSlRaMWF6dWItb28?oc=5\" target=\"_blank\">Bragg Gaming Group Publishes",
-          "source": "Yahoo Finance UK",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONXNpRW1kTm9NcnAwd3lRZWR4dUVrUjQxeHQ1aElGSlhtREFabWhrUnpldW8xNXRaUnV5ZzdTZGczSENYVEU2a1IycDBNTXQ3bGs0LS1PS1MxNXduVzBGaV9mcUExY3B2a3VSRmt5THhVZi03MGR5SFFCU1RkU05MWFRFcmwzRzlWSlRaMWF6dWItb28?oc=5",
           "sourceKey": "brag_official"
         },
         {
@@ -266,9 +266,17 @@ window.intelData = {
         {
           "date": "2026-12-07",
           "title": "Bragg Gaming to delist from Nasdaq by December 23, 2026 - StreetInsider",
-          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNQmh0R19LUmNhaVRIR2F0WUdZZ2lSZzhWYm01VV9FZWlwbFN0Ni1GeGJmSFJyOENKVkRxU2hwSGExNHdwT1BnazdLT1ZhM043NlExUzBNRlBXc0drT3FGd2xhcUZtcFc3a01XcWJSVllqNkdzT25tak1VYUtwVjBPendZMWFJZEZsZ0g0WnQtRmd2Y1NOWjM5RU56SVdTYlhvUm9fMjFlWDZYRG9CazgyZ0xib2Jfdmc?oc",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNbENVZFpjVDFETXFsQUt1WnlmUUhDUFQtUlJFN2ZXX1BXcjQ2dkhYNjB2ZlR1Z3RqRVNtdHhaTzZ0NG9sRm9taTBQSTRuN1J4TTdaZkJuVm11cm1yS2NKMGlNU2tUOUxvTTVudURGT1lMb1hhRVpXU3NvZXhnbl80VWlIZkpPRGp3dE5NSWxXdW4xOUwtRW4tbTU4UnRiSlhNeDFkT1Y1RHZoLUYxNExDX1JKTU4?oc=5\" ",
           "source": "StreetInsider",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQmh0R19LUmNhaVRIR2F0WUdZZ2lSZzhWYm01VV9FZWlwbFN0Ni1GeGJmSFJyOENKVkRxU2hwSGExNHdwT1BnazdLT1ZhM043NlExUzBNRlBXc0drT3FGd2xhcUZtcFc3a01XcWJSVllqNkdzT25tak1VYUtwVjBPendZMWFJZEZsZ0g0WnQtRmd2Y1NOWjM5RU56SVdTYlhvUm9fMjFlWDZYRG9CazgyZ0xib2Jfdmc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbENVZFpjVDFETXFsQUt1WnlmUUhDUFQtUlJFN2ZXX1BXcjQ2dkhYNjB2ZlR1Z3RqRVNtdHhaTzZ0NG9sRm9taTBQSTRuN1J4TTdaZkJuVm11cm1yS2NKMGlNU2tUOUxvTTVudURGT1lMb1hhRVpXU3NvZXhnbl80VWlIZkpPRGp3dE5NSWxXdW4xOUwtRW4tbTU4UnRiSlhNeDFkT1Y1RHZoLUYxNExDX1JKTU4?oc=5",
+          "sourceKey": "brag_official"
+        },
+        {
+          "date": "2026-11-13",
+          "title": "Bragg Gaming Group Reports Third Quarter 2026 Financial Results - Yahoo Finance",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQNGswVnBzd0pOVnJIaWFMQjZNQmZ2ZTRzX1ZYdDdtVWE4QUkwVDVWSkpDVlphaUZScXJYa0M0ajBIVDBkZWtTWnJOSDJRUDRPRkZjYUcxNEpFMndZaE9oQVV0U1pzMlIwcTVyUVVjRVM2b2pKNHdETmNqc1FtZkdEd3dSb3U0OUNsdXZCZzlHeFJTY2JMSm9UbGZiTHNHZw?oc=5\" target=\"_blank\">Bragg Gaming ",
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNGswVnBzd0pOVnJIaWFMQjZNQmZ2ZTRzX1ZYdDdtVWE4QUkwVDVWSkpDVlphaUZScXJYa0M0ajBIVDBkZWtTWnJOSDJRUDRPRkZjYUcxNEpFMndZaE9oQVV0U1pzMlIwcTVyUVVjRVM2b2pKNHdETmNqc1FtZkdEd3dSb3U0OUNsdXZCZzlHeFJTY2JMSm9UbGZiTHNHZw?oc=5",
           "sourceKey": "brag_official"
         }
       ]
@@ -287,12 +295,20 @@ window.intelData = {
           "sourceKey": "igaming_market"
         },
         {
-          "date": "2026-12-08",
-          "title": "Brazilian betting ban has caused a turnaround in sports sponsorship",
-          "summary_he": "Palmeiras opted for a pragmatic response to Brazil's betting ban, securing new sponsorship revenue while keeping the door open to Sportingbet.",
-          "source": "igamingbusiness.com",
-          "url": "https://igamingbusiness.com/marketing-affiliates/sportingbet-relinquishes-sponsorship-space-palmeiras/",
-          "sourceKey": "igaming_market"
+          "date": "2026-12-10",
+          "title": "Did Brazil ruin LatAm’s reputation? GR8_TECH CSO reviews 2026 in iGaming",
+          "summary_he": "2026 has been a true whirlwind of a year for the online sports betting and casino sector. With regulatory developments, major sporting events and unprecedented levels of technological development, now seems a good time to sit back and take stock of the events.&#160; Yevhen Krazhan, Chief Sales Offic",
+          "source": "sbcnews.co.uk",
+          "url": "https://sbcnews.co.uk/features/2026/12/10/gr8-tech-cso-review-2026-igaming/",
+          "sourceKey": "sbc_news"
+        },
+        {
+          "date": "2026-12-10",
+          "title": "Vote on Brazil’s betting ban delayed until 2027 as fiscal package takes priority",
+          "summary_he": "",
+          "source": "yogonet.com",
+          "url": "https://www.yogonet.com/international/news/2026/12/10/127688-vote-on-brazils-betting-ban-delayed-until-2027-as-fiscal-package-takes-priority",
+          "sourceKey": "yogonet"
         }
       ]
     },
@@ -301,6 +317,14 @@ window.intelData = {
       "icon": "🇺🇸",
       "color": "rgba(33,150,243,0.12)",
       "articles": [
+        {
+          "date": "2026-12-09",
+          "title": "Predictstreet and Wire Markets agree alliance to pursue regulated prediction markets",
+          "summary_he": "The Gibraltar-based operators will combine technology, trading and media capabilities as they seek to enter new markets.",
+          "source": "igamingbusiness.com",
+          "url": "https://igamingbusiness.com/prediction-markets/predictstreet-wire-markets-agree-alliance-pursue-regulated-prediction-markets/",
+          "sourceKey": "igaming_market"
+        },
         {
           "date": "2026-12-08",
           "title": "AGA: 28% of prediction market users view sports contracts as investments",
@@ -318,28 +342,20 @@ window.intelData = {
           "sourceKey": "igaming_market"
         },
         {
-          "date": "2026-12-08",
-          "title": "CFTC nominations approved by Senate as Kalshi wants SCOTUS to hold off for now",
-          "summary_he": "The number of sitting CFTC commissioners has tripled from one to three.",
-          "source": "igamingbusiness.com",
-          "url": "https://igamingbusiness.com/prediction-markets/senate-cftc-kalshi-scotus/",
-          "sourceKey": "igaming_market"
-        },
-        {
-          "date": "2026-12-09",
-          "title": "Polymarket makes direct prediction markets pitch to Brussels",
-          "summary_he": "Polymarket has taken its case straight to the European Commission (EC) in a bid to convince EU authorities that its event contract prediction markets products should be regulated as a form of financial service. The prediction markets venture made its case at the eighth Blockchain for Europe Summit, ",
+          "date": "2026-12-10",
+          "title": "Spain sanctions 10 illegal gambling firms to tune of €45m",
+          "summary_he": "The Spanish government has issued sanctions against 17 companies totalling €47.3m (£39.5m) after concluding several investigations taking place over the past six months. Sanctioned companies include prediction markets platform Kalshi, which was hit with a €5m fine after the Ministry of Consumer Affa",
           "source": "sbcnews.co.uk",
-          "url": "https://sbcnews.co.uk/technology/2026/12/09/polymarket-ec-pitch/",
+          "url": "https://sbcnews.co.uk/igaming/2026/12/10/spain-illegal-gambling-sanctions/",
           "sourceKey": "sbc_news"
         },
         {
-          "date": "2026-12-09",
-          "title": "Nebraska Casino GGR Increases in October",
-          "summary_he": "The Nebraska Racing and Gaming Commission has published a report detailing the casino sector’s performance for the month of October. Figures show a double-digit increase in revenue, with slots emerging as the leading vertical. Casino GGR Was on the Rise in October According to the Nebraska Racing an",
-          "source": "gamblingnews.com",
-          "url": "https://www.gamblingnews.com/news/nebraska-casino-ggr-increases-in-october/",
-          "sourceKey": "gambling_news"
+          "date": "2026-12-10",
+          "title": "Local prediction market applies for licence in Finland",
+          "summary_he": "A prediction market startup has applied for a commercial licence in Finland ahead of the country’s gambling market liberalisation. Povaamo, an operator founded in Finland itself, has become the first company to attempt to gain a licence in the country in time for its shift to a multi-licence market ",
+          "source": "sbcnews.co.uk",
+          "url": "https://sbcnews.co.uk/sportsbook/2026/12/10/finland-prediction-market/",
+          "sourceKey": "sbc_news"
         }
       ]
     },
@@ -349,44 +365,44 @@ window.intelData = {
       "color": "rgba(156,39,176,0.12)",
       "articles": [
         {
-          "date": "2026-12-08",
-          "title": "Bulgarian parliament edging closer to outlaw gambling advertising",
-          "summary_he": "Last week, the Bulgaria's parliamentary Budget and Finance Committee approved the second reading with some notable amendments to licensed affiliates marketing.",
+          "date": "2026-12-09",
+          "title": "Swedish court upholds interim licence suspension for Charm Entertainment",
+          "summary_he": "The administrative court has rejected Charm Entertainment AB’s appeal, leaving the company unable to conduct licensed gambling while the Swedish Gambling Authority considers whether to revoke its licences permanently.",
           "source": "igamingbusiness.com",
-          "url": "https://igamingbusiness.com/legal-compliance/bulgarian-parliament-debate-final-amendments-gambling-reforms/",
-          "sourceKey": "igaming_market"
-        },
-        {
-          "date": "2026-12-08",
-          "title": "Turkish MP during heated gambling debate in parliament: ‘All mobile phones have turned into Las Vegas casinos’",
-          "summary_he": "MP Mehmet Emin Ekmen also pushed for a gambling advertisement ban over further regulation of its tax.",
-          "source": "igamingbusiness.com",
-          "url": "https://igamingbusiness.com/legal-compliance/turkish-mp-during-heated-gambling-debate-in-parliament-all-mobile-phones-have-turned-into-las-vegas-casinos/",
+          "url": "https://igamingbusiness.com/legal-compliance/swedish-court-upholds-interim-licence-suspension-for-charm-entertainment/",
           "sourceKey": "igaming_market"
         },
         {
           "date": "2026-12-09",
-          "title": "New licence strips Finland’s state operator of online exclusivity",
-          "summary_he": "Finland’s state monopoly operator Veikkaus has secured a new betting and iGaming licence as it awaits international competition once the market opens up in 2027. Coming next July, recently-adopted reforms will see Veikkaus’ monopoly broken down to allow for the liberalisation and regulation of the m",
-          "source": "sbcnews.co.uk",
-          "url": "https://sbcnews.co.uk/latestnews/2026/12/09/veikkaus-finland-licence/",
-          "sourceKey": "sbc_news"
+          "title": "Major advertising study puts Germany’s sports betting rules under scrutiny",
+          "summary_he": "A major new study on advertising commissioned by Germany’s gambling regulator has found no link between advertising for licensed operators and a rise in gambling-related disorders, but also found limited effects on channelisation. The GGL has pledged to look more closely at the rules.",
+          "source": "igamingbusiness.com",
+          "url": "https://igamingbusiness.com/sports-betting/major-advertising-study-puts-germanys-sports-betting-rules-under-scrutiny/",
+          "sourceKey": "igaming_market"
         },
         {
           "date": "2026-12-09",
-          "title": "Bulgaria adopts sweeping gambling ad ban",
-          "summary_he": "Bulgaria has voted in favour of a reformed Gambling Act, introducing severe restrictions on gambling advertising and new taxes around gambling and affiliate licensing. Restrictions include a ban on gambling promotions across media, digital communication channels, TV, radio, print, and public adverti",
-          "source": "sbcnews.co.uk",
-          "url": "https://sbcnews.co.uk/marketing/2026/12/09/bulgaria-gambling-marketing-4/",
-          "sourceKey": "sbc_news"
+          "title": "Ugandan MPs back law change to catch up with online betting",
+          "summary_he": "Uganda's parliament has backed a review of the gaming law to cover online betting and give the regulator tougher enforcement powers.",
+          "source": "igamingbusiness.com",
+          "url": "https://igamingbusiness.com/legal-compliance/uganda-mps-gaming-law-online-betting/",
+          "sourceKey": "igaming_market"
         },
         {
-          "date": "2026-12-09",
-          "title": "SBC Summit Europe 2027 lines up more than 200 speakers to debate tax, regulation and AI",
-          "summary_he": "",
-          "source": "yogonet.com",
-          "url": "https://www.yogonet.com/international/news/2026/12/09/127652-sbc-summit-europe-2027-lines-up-more-than-200-speakers-to-debate-tax-regulation-and-ai",
-          "sourceKey": "yogonet"
+          "date": "2026-12-10",
+          "title": "Austria to End Online Gambling Monopoly from 2027",
+          "summary_he": "On 9 December, the National Council passed a sweeping reform of Austria’s Gambling Act and the country is now set to end its long-running online gambling monopoly. The legislation will bring in a multi-operator licensing system, which will allow international companies to apply for permission to off",
+          "source": "gamblingnews.com",
+          "url": "https://www.gamblingnews.com/news/austria-to-end-online-gambling-monopoly-from-2027/",
+          "sourceKey": "gambling_news"
+        },
+        {
+          "date": "2026-12-10",
+          "title": "Germany to Review Sports Betting Advertising Rules After New Study",
+          "summary_he": "Germany&#8217;s gambling regulator is considering a closer look at sports betting advertising restrictions following a major study which found potential risks for vulnerable groups. The research found little evidence that advertising affects gambling participation in the general population but noted",
+          "source": "gamblingnews.com",
+          "url": "https://www.gamblingnews.com/news/germany-to-review-sports-betting-advertising-rules-after-new-study/",
+          "sourceKey": "gambling_news"
         }
       ]
     },
@@ -396,52 +412,73 @@ window.intelData = {
       "color": "rgba(0,230,118,0.12)",
       "articles": [
         {
-          "date": "2026-12-08",
-          "title": "List of approved Finnish gambling licences",
-          "summary_he": "Consult our manually verified list of companies that have received gambling licences for Finland's upcoming market launch.",
+          "date": "2026-12-10",
+          "title": "A Mimosa, a lunch tab and a guilty plea: Ex-NBA G Beasley admits to manipulating prop on frenetic day",
+          "summary_he": "Malik Beasley consumed a morning Mimosa on Wednesday, hours before admitting in Court to manipulating his stats to assist a group of bettors who wagered on his props",
           "source": "igamingbusiness.com",
-          "url": "https://igamingbusiness.com/legal-compliance/list-of-approved-finnish-gambling-licences/",
-          "sourceKey": "igaming_market"
-        },
-        {
-          "date": "2026-12-08",
-          "title": "Monopoly Veikkaus granted three licences in Finland’s market liberalisation",
-          "summary_he": "Veikkaus also submitted an application for its new venture Viabet to win a licence but that was not included in the approvals this week.",
-          "source": "igamingbusiness.com",
-          "url": "https://igamingbusiness.com/legal-compliance/former-monopoly-veikkaus-granted-three-licences-finlands/",
-          "sourceKey": "igaming_market"
-        },
-        {
-          "date": "2026-12-07",
-          "title": "Jury convicts MLB All-Star pitcher Clase on all counts in pitch-rigging case",
-          "summary_he": "The two-time AL reliever of the year faces a lengthy prison sentence after a jury convicted him on all four charges on Monday.",
-          "source": "igamingbusiness.com",
-          "url": "https://igamingbusiness.com/sports-betting/jury-convicts-mlb-all-star-p-clase-on-all-counts-in-pitch-rigging-case/",
+          "url": "https://igamingbusiness.com/sports-betting/malik-beasley-guilty-plea-december-2026/",
           "sourceKey": "igaming_market"
         },
         {
           "date": "2026-12-09",
-          "title": "A journey through the iGaming world in 2026 with BetConstruct AI’s Lena Yasir",
-          "summary_he": "",
-          "source": "sbcnews.co.uk",
-          "url": "https://betconstruct.sbcnews.co.uk/featured/interviews/2026/12/09/igaming-world-2026-betconstruct-ai-lena-yasir/",
-          "sourceKey": "sbc_news"
+          "title": "Beyond more games: How Games Global creates market-specific value",
+          "summary_he": "International reach does not guarantee local relevance. Games Global chief executive Walter Bugno explains how suppliers can combine scale, market knowledge and innovation beyond individual games to create value in different jurisdictions.",
+          "source": "igamingbusiness.com",
+          "url": "https://igamingbusiness.com/gaming/games-global-market-specific-value/",
+          "sourceKey": "igaming_market"
         },
         {
           "date": "2026-12-09",
-          "title": "SOFTSWISS and BGaming: game providers and the affiliate crossover",
-          "summary_he": "Game providers used to be content suppliers. The 2027 iGaming Trends report says they are now entering affiliate marketing, offering audience data, promotable products and co-created conversion tools. In conversation with iGaming Expert, Khoren Ispiryan, Team Lead of Sales at SOFTSWISS, and Kate Put",
+          "title": "Estonia’s gambling tax to remain at 5.5% as bill clears first reading",
+          "summary_he": "Deadline for amendments to the bill is set for Wednesday 9 December.",
+          "source": "igamingbusiness.com",
+          "url": "https://igamingbusiness.com/legal-compliance/estonias-gambling-tax-to-remain-at-5-5-as-bill-clears-first-reading/",
+          "sourceKey": "igaming_market"
+        },
+        {
+          "date": "2026-12-10",
+          "title": "Flutter spooked by $1.2bn global tax liabilities",
+          "summary_he": "Flutter Entertainment faces tax combined tax liabilities of $1.2bn (£920m) according to a filing with the US Securities and Exchange Commission (SEC). The SEC filing revealed four tax challenges the NYSE group is contending with in the UK, Australia, India and the US. The exposure burdens Flutter ac",
           "source": "sbcnews.co.uk",
-          "url": "https://sbcnews.co.uk/affiliatenews/2026/12/09/softswiss-bgaming-igaming/",
+          "url": "https://sbcnews.co.uk/igaming/2026/12/10/flutter-tax-spook/",
           "sourceKey": "sbc_news"
         },
         {
-          "date": "2026-12-09",
-          "title": "Gambling in the &#8216;consumer crossfire&#8217; of the EU’s Digital Fairness Act",
-          "summary_he": "European gambling law expert Claire Pinson-Bessonnet examines how Brussels’ proposals will reshape the way gambling designs its products, offers and handles its use of consumer data. To its critics (and there are many), the European Union (EU) is regarded as too big a monolith to deal with modern co",
+          "date": "2026-12-10",
+          "title": "OLBG moves to employee trust to preserve full independence",
+          "summary_he": "Online Betting Guide (OLBG) has transformed its business to an employee ownership trust (EOT) as its business continues to grow while remaining an independent igaming media business. Founded in 2002 by online entrepreneur Antony Portno, OLBG was among the early UK gambling community portals, with a ",
           "source": "sbcnews.co.uk",
-          "url": "https://sbcnews.co.uk/features/comment/2026/12/09/gambling-eu-crossfire/",
+          "url": "https://sbcnews.co.uk/affiliatenews/2026/12/10/olbg-trust-2027/",
           "sourceKey": "sbc_news"
+        },
+        {
+          "date": "2026-12-10",
+          "title": "Ambitious Games Studio Startup Playzaar Debuts with Silverspin",
+          "summary_he": "Playzaar, a fresh online casino content provider, announced that it has officially launched its player-first games with iGaming company Silverspin. This was called the first step in Playzaar’s plan to revitalize the sector and bring new energy to the modern casino lobby. Playzaar’s Games Follow a “F",
+          "source": "gamblingnews.com",
+          "url": "https://www.gamblingnews.com/news/ambitious-games-studio-startup-playzaar-debuts-with-silverspin/",
+          "sourceKey": "gambling_news"
+        }
+      ]
+    },
+    "social_media": {
+      "title": "BRAG ברשתות החברתיות",
+      "icon": "💬",
+      "color": "rgba(255,214,0,0.15)",
+      "articles": [
+        {
+          "date": "2026-12-10",
+          "title": "Reddit: 5 treasures baccarat",
+          "summary_he": "תקציר לא זמין (שגיאת AI)",
+          "source": "Reddit r/onlinegambling",
+          "url": "https://www.reddit.com/r/onlinegambling/comments/1yho7s1/5_treasures_baccarat/"
+        },
+        {
+          "date": "2026-12-09",
+          "title": "Reddit: I'm not sure about how I should feel about this win.",
+          "summary_he": "תקציר לא זמין (שגיאת AI)",
+          "source": "Reddit r/onlinegambling",
+          "url": "https://www.reddit.com/r/onlinegambling/comments/1ygisrd/im_not_sure_about_how_i_should_feel_about_this_win/"
         }
       ]
     }
