@@ -9,7 +9,7 @@ window.intelData = {
     "volume": "78,200",
     "marketCap": "$14M",
     "yoyChange": "-83%",
-    "updatedAt": "12.12.2026 · 21:33",
+    "updatedAt": "13.12.2026 · 20:54",
     "dayHigh": "$0.49",
     "dayLow": "$0.41",
     "changeTSX": "+0.06",
@@ -59,7 +59,7 @@ window.intelData = {
     "sentimentLabel": "מעורב-חיובי",
     "opinions": [
       {
-        "text": "אין עדכונים משמעותיים על BRAG היום. משקיעים מציינים יציבות ללא תנודות חדות.",
+        "text": "אין אזכורים משמעותיים על BRAG ב-X היום. דיונים כלליים על ביצועי המניה.",
         "platform": "X/Grok · brag stock"
       },
       {
@@ -67,23 +67,16 @@ window.intelData = {
         "platform": "X/Grok · us regulation"
       },
       {
-        "text": "שיחות על רישיונות חדשים בברזיל נמשכות. אכיפה עדיין בשלבים מוקדמים.",
+        "text": "שיחות על רגולציה ורישיונות בברזיל, ללא עדכונים ספציפיים.",
         "platform": "X/Grok · brazil market"
       },
       {
-        "text": "אין חידושי רישיונות מדווחים היום. BetCity לא מוזכרת.",
+        "text": "אין חידושי רישיונות או אכיפה חדשים בהולנד.",
         "platform": "X/Grok · netherlands ksa"
       },
       {
-        "text": "עסקאות קטנות ושותפויות שגרתיות. מגמות כלליות יציבות.",
+        "text": "מגמות כלליות ללא עסקאות בולטות.",
         "platform": "X/Grok · igaming industry"
-      },
-      {
-        "text": "$GRPN $DETX $KVHI $CSAI $BRAG ^",
-        "platform": "StockTwits · $BRAG",
-        "sentiment": "Bullish",
-        "date": "2026-12-11T21:43:20Z",
-        "username": "ReversalRuler"
       },
       {
         "text": "A broad sell-off Monday: all 27 PRISM indexes finished lower as selling reached every sector. \n \nComms &amp; media (-0.52%), pet care (-0.90%) and fintech (-0.96%) held up best, while EV (-7.81%) and crypto mining (-7.12%) fell the most. \n \nBiggest single-stock moves:  \n$XTND +33.15% and $DOGZ +17.8",
@@ -147,6 +140,13 @@ window.intelData = {
         "sentiment": null,
         "date": "2026-11-12T18:14:17Z",
         "username": "eWhispers"
+      },
+      {
+        "text": "$BRAG - Looks like Bragg turned out to be a ShitCo after all...at least if wasn&#39;t quite the FUNFF level of ShitCo.",
+        "platform": "StockTwits · $BRAG",
+        "sentiment": null,
+        "date": "2026-11-11T14:33:10Z",
+        "username": "MrHamilton"
       }
     ]
   },
@@ -166,7 +166,7 @@ window.intelData = {
   ],
   "xIntelligence": {
     "brag_stock": {
-      "summary": "אין עדכונים משמעותיים על BRAG היום. משקיעים מציינים יציבות ללא תנודות חדות.",
+      "summary": "אין אזכורים משמעותיים על BRAG ב-X היום. דיונים כלליים על ביצועי המניה.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
@@ -176,17 +176,17 @@ window.intelData = {
       "breaking": ""
     },
     "brazil_market": {
-      "summary": "שיחות על רישיונות חדשים בברזיל נמשכות. אכיפה עדיין בשלבים מוקדמים.",
+      "summary": "שיחות על רגולציה ורישיונות בברזיל, ללא עדכונים ספציפיים.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
     "netherlands_ksa": {
-      "summary": "אין חידושי רישיונות מדווחים היום. BetCity לא מוזכרת.",
+      "summary": "אין חידושי רישיונות או אכיפה חדשים בהולנד.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
     "igaming_industry": {
-      "summary": "עסקאות קטנות ושותפויות שגרתיות. מגמות כלליות יציבות.",
+      "summary": "מגמות כלליות ללא עסקאות בולטות.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
@@ -241,10 +241,26 @@ window.intelData = {
         },
         {
           "date": "2026-12-07",
-          "title": "Bragg Gaming Group announces Nasdaq exit and $3 million loan facility - gamingintelligence.com",
+          "title": "Bragg Gaming to Pull Stock From Nasdaq, Chairman Offers Up to $3M in Financing - Casino.org",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWC1hMGJka0RvVm82OVphWWlQM2tTLURsY1FLcWo5MEpvNnZyemdOaHd5S29nT09Nd3lndDNxY0hvbURPZ1FiMDhXQngteFpTS2VTLUFqel83T0hyS0FEQ0hNWWVhaUNBNjRub21pTWx3cHdKaS1VWmtGbFNNemQ4U09TSG9WM20tbU1ZbU5nemVHR2FIX09NQlIzUE0xb2FzOUJLZnNSdzY?oc=5\" target=\"_blank\">",
+          "source": "Casino.org",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWC1hMGJka0RvVm82OVphWWlQM2tTLURsY1FLcWo5MEpvNnZyemdOaHd5S29nT09Nd3lndDNxY0hvbURPZ1FiMDhXQngteFpTS2VTLUFqel83T0hyS0FEQ0hNWWVhaUNBNjRub21pTWx3cHdKaS1VWmtGbFNNemQ4U09TSG9WM20tbU1ZbU5nemVHR2FIX09NQlIzUE0xb2FzOUJLZnNSdzY?oc=5",
+          "sourceKey": "brag_official"
+        },
+        {
+          "date": "2026-12-07",
+          "title": "Bragg Gaming Group announces Nasdaq exit and $3 million loan facility - Gaming Intelligence",
           "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRTVtRVRubWozRjB6V0xlVmhDQ3JfXzJYbmo3ejlER2tCWXNlV0tvTGJQT3VkdzNldlZLUENXVTZuYXVoNVhya1phMzl0cE1hamN0NndSQ1VzcnQ4al9zaE95dnI2RXYzNklSZWxXS1IyY2J0MjR4Rmh5b2UwXzNnQVVWRUdoZUdkd1Zhc3p2a3NqX3hfbTQzMC1YbWFncE5GWGpoLW9WOEdfS21DNkl0WmJlandxU3JRZ1",
-          "source": "gamingintelligence.com",
+          "source": "Gaming Intelligence",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRTVtRVRubWozRjB6V0xlVmhDQ3JfXzJYbmo3ejlER2tCWXNlV0tvTGJQT3VkdzNldlZLUENXVTZuYXVoNVhya1phMzl0cE1hamN0NndSQ1VzcnQ4al9zaE95dnI2RXYzNklSZWxXS1IyY2J0MjR4Rmh5b2UwXzNnQVVWRUdoZUdkd1Zhc3p2a3NqX3hfbTQzMC1YbWFncE5GWGpoLW9WOEdfS21DNkl0WmJlandxU3JRZ1BJ?oc=5",
+          "sourceKey": "brag_official"
+        },
+        {
+          "date": "2026-12-07",
+          "title": "Bragg Gaming publishes Q&amp;A on planned Nasdaq delisting - Investing.com",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQeUx5cUIzRkhuSWVSUWlPdTk1bEFwb1J6ZzVDZWZ1REk2T3EyTklSeVBUTE1mb01HZzBhNE55NlZlWTdHOHZxWEZJN2NnWFJjR2Q1NXJmNHNkajhab3JGUDNQSFluQTVaZW1GLS1CUVFqbW1BYTkxMHVYRnVkZ1BkNjkzZTY1QXVRM2pMMjRSeGFBaC1ZYVI1aUdKdjltTE11czVmQVRINGNiam1sVGRR?oc=5\" target=",
+          "source": "Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeUx5cUIzRkhuSWVSUWlPdTk1bEFwb1J6ZzVDZWZ1REk2T3EyTklSeVBUTE1mb01HZzBhNE55NlZlWTdHOHZxWEZJN2NnWFJjR2Q1NXJmNHNkajhab3JGUDNQSFluQTVaZW1GLS1CUVFqbW1BYTkxMHVYRnVkZ1BkNjkzZTY1QXVRM2pMMjRSeGFBaC1ZYVI1aUdKdjltTE11czVmQVRINGNiam1sVGRR?oc=5",
           "sourceKey": "brag_official"
         },
         {
@@ -257,18 +273,10 @@ window.intelData = {
         },
         {
           "date": "2026-12-07",
-          "title": "Bragg Gaming publishes Q&amp;A on planned Nasdaq delisting - Investing.com",
-          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQeUx5cUIzRkhuSWVSUWlPdTk1bEFwb1J6ZzVDZWZ1REk2T3EyTklSeVBUTE1mb01HZzBhNE55NlZlWTdHOHZxWEZJN2NnWFJjR2Q1NXJmNHNkajhab3JGUDNQSFluQTVaZW1GLS1CUVFqbW1BYTkxMHVYRnVkZ1BkNjkzZTY1QXVRM2pMMjRSeGFBaC1ZYVI1aUdKdjltTE11czVmQVRINGNiam1sVGRR?oc=5\" target=",
-          "source": "Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeUx5cUIzRkhuSWVSUWlPdTk1bEFwb1J6ZzVDZWZ1REk2T3EyTklSeVBUTE1mb01HZzBhNE55NlZlWTdHOHZxWEZJN2NnWFJjR2Q1NXJmNHNkajhab3JGUDNQSFluQTVaZW1GLS1CUVFqbW1BYTkxMHVYRnVkZ1BkNjkzZTY1QXVRM2pMMjRSeGFBaC1ZYVI1aUdKdjltTE11czVmQVRINGNiam1sVGRR?oc=5",
-          "sourceKey": "brag_official"
-        },
-        {
-          "date": "2026-11-13",
-          "title": "Bragg Gaming Group Reports Third Quarter 2026 Financial Results - Yahoo Finance",
-          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQNGswVnBzd0pOVnJIaWFMQjZNQmZ2ZTRzX1ZYdDdtVWE4QUkwVDVWSkpDVlphaUZScXJYa0M0ajBIVDBkZWtTWnJOSDJRUDRPRkZjYUcxNEpFMndZaE9oQVV0U1pzMlIwcTVyUVVjRVM2b2pKNHdETmNqc1FtZkdEd3dSb3U0OUNsdXZCZzlHeFJTY2JMSm9UbGZiTHNHZw?oc=5\" target=\"_blank\">Bragg Gaming ",
-          "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNGswVnBzd0pOVnJIaWFMQjZNQmZ2ZTRzX1ZYdDdtVWE4QUkwVDVWSkpDVlphaUZScXJYa0M0ajBIVDBkZWtTWnJOSDJRUDRPRkZjYUcxNEpFMndZaE9oQVV0U1pzMlIwcTVyUVVjRVM2b2pKNHdETmNqc1FtZkdEd3dSb3U0OUNsdXZCZzlHeFJTY2JMSm9UbGZiTHNHZw?oc=5",
+          "title": "Bragg Gaming Group announces intention to voluntarily delist its common shares from Nasdaq Global Select Market - Focus Gaming News",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE02OElEcm9pRUQ2ZUJiVG1TSG5ScVZSeFFBYjFBdWtVdXlZV05BYVB4UkZnaWtjTXY1N3NBVEYtUGNZMm1DR2VWQXRnc1p6dUZLN3FKZWY1U08tcWJnWlE?oc=5\" target=\"_blank\">Bragg Gaming Group announces intention to voluntarily delist its common shares from Nasdaq Global Se",
+          "source": "Focus Gaming News",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02OElEcm9pRUQ2ZUJiVG1TSG5ScVZSeFFBYjFBdWtVdXlZV05BYVB4UkZnaWtjTXY1N3NBVEYtUGNZMm1DR2VWQXRnc1p6dUZLN3FKZWY1U08tcWJnWlE?oc=5",
           "sourceKey": "brag_official"
         }
       ]
@@ -442,34 +450,6 @@ window.intelData = {
           "source": "sbcnews.co.uk",
           "url": "https://sbcnews.co.uk/southamerica/2026/12/11/ba-wins-2027/",
           "sourceKey": "sbc_news"
-        }
-      ]
-    },
-    "social_media": {
-      "title": "BRAG ברשתות החברתיות",
-      "icon": "💬",
-      "color": "rgba(255,214,0,0.15)",
-      "articles": [
-        {
-          "date": "2026-12-11",
-          "title": "Reddit: Online slot strategies bovada/ignition/cafecasino",
-          "summary_he": "תקציר לא זמין (שגיאת AI)",
-          "source": "Reddit r/onlinegambling",
-          "url": "https://www.reddit.com/r/onlinegambling/comments/1yhxpxb/online_slot_strategies_bovadaignitioncafecasino/"
-        },
-        {
-          "date": "2026-12-11",
-          "title": "Reddit: Stardust Casino Withdrawal",
-          "summary_he": "תקציר לא זמין (שגיאת AI)",
-          "source": "Reddit r/onlinegambling",
-          "url": "https://www.reddit.com/r/onlinegambling/comments/1yifpjh/stardust_casino_withdrawal/"
-        },
-        {
-          "date": "2026-12-11",
-          "title": "Reddit: The same 100% casino bonus can mean $2,500 or $5,000. Let me explain.",
-          "summary_he": "תקציר לא זמין (שגיאת AI)",
-          "source": "Reddit r/onlinegambling",
-          "url": "https://www.reddit.com/r/onlinegambling/comments/1yi59yi/the_same_100_casino_bonus_can_mean_2500_or_5000/"
         }
       ]
     }
