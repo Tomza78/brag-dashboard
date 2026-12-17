@@ -1,20 +1,20 @@
 window.intelData = {
   "stock": {
-    "price": "0.47",
-    "change": "-0.02",
-    "changePercent": "-3.09%",
+    "price": "0.49",
+    "change": "+0.00",
+    "changePercent": "+0.82%",
     "priceTSX": "0.71",
     "high52w": "$2.74",
     "low52w": "$0.36",
-    "volume": "64,484",
-    "marketCap": "$14M",
-    "yoyChange": "-83%",
-    "updatedAt": "16.12.2026 · 16:41",
+    "volume": "93,000",
+    "marketCap": "$15M",
+    "yoyChange": "-82%",
+    "updatedAt": "17.12.2026 · 12:22",
     "dayHigh": "$0.49",
-    "dayLow": "$0.46",
+    "dayLow": "$0.43",
     "changeTSX": "-0.01",
     "changePercentTSX": "-1.39%",
-    "volumeTSX": "30,657"
+    "volumeTSX": "43,700"
   },
   "chartData": {
     "priceLabels": [
@@ -51,7 +51,7 @@ window.intelData = {
       24,
       41,
       15,
-      31
+      44
     ]
   },
   "socialMedia": {
@@ -59,23 +59,23 @@ window.intelData = {
     "sentimentLabel": "מעורב-חיובי",
     "opinions": [
       {
-        "text": "אין עדכונים משמעותיים היום על מניית BRAG. משתמשים מזכירים בעיקר נתונים קודמים ללא תנודות חדשות.",
+        "text": "אין מידע עדכני זמין.",
         "platform": "X/Grok · brag stock"
       },
       {
-        "text": "דיונים מוגבלים על רגולציה בניו יורק. אין חקיקה חדשה שדווחה היום.",
+        "text": "אין מידע עדכני זמין.",
         "platform": "X/Grok · us regulation"
       },
       {
-        "text": "שיחות על רישיונות בברזיל נמשכות ללא אכיפה חדשה.",
+        "text": "אין מידע עדכני זמין.",
         "platform": "X/Grok · brazil market"
       },
       {
-        "text": "אין חידושי רישיונות או אכיפה בולטים בהולנד היום.",
+        "text": "אין מידע עדכני זמין.",
         "platform": "X/Grok · netherlands ksa"
       },
       {
-        "text": "מגמות כלליות יציבות ללא עסקאות חדשות.",
+        "text": "אין מידע עדכני זמין.",
         "platform": "X/Grok · igaming industry"
       },
       {
@@ -165,33 +165,33 @@ window.intelData = {
     }
   ],
   "xIntelligence": {
-    "top_alert": "",
     "brag_stock": {
-      "summary": "אין עדכונים משמעותיים היום על מניית BRAG. משתמשים מזכירים בעיקר נתונים קודמים ללא תנודות חדשות.",
-      "breaking": "",
-      "sentiment": "ניטרלי"
-    },
-    "brazil_market": {
-      "summary": "שיחות על רישיונות בברזיל נמשכות ללא אכיפה חדשה.",
-      "breaking": "",
-      "sentiment": "ניטרלי"
+      "summary": "אין מידע עדכני זמין.",
+      "sentiment": "ניטרלי",
+      "breaking": ""
     },
     "us_regulation": {
-      "summary": "דיונים מוגבלים על רגולציה בניו יורק. אין חקיקה חדשה שדווחה היום.",
-      "breaking": "",
-      "sentiment": "ניטרלי"
+      "summary": "אין מידע עדכני זמין.",
+      "sentiment": "ניטרלי",
+      "breaking": ""
+    },
+    "brazil_market": {
+      "summary": "אין מידע עדכני זמין.",
+      "sentiment": "ניטרלי",
+      "breaking": ""
     },
     "netherlands_ksa": {
-      "summary": "אין חידושי רישיונות או אכיפה בולטים בהולנד היום.",
-      "breaking": "",
-      "sentiment": "ניטרלי"
+      "summary": "אין מידע עדכני זמין.",
+      "sentiment": "ניטרלי",
+      "breaking": ""
     },
     "igaming_industry": {
-      "summary": "מגמות כלליות יציבות ללא עסקאות חדשות.",
-      "breaking": "",
-      "sentiment": "ניטרלי"
+      "summary": "אין מידע עדכני זמין.",
+      "sentiment": "ניטרלי",
+      "breaking": ""
     },
-    "overall_sentiment": "ניטרלי"
+    "overall_sentiment": "ניטרלי",
+    "top_alert": "אין גישה למידע בזמן אמת מ-X"
   },
   "sections": {
     "brag_official": {
@@ -200,11 +200,11 @@ window.intelData = {
       "color": "rgba(255,214,0,0.15)",
       "articles": [
         {
-          "date": "2026-12-14",
-          "title": "BRAG: Bragg Gaming deregisters unsold securities under 2021 F-10 shelf - Quantisnow",
-          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxONjNLOTIySEhFRVpTeUIycnRPSGx6OU4tdjl2N1lXUHVTdjBONFRGUmRTNWtjYUtxd2dwY1BlRWU3OWsteVBQZzdWemE4NEZfYmhGREQ1b3Roc0hJZEtzNE9TbTR1cUs4b3c0N1JzeGQxYk9RNHpLRDNUU0hicl83dGdmY2RLN3BKTERRUkxQTF9Ia29oeHc?oc=5\" target=\"_blank\">BRAG: Bragg Gaming dereg",
-          "source": "Quantisnow",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONjNLOTIySEhFRVpTeUIycnRPSGx6OU4tdjl2N1lXUHVTdjBONFRGUmRTNWtjYUtxd2dwY1BlRWU3OWsteVBQZzdWemE4NEZfYmhGREQ1b3Roc0hJZEtzNE9TbTR1cUs4b3c0N1JzeGQxYk9RNHpLRDNUU0hicl83dGdmY2RLN3BKTERRUkxQTF9Ia29oeHc?oc=5",
+          "date": "2026-12-15",
+          "title": "Bragg Gaming Group Inc. Common Shares (BRAG) Stock Price and Data - Business Insider",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NTWNyVi1kQVJMWkpXS0lJQmh2dEFfaklhWDhYWUtzR0I1ZlFDd0hybDV3Qm5tbzcyTThRakdVMmlEYTN3cWNFMmxEb2RIWWpfTzZaRnZfa2VLSmdCMjNaa1A0amk4M0F4?oc=5\" target=\"_blank\">Bragg Gaming Group Inc. Common Shares (BRAG) Stock Price and Data</a>&nbsp;&nbsp;<font ",
+          "source": "Business Insider",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NTWNyVi1kQVJMWkpXS0lJQmh2dEFfaklhWDhYWUtzR0I1ZlFDd0hybDV3Qm5tbzcyTThRakdVMmlEYTN3cWNFMmxEb2RIWWpfTzZaRnZfa2VLSmdCMjNaa1A0amk4M0F4?oc=5",
           "sourceKey": "brag_official"
         },
         {
@@ -216,11 +216,11 @@ window.intelData = {
           "sourceKey": "brag_official"
         },
         {
-          "date": "2026-12-09",
-          "title": "Maxim Group downgrades Bragg Gaming Group to Hold from Buy - TradingView",
-          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQY0VjcDhuTmRPYV9aMTBwbkthcFV1VXQ4YXhGdExvSDNPeklDSFU5Z2JkVDdaNVp5TkFjdEtTOEFXUGVXeXRtdVFxeFZJTXZTODEtdXhkX1Mwa1F3Y05BR2NQX0g3eEozNTFqOXAyYjVFczBRMFdLdWd3UDdFeXY5MHdENkVuRUhkcFhRWEkxOVd5azB3NV9TZ3ZSbTNPdzdmZjhLbmlQZk9xYnNsSVJqQUVvVS1iSU85R1",
-          "source": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY0VjcDhuTmRPYV9aMTBwbkthcFV1VXQ4YXhGdExvSDNPeklDSFU5Z2JkVDdaNVp5TkFjdEtTOEFXUGVXeXRtdVFxeFZJTXZTODEtdXhkX1Mwa1F3Y05BR2NQX0g3eEozNTFqOXAyYjVFczBRMFdLdWd3UDdFeXY5MHdENkVuRUhkcFhRWEkxOVd5azB3NV9TZ3ZSbTNPdzdmZjhLbmlQZk9xYnNsSVJqQUVvVS1iSU85R1hOTg?oc=5",
+          "date": "2026-12-14",
+          "title": "BRAG: Bragg Gaming deregisters unsold securities under 2021 F-10 shelf - Quantisnow",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxONjNLOTIySEhFRVpTeUIycnRPSGx6OU4tdjl2N1lXUHVTdjBONFRGUmRTNWtjYUtxd2dwY1BlRWU3OWsteVBQZzdWemE4NEZfYmhGREQ1b3Roc0hJZEtzNE9TbTR1cUs4b3c0N1JzeGQxYk9RNHpLRDNUU0hicl83dGdmY2RLN3BKTERRUkxQTF9Ia29oeHc?oc=5\" target=\"_blank\">BRAG: Bragg Gaming dereg",
+          "source": "Quantisnow",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONjNLOTIySEhFRVpTeUIycnRPSGx6OU4tdjl2N1lXUHVTdjBONFRGUmRTNWtjYUtxd2dwY1BlRWU3OWsteVBQZzdWemE4NEZfYmhGREQ1b3Roc0hJZEtzNE9TbTR1cUs4b3c0N1JzeGQxYk9RNHpLRDNUU0hicl83dGdmY2RLN3BKTERRUkxQTF9Ia29oeHc?oc=5",
           "sourceKey": "brag_official"
         },
         {
@@ -240,19 +240,19 @@ window.intelData = {
           "sourceKey": "brag_official"
         },
         {
-          "date": "2026-12-08",
-          "title": "Bragg Gaming Group announces up to US$3.0 million financing led by Chair Matt Davey - Nasdaq",
-          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVjVOUG5LRkVEN0VEOHdISHN4Ym9UeXVBekJJRlRrUVFOaFdCcHBQYVJkcjNvWGlQT3BjQ3o2Z1I4MG80U1lJMFFvcFRvN2xrWEhTM1BlTWp4UWJrczBzYzFTOExTUGU1YmVoaWpjVlF5cmFjVTFyMFptS24wMWlIMTBKaHlxRkFmdVg2M1hDX1Q5bGFvdmgxa3JCb2hCLW5lNlU0YVNZRGg?oc=5\" target=\"_blank\">",
-          "source": "Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVjVOUG5LRkVEN0VEOHdISHN4Ym9UeXVBekJJRlRrUVFOaFdCcHBQYVJkcjNvWGlQT3BjQ3o2Z1I4MG80U1lJMFFvcFRvN2xrWEhTM1BlTWp4UWJrczBzYzFTOExTUGU1YmVoaWpjVlF5cmFjVTFyMFptS24wMWlIMTBKaHlxRkFmdVg2M1hDX1Q5bGFvdmgxa3JCb2hCLW5lNlU0YVNZRGg?oc=5",
+          "date": "2026-12-07",
+          "title": "Bragg Gaming Group announces intention to voluntarily delist its common shares from Nasdaq Global Select Market - Focus Gaming News",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE02OElEcm9pRUQ2ZUJiVG1TSG5ScVZSeFFBYjFBdWtVdXlZV05BYVB4UkZnaWtjTXY1N3NBVEYtUGNZMm1DR2VWQXRnc1p6dUZLN3FKZWY1U08tcWJnWlE?oc=5\" target=\"_blank\">Bragg Gaming Group announces intention to voluntarily delist its common shares from Nasdaq Global Se",
+          "source": "Focus Gaming News",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02OElEcm9pRUQ2ZUJiVG1TSG5ScVZSeFFBYjFBdWtVdXlZV05BYVB4UkZnaWtjTXY1N3NBVEYtUGNZMm1DR2VWQXRnc1p6dUZLN3FKZWY1U08tcWJnWlE?oc=5",
           "sourceKey": "brag_official"
         },
         {
           "date": "2026-12-07",
-          "title": "Bragg Gaming Group Inc. Common Shares (BRAG) Stock Price and Data - Business Insider",
-          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE5fQVB0bE9VMHFOdURLMFg1QWxuWVF2dmFZeVQ4c3hSdjUyNElVdlk0bGZGU1NVMXRhelNHTGE0SVd2R0pWbnpLSTItblRxay1FeXJ6cEpweUNfMnR5VndQMHBUS3JoMWRMdVFCUWh6aG8xX2dJcF9fSldsRQ?oc=5\" target=\"_blank\">Bragg Gaming Group Inc. Common Shares (BRAG) Stock Price and ",
-          "source": "Business Insider",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5fQVB0bE9VMHFOdURLMFg1QWxuWVF2dmFZeVQ4c3hSdjUyNElVdlk0bGZGU1NVMXRhelNHTGE0SVd2R0pWbnpLSTItblRxay1FeXJ6cEpweUNfMnR5VndQMHBUS3JoMWRMdVFCUWh6aG8xX2dJcF9fSldsRQ?oc=5",
+          "title": "Bragg Gaming to Pull Stock From Nasdaq, Chairman Offers Up to $3M in Financing - Casino.org",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWC1hMGJka0RvVm82OVphWWlQM2tTLURsY1FLcWo5MEpvNnZyemdOaHd5S29nT09Nd3lndDNxY0hvbURPZ1FiMDhXQngteFpTS2VTLUFqel83T0hyS0FEQ0hNWWVhaUNBNjRub21pTWx3cHdKaS1VWmtGbFNNemQ4U09TSG9WM20tbU1ZbU5nemVHR2FIX09NQlIzUE0xb2FzOUJLZnNSdzY?oc=5\" target=\"_blank\">",
+          "source": "Casino.org",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWC1hMGJka0RvVm82OVphWWlQM2tTLURsY1FLcWo5MEpvNnZyemdOaHd5S29nT09Nd3lndDNxY0hvbURPZ1FiMDhXQngteFpTS2VTLUFqel83T0hyS0FEQ0hNWWVhaUNBNjRub21pTWx3cHdKaS1VWmtGbFNNemQ4U09TSG9WM20tbU1ZbU5nemVHR2FIX09NQlIzUE0xb2FzOUJLZnNSdzY?oc=5",
           "sourceKey": "brag_official"
         },
         {
@@ -270,21 +270,14 @@ window.intelData = {
           "source": "Nasdaq",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOX09qZlFzYWlVY2p4V3lpVV9FZUdmQm1UOVY1Mk5wVV95LWpCaVdOQ194WGxSdFRsWGFUY2loX2dVc1l0NGU2MmE2MUZOYU5KbDVRdTR0RmNJbE9lTm1ZX212N2lwM1pEdjFQYWM5TGJYbGFUXzByRUFwM3F4LU40MFlCMEExWjVUUVV6c0w3QlpFbXVPRWsxMFlEUkFHRThscUgtSkdYT3BVd2Z3cUxxSWJDNzM?oc=5",
           "sourceKey": "brag_official"
-        }
-      ]
-    },
-    "netherlands": {
-      "title": "רגולציה - הולנד",
-      "icon": "🇳🇱",
-      "color": "rgba(255,152,0,0.12)",
-      "articles": [
+        },
         {
-          "date": "2026-12-16",
-          "title": "Dutch government dismissive of channelisation risks in pitch for cross-operator deposit limits",
-          "summary_he": "Cross-operator deposit limits could soon be on the Netherlands government’s agenda after State Secretary for Justice and Security Claudia van Bruggen confirmed she is working on a measure for the country’s gambling market. The Dutch official was dismissive of the threat to channelisation rates as sh",
-          "source": "igamingexpert.com",
-          "url": "https://igamingexpert.com/regions/europe/dutch-cross-operator-deposit-limits/",
-          "sourceKey": "igaming_expert"
+          "date": "2026-12-04",
+          "title": "Bragg Gaming Group Announces Up To Us$3.0 Million Financing Led By Chair Matt Davey - TradingView",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxNY2dvYmo3aTZsM3NQZk1XcmpuczNNWnFzRVFVWUpQX1h2MXFPUUJqRmJpYTdUUDZ0ZGhVdG1BcGpNOHdROHRfdHlUbjVMZ25naTVIQTctcjdWLVZhRWxyS0h6OGc0Y1doNEV5SjFMM2tWTFpYN3B6UGc0cVRxYTJWbkFkYnRqdFRhWk5qekJwTGNNWjZYMDFPOEZuQVBxY0R5bU5HQUhSa1ctRXRmZXJsT1BEeHRDeHowa2",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNY2dvYmo3aTZsM3NQZk1XcmpuczNNWnFzRVFVWUpQX1h2MXFPUUJqRmJpYTdUUDZ0ZGhVdG1BcGpNOHdROHRfdHlUbjVMZ25naTVIQTctcjdWLVZhRWxyS0h6OGc0Y1doNEV5SjFMM2tWTFpYN3B6UGc0cVRxYTJWbkFkYnRqdFRhWk5qekJwTGNNWjZYMDFPOEZuQVBxY0R5bU5HQUhSa1ctRXRmZXJsT1BEeHRDeHowa2tYZzdEWWU1S3Z4b0FHOUVTMGNkMXdjcVJoSW5OZFdPeTVpOTJjeFYyVmJxcUE?oc=5",
+          "sourceKey": "brag_official"
         }
       ]
     },
@@ -294,20 +287,12 @@ window.intelData = {
       "color": "rgba(76,175,80,0.12)",
       "articles": [
         {
-          "date": "2026-12-15",
-          "title": "Brazil Ministry of Justice claims to have blocked over 126,000 illegal betting sites across 2026",
-          "summary_he": "Brazil's government claimed a major crackdown on illegal betting, but questions remain over how effective its blocking measures have been.",
-          "source": "igamingbusiness.com",
-          "url": "https://igamingbusiness.com/offshore-gaming/brazil-ministry-of-justice-illegal-betting-sites-2026/",
-          "sourceKey": "igaming_market"
-        },
-        {
           "date": "2026-12-16",
-          "title": "Yggdrasil Pushes Further in LatAm, Asia, and Africa with VeliGames",
-          "summary_he": "Yggdrasil Gaming has expanded its reach by securing a partnership with VeliGames’ VeliTech, a game aggregation platform, allowing the supplier to make its games available to wider audiences and more operators. Yggdrasil Boosts Global Reach with Aggregation Tie-up Currently, VeliTech hosts more than ",
-          "source": "gamblingnews.com",
-          "url": "https://www.gamblingnews.com/news/yggdrasil-pushes-further-in-latam-asia-and-africa-with-veligames/",
-          "sourceKey": "gambling_news"
+          "title": "Klavi study on drop in Brazil betting after ban points to migration to illegal market",
+          "summary_he": "Brazil’s betting ban triggered a dramatic drop in recorded legal spending, raising questions about where gamblers are now placing bets.",
+          "source": "igamingbusiness.com",
+          "url": "https://igamingbusiness.com/offshore-gaming/klavi-study-illegal-betting-shift-brazil-ban/",
+          "sourceKey": "igaming_market"
         }
       ]
     },
@@ -316,6 +301,14 @@ window.intelData = {
       "icon": "🇺🇸",
       "color": "rgba(33,150,243,0.12)",
       "articles": [
+        {
+          "date": "2026-12-16",
+          "title": "Closing arguments set for Polymarket insider trading trial as Maduro returns to court",
+          "summary_he": "Nearly a year after a daring excursion, Nicolas Maduro and Gannon Van Dyke are scheduled to appear in New York court blocks apart on Thursday",
+          "source": "igamingbusiness.com",
+          "url": "https://igamingbusiness.com/prediction-markets/closing-arguments-set-for-polymarket-insider-trading-trial-as-maduro-returns-to-court/",
+          "sourceKey": "igaming_market"
+        },
         {
           "date": "2026-12-16",
           "title": "CFTC roundtable on 24/7 trading highlights disconnect between prediction markets and commodity stakeholders",
@@ -333,27 +326,19 @@ window.intelData = {
           "sourceKey": "igaming_market"
         },
         {
-          "date": "2026-12-15",
-          "title": "Prediction market platform Povaamo plans to be market maker as it seeks Finnish licence",
-          "summary_he": "Finnish prediction market Povaamo says tax-free winnings would give it an edge over Polymarket if it wins a licence, its CEO tells iGB.",
-          "source": "igamingbusiness.com",
-          "url": "https://igamingbusiness.com/prediction-markets/prediction-market-platform-povaamo-plans-to-be-market-maker-as-it-seeks-finnish-licence-we-position-ourselves-differently/",
-          "sourceKey": "igaming_market"
-        },
-        {
-          "date": "2026-12-16",
-          "title": "Gaming Corps Has Teamed Up with NEO.bet in Ontario, Canada",
-          "summary_he": "Gaming Corps has launched its titles with NEO.bet, expanding the studio’s reach in Ontario, Canada, once again. The partnership sees the studio deliver its games to the local operator, strengthening its reach and bringing select titles, including the launch of 3 Pigs of Olympus. Gaming Corps Continu",
+          "date": "2026-12-17",
+          "title": "South Carolina Voters to Decide on Sports Betting and Casinos",
+          "summary_he": "A new joint resolution in South Carolina, prefiled by Rep. Todd Rutherford, will seek to ask voters whether they want to have legalized gambling, specifically sports betting and casinos. South Carolina Toying with Gambling Legalization Once Again This is not the first time Rep. Rutherford has tried ",
           "source": "gamblingnews.com",
-          "url": "https://www.gamblingnews.com/news/gaming-corps-has-teamed-up-with-neo-bet-in-ontario-canada/",
+          "url": "https://www.gamblingnews.com/news/south-carolina-voters-to-decide-on-sports-betting-and-casinos/",
           "sourceKey": "gambling_news"
         },
         {
-          "date": "2026-12-16",
-          "title": "Another Harsh Decision: Argentina Orders Nationwide Block of Kalshi",
-          "summary_he": "Just a few months after it ordered internet providers to block access to prediction market platform Polymarket nationwide, Argentina has made a similarly bold call, this time around aimed at Kalshi. The decision, as expected, only comes to add to the constantly growing regulatory pressure on compani",
+          "date": "2026-12-17",
+          "title": "It’s Official: Coinbase Enters $2B Digital Pack, Rips Market With Pokémon",
+          "summary_he": "Publicly traded US financial services and crypto platform Coinbase, which recently announced its plans to roll out its own prediction markets platform in the US next year, has made another big announcement. Namely, the company that currently operates in over 100 countries has officially entered the ",
           "source": "gamblingnews.com",
-          "url": "https://www.gamblingnews.com/news/another-harsh-decision-argentina-orders-nationwide-block-of-kalshi/",
+          "url": "https://www.gamblingnews.com/news/its-official-coinbase-enters-2b-digital-pack-rips-market-with-pokemon/",
           "sourceKey": "gambling_news"
         }
       ]
@@ -363,6 +348,22 @@ window.intelData = {
       "icon": "🌍",
       "color": "rgba(156,39,176,0.12)",
       "articles": [
+        {
+          "date": "2026-12-16",
+          "title": "Amid Rainbet probe: Swedish access alone not enough to apply gambling law, says regulator",
+          "summary_he": "Spelinspektionen tells iGB the Gambling Act does not apply where Swedish consumers cannot register, and says Rainbet has geo-restricted the country.",
+          "source": "igamingbusiness.com",
+          "url": "https://igamingbusiness.com/money-laundering/amid-rainbet-probe-swedish-access-alone-not-enough-to-apply-gambling-law-says-regulator/",
+          "sourceKey": "igaming_market"
+        },
+        {
+          "date": "2026-12-16",
+          "title": "Rainbet&#8217;s $3.8 billion in crypto flows just the tip of the iceberg, says Swedish documentary maker",
+          "summary_he": "A Swedish prosecutor has opened a preliminary investigation into crypto casino Rainbet after Swedish broadcaster SVT named a Swedish citizen as its beneficial owner. Trade body BOS says the case shows how one-sided Sweden's enforcement has been.",
+          "source": "igamingbusiness.com",
+          "url": "https://igamingbusiness.com/money-laundering/rainbets-3-8bn-in-crypto-flows-only-the-tip-of-the-iceberg-says-swedish-documentary-maker/",
+          "sourceKey": "igaming_market"
+        },
         {
           "date": "2026-12-15",
           "title": "Romania&#8217;s black market takes 64% of online gambling, says FEDBET study",
@@ -380,22 +381,6 @@ window.intelData = {
           "sourceKey": "igaming_market"
         },
         {
-          "date": "2026-12-15",
-          "title": "South African MP drafts bill to ban gambling ads and free bets",
-          "summary_he": "A draft bill from MK Party MP Visvin Reddy would ban gambling ads, sports sponsorship and free bets across South Africa.",
-          "source": "igamingbusiness.com",
-          "url": "https://igamingbusiness.com/legal-compliance/south-africa-bill-ban-gambling-advertising/",
-          "sourceKey": "igaming_market"
-        },
-        {
-          "date": "2026-12-16",
-          "title": "Key changes to gambling regulation in the Isle of Man now in full effect",
-          "summary_he": "Key changes for gambling operators in the Isle of Man come into effect today (16 December), following the Gambling Legislation (Amendment) Act 2026 receiving Royal Assent in October. Changes for the industry include stricter “fit and proper” checks for business leaders, personal fines for compliance",
-          "source": "sbcnews.co.uk",
-          "url": "https://sbcnews.co.uk/igaming/2026/12/16/isle-of-man-change-gambling/",
-          "sourceKey": "sbc_news"
-        },
-        {
           "date": "2026-12-16",
           "title": "Report says 64% of Romania’s online gambling is illegal",
           "summary_he": "Billions of Euros from Romanian players may have been absorbed by illegal operators. This is according to a report conducted by Gambling Intel and commissioned by Romania’s trade body, the Federation of Gambling Organisers (FEDBET), covering online gambling activity across 2024 and 2025. Findings su",
@@ -411,28 +396,36 @@ window.intelData = {
       "color": "rgba(0,230,118,0.12)",
       "articles": [
         {
-          "date": "2026-12-14",
-          "title": "How iGaming operators can use AI to make the most of their bonus budgets",
-          "summary_he": "Ali Craxton, a senior CRM consultant at Axom Gaming, explains to iGB how AI can help operators decide when to offer a bonus and how to test whether it was worth the spend.",
+          "date": "2026-12-16",
+          "title": "Follow the account: What the EU&#8217;s new AML rules mean for online gambling",
+          "summary_he": "The €2,000 threshold is staying. But a new EUCDC paper suggests that, for online operators, the tougher questions begin when a player opens an account.",
           "source": "igamingbusiness.com",
-          "url": "https://igamingbusiness.com/gaming/ai-bonus-budgets/",
+          "url": "https://igamingbusiness.com/legal-compliance/follow-the-account-what-the-eus-new-aml-rules-mean-for-online-gambling/",
           "sourceKey": "igaming_market"
         },
         {
-          "date": "2026-12-14",
-          "title": "Polymarket to pay C$825,000 over Ontario marketing breaches",
-          "summary_he": "Ontario’s securities tribunal has approved a settlement after the prediction-market operator promoted its platform to local audiences despite a previous commitment not to do so. The companies neither admit nor deny the allegations.",
+          "date": "2026-12-16",
+          "title": "Spain’s online gambling advertising curbs hugely succesful, report finds",
+          "summary_he": "Advertising and sponsorship also fell, while operators shifted towards digital marketing and promotions for existing customers.",
           "source": "igamingbusiness.com",
-          "url": "https://igamingbusiness.com/prediction-markets/polymarket-to-pay-c825000-over-ontario-marketing-breaches/",
+          "url": "https://igamingbusiness.com/marketing-affiliates/spains-online-gambling-advertising-curbs-hugely-succesful-report-finds/",
           "sourceKey": "igaming_market"
         },
         {
-          "date": "2026-12-14",
-          "title": "AGEM becomes Official Association Partner of ICE Barcelona in four-year deal",
-          "summary_he": "The gaming supplier trade body will contribute to a safer gambling research project and host a new breakfast for international trade associations at January's event.",
-          "source": "igamingbusiness.com",
-          "url": "https://igamingbusiness.com/strategy/agem-becomes-official-association-partner-of-ice-barcelona-in-four-year-deal/",
-          "sourceKey": "igaming_market"
+          "date": "2026-12-17",
+          "title": "Is Austria’s gambling overhaul a “gift to the black market”?",
+          "summary_he": "Austria’s Federal Council has just approved the modalities around the opening of the country’s online gambling market, but one particular provision has been described as potentially detrimental for channelisation rates. Currently dominated by the state-backed online monopoly of Win2Day, the online m",
+          "source": "sbcnews.co.uk",
+          "url": "https://sbcnews.co.uk/featurednews/2026/12/17/austria-gambling-framework/",
+          "sourceKey": "sbc_news"
+        },
+        {
+          "date": "2026-12-17",
+          "title": "Zenith expands OneAPI portfolio with Playbro integration",
+          "summary_he": "Zenith has added Playbro to its OneAPI aggregation platform after agreeing a content distribution deal with the games developer. Under the agreement, Zenith’s operator partners will have access to Playbro’s full catalogue of slots and instant win games through their existing OneAPI integration. Vita",
+          "source": "sbcnews.co.uk",
+          "url": "https://sbcnews.co.uk/featurednews/2026/12/17/zenith-openapi-playbro/",
+          "sourceKey": "sbc_news"
         },
         {
           "date": "2026-12-16",
@@ -449,14 +442,6 @@ window.intelData = {
           "source": "sbcnews.co.uk",
           "url": "https://sbcnews.co.uk/features/2026/12/16/genius-sports-ceo-webinar/",
           "sourceKey": "sbc_news"
-        },
-        {
-          "date": "2026-12-16",
-          "title": "Portugal PM must guarantee Gambling Review in 2027",
-          "summary_he": "In Portugal, pressure mounts on PM Luís Montenegro to ensure that gambling laws and protections are significantly tightened in 2027, as a pledge made to left-wing parties. Lisbon’s Assembly will draw its 2026 affairs to a close with a committee review examining the ‘alternative proposals’ endorsed b",
-          "source": "sbcnews.co.uk",
-          "url": "https://sbcnews.co.uk/europe/2026/12/16/portugal-pm-gambling-2027/",
-          "sourceKey": "sbc_news"
         }
       ]
     },
@@ -466,11 +451,11 @@ window.intelData = {
       "color": "rgba(255,214,0,0.15)",
       "articles": [
         {
-          "date": "2026-12-14",
-          "title": "Reddit: Can I use a AMEX gift card on an online casino?",
+          "date": "2026-12-17",
+          "title": "Reddit: bears vs bills saturday might be the most important game of the season and nobody can agree on the line",
           "summary_he": "תקציר לא זמין (שגיאת AI)",
           "source": "Reddit r/onlinegambling",
-          "url": "https://www.reddit.com/r/onlinegambling/comments/1yl1szv/can_i_use_a_amex_gift_card_on_an_online_casino/"
+          "url": "https://www.reddit.com/r/onlinegambling/comments/1ymrat6/bears_vs_bills_saturday_might_be_the_most/"
         },
         {
           "date": "2026-12-15",
