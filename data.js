@@ -1,16 +1,21 @@
 window.dashboardData = {
   "trends": [
     {
-      "id": "1yl1szv",
+      "id": "1ymrat6",
       "source": "reddit",
-      "title": "Can I use a AMEX gift card on an online casino?",
-      "url": "https://www.reddit.com/r/onlinegambling/comments/1yl1szv/can_i_use_a_amex_gift_card_on_an_online_casino/",
-      "author": "Zestyclose_Concert67",
+      "title": "bears vs bills saturday might be the most important game of the season and nobody can agree on the line",
+      "url": "https://www.reddit.com/r/onlinegambling/comments/1ymrat6/bears_vs_bills_saturday_might_be_the_most/",
+      "author": "FamiliarGuest_U",
       "score": 1,
-      "selftext": "I have a $25 America Express gift card, does anyone know if i can use it to buy SC (real playable $) on an online casino. I understand you can most likely not be able to cash out to that card, but i have a bank account to link for cash outs.\n\nI also know you can sell gift cards online for a % of the gift card worth.\n\nThank you in advance for any help.",
+      "selftext": "both teams 11-2 and the spread is bills -2.5 on one book and -4.5 on another. if you understand how sports betting odds work you know thats two completely different bets  getting bears +4.5 vs +2.5 changes your win probability by like 15%. checked oddsdigger and the gaps on this game are wider than anything ive seen all season. 49ers chargers tonight is a blowout on paper but bears bills saturday is where the real action is. anyone else shopping hard for this one?",
       "subreddit": "onlinegambling",
-      "created_utc": 1797292058,
+      "created_utc": 1797473760,
       "top_comments": [
+        {
+          "body": "Your post was removed for breaking our rule regarding sharing, selling and/or touting sports picks.\n\nSharing your winning (or losing) betslips **after** the matches have completed is fine, but please do not post your bet predictions in this community. \n\nSelling your sports picks or advertising places where you are selling picks is also not allowed, nor are \"fixed\" betting related posts.",
+          "score": 1,
+          "author": "onlinegambling-ModTeam"
+        },
         {
           "body": "\nThank you for posting to /r/onlinegambling! If you are new here, please remember to read the rules in the sidebar. Don't forget to subscribe and [join our Discord](https://discord.gg/dZCqv4P4DG)!\n\n*Have a gambling problem? We strive to promote healthy, responsible gambling in this subreddit. If you feel like your gambling habits are getting out of control, please read our [Problem Gambling Wiki](https://www.reddit.com/r/gambling/wiki/problem-gambling/).*\n\n*I am a bot, and this action was performed automatically. Please [contact the moderators of this subreddit](/message/compose/?to=/r/onlinegambling) if you have any questions or concerns.*",
           "score": 1,
@@ -19,9 +24,7 @@ window.dashboardData = {
       ],
       "summary_he": "תקציר לא זמין (שגיאת AI)",
       "category_he": "כללי",
-      "comments_summary_he": "סיכום תגובות לא זמין כרגע.",
-      "date_string": "2026-12-15",
-      "saved_at": "2026-12-15T00:32:51.368+00:00"
+      "comments_summary_he": "סיכום תגובות לא זמין כרגע."
     },
     {
       "id": "1ylrk1d",
@@ -76,33 +79,33 @@ window.dashboardData = {
     }
   ],
   "xIntelligence": {
-    "top_alert": "",
     "brag_stock": {
-      "summary": "אין עדכונים משמעותיים היום על מניית BRAG. משתמשים מזכירים בעיקר נתונים קודמים ללא תנודות חדשות.",
-      "breaking": "",
-      "sentiment": "ניטרלי"
-    },
-    "brazil_market": {
-      "summary": "שיחות על רישיונות בברזיל נמשכות ללא אכיפה חדשה.",
-      "breaking": "",
-      "sentiment": "ניטרלי"
+      "summary": "אין מידע עדכני זמין.",
+      "sentiment": "ניטרלי",
+      "breaking": ""
     },
     "us_regulation": {
-      "summary": "דיונים מוגבלים על רגולציה בניו יורק. אין חקיקה חדשה שדווחה היום.",
-      "breaking": "",
-      "sentiment": "ניטרלי"
+      "summary": "אין מידע עדכני זמין.",
+      "sentiment": "ניטרלי",
+      "breaking": ""
+    },
+    "brazil_market": {
+      "summary": "אין מידע עדכני זמין.",
+      "sentiment": "ניטרלי",
+      "breaking": ""
     },
     "netherlands_ksa": {
-      "summary": "אין חידושי רישיונות או אכיפה בולטים בהולנד היום.",
-      "breaking": "",
-      "sentiment": "ניטרלי"
+      "summary": "אין מידע עדכני זמין.",
+      "sentiment": "ניטרלי",
+      "breaking": ""
     },
     "igaming_industry": {
-      "summary": "מגמות כלליות יציבות ללא עסקאות חדשות.",
-      "breaking": "",
-      "sentiment": "ניטרלי"
+      "summary": "אין מידע עדכני זמין.",
+      "sentiment": "ניטרלי",
+      "breaking": ""
     },
-    "overall_sentiment": "ניטרלי"
+    "overall_sentiment": "ניטרלי",
+    "top_alert": "אין גישה למידע בזמן אמת מ-X"
   },
-  "generatedAt": "2026-12-16T16:42:37.170Z"
+  "generatedAt": "2026-12-17T12:23:30.709Z"
 };
