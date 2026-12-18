@@ -24,88 +24,39 @@ window.dashboardData = {
       ],
       "summary_he": "תקציר לא זמין (שגיאת AI)",
       "category_he": "כללי",
-      "comments_summary_he": "סיכום תגובות לא זמין כרגע."
-    },
-    {
-      "id": "1ylrk1d",
-      "source": "reddit",
-      "title": "What is BLAH VEGAs?",
-      "url": "https://www.reddit.com/r/onlinegambling/comments/1ylrk1d/what_is_blah_vegas/",
-      "author": "iamcanadian5050",
-      "score": 1,
-      "selftext": "Is it online gambling site? I can’t find any info",
-      "subreddit": "onlinegambling",
-      "created_utc": 1797369298,
-      "top_comments": [
-        {
-          "body": "\nThank you for posting to /r/onlinegambling! If you are new here, please remember to read the rules in the sidebar. Don't forget to subscribe and [join our Discord](https://discord.gg/dZCqv4P4DG)!\n\n*Have a gambling problem? We strive to promote healthy, responsible gambling in this subreddit. If you feel like your gambling habits are getting out of control, please read our [Problem Gambling Wiki](https://www.reddit.com/r/gambling/wiki/problem-gambling/).*\n\n*I am a bot, and this action was performed automatically. Please [contact the moderators of this subreddit](/message/compose/?to=/r/onlinegambling) if you have any questions or concerns.*",
-          "score": 1,
-          "author": "AutoModerator"
-        }
-      ],
-      "summary_he": "תקציר לא זמין (שגיאת AI)",
-      "category_he": "כללי",
       "comments_summary_he": "סיכום תגובות לא זמין כרגע.",
-      "date_string": "2026-12-16",
-      "saved_at": "2026-12-16T01:55:04.415+00:00"
-    },
-    {
-      "id": "1ylonm3",
-      "source": "reddit",
-      "title": "Is Reelglarix a scam?",
-      "url": "https://www.reddit.com/r/onlinegambling/comments/1ylonm3/is_reelglarix_a_scam/",
-      "author": "gralexandersul",
-      "score": 1,
-      "selftext": "Hey guys, i found the online Casino https://reelglarix.com   \nI won a big amount of money and they want me to pay 65$ to withdrawl the cash. Does anyone of you know the site? I m sure its a fake one but i can t leave it line that! Thx !!",
-      "subreddit": "onlinegambling",
-      "created_utc": 1797362064,
-      "top_comments": [
-        {
-          "body": "Yes, it's a scam. [Read this post to learn more.](https://www.reddit.com/r/gambling/comments/1og3e64/do_not_deposit_any_money_to_any_online_casino/)",
-          "score": 1,
-          "author": "ReginaldWatson"
-        },
-        {
-          "body": "\nThank you for posting to /r/onlinegambling! If you are new here, please remember to read the rules in the sidebar. Don't forget to subscribe and [join our Discord](https://discord.gg/dZCqv4P4DG)!\n\n*Have a gambling problem? We strive to promote healthy, responsible gambling in this subreddit. If you feel like your gambling habits are getting out of control, please read our [Problem Gambling Wiki](https://www.reddit.com/r/gambling/wiki/problem-gambling/).*\n\n*I am a bot, and this action was performed automatically. Please [contact the moderators of this subreddit](/message/compose/?to=/r/onlinegambling) if you have any questions or concerns.*",
-          "score": 1,
-          "author": "AutoModerator"
-        }
-      ],
-      "summary_he": "תקציר לא זמין (שגיאת AI)",
-      "category_he": "כללי",
-      "comments_summary_he": "סיכום תגובות לא זמין כרגע.",
-      "date_string": "2026-12-16",
-      "saved_at": "2026-12-16T01:55:05.635+00:00"
+      "date_string": "2026-12-17",
+      "saved_at": "2026-12-17T12:23:29.724+00:00"
     }
   ],
   "xIntelligence": {
     "brag_stock": {
-      "summary": "אין מידע עדכני זמין.",
+      "summary": "אין מידע עדכני מהיום ב-X על BRAG.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
     "us_regulation": {
-      "summary": "אין מידע עדכני זמין.",
+      "summary": "אין עדכונים חדשים מניו יורק.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
     "brazil_market": {
-      "summary": "אין מידע עדכני זמין.",
+      "summary": "אין דיווחים חדשים על רגולציה.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
     "netherlands_ksa": {
-      "summary": "אין מידע עדכני זמין.",
+      "summary": "אין חדשות על KSA או BetCity.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
     "igaming_industry": {
-      "summary": "אין מידע עדכני זמין.",
+      "summary": "אין מגמות או עסקאות מדווחות.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
     "overall_sentiment": "ניטרלי",
-    "top_alert": "אין גישה למידע בזמן אמת מ-X"
+    "top_alert": "אין גישה לנתונים בזמן אמת מ-X."
   },
-  "generatedAt": "2026-12-17T12:23:30.709Z"
+  "generatedAt": "2026-12-18T11:59:30.109Z"
 };
