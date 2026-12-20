@@ -9,9 +9,9 @@ window.intelData = {
     "volume": "97,400",
     "marketCap": "$13M",
     "yoyChange": "-85%",
-    "updatedAt": "19.12.2026 · 11:29",
+    "updatedAt": "20.12.2026 · 11:38",
     "dayHigh": "$0.47",
-    "dayLow": "$0.41",
+    "dayLow": "$0.42",
     "changeTSX": "-0.05",
     "changePercentTSX": "-7.58%",
     "volumeTSX": "50,600"
@@ -59,23 +59,23 @@ window.intelData = {
     "sentimentLabel": "מעורב-חיובי",
     "opinions": [
       {
-        "text": "אין פוסטים משמעותיים על BRAG היום ב-X.",
+        "text": "לא נמצא מידע עדכני מהיום ב-X על מניית BRAG.",
         "platform": "X/Grok · brag stock"
       },
       {
-        "text": "אין עדכונים חדשים מ-NY או חקיקה בארה\"ב מהיום.",
+        "text": "לא נמצא מידע עדכני מהיום ב-X על רגולציית iGaming בארה\"ב.",
         "platform": "X/Grok · us regulation"
       },
       {
-        "text": "אין דיונים עדכניים על רגולציה או רישיונות בברזיל.",
+        "text": "לא נמצא מידע עדכני מהיום ב-X על שוק ההימורים בברזיל.",
         "platform": "X/Grok · brazil market"
       },
       {
-        "text": "אין חידושי רישיונות או אכיפה מדווחים היום.",
+        "text": "לא נמצא מידע עדכני מהיום ב-X על רגולציה בהולנד.",
         "platform": "X/Grok · netherlands ksa"
       },
       {
-        "text": "אין עסקאות או מגמות חדשות בתעשייה מהשעות האחרונות.",
+        "text": "לא נמצא מידע עדכני מהיום ב-X על חדשות תעשיית iGaming.",
         "platform": "X/Grok · igaming industry"
       },
       {
@@ -166,34 +166,105 @@ window.intelData = {
   ],
   "xIntelligence": {
     "brag_stock": {
-      "summary": "אין פוסטים משמעותיים על BRAG היום ב-X.",
+      "summary": "לא נמצא מידע עדכני מהיום ב-X על מניית BRAG.",
       "sentiment": "ניטרלי",
-      "breaking": ""
+      "breaking": "אין"
     },
     "us_regulation": {
-      "summary": "אין עדכונים חדשים מ-NY או חקיקה בארה\"ב מהיום.",
+      "summary": "לא נמצא מידע עדכני מהיום ב-X על רגולציית iGaming בארה\"ב.",
       "sentiment": "ניטרלי",
-      "breaking": ""
+      "breaking": "אין"
     },
     "brazil_market": {
-      "summary": "אין דיונים עדכניים על רגולציה או רישיונות בברזיל.",
+      "summary": "לא נמצא מידע עדכני מהיום ב-X על שוק ההימורים בברזיל.",
       "sentiment": "ניטרלי",
-      "breaking": ""
+      "breaking": "אין"
     },
     "netherlands_ksa": {
-      "summary": "אין חידושי רישיונות או אכיפה מדווחים היום.",
+      "summary": "לא נמצא מידע עדכני מהיום ב-X על רגולציה בהולנד.",
       "sentiment": "ניטרלי",
-      "breaking": ""
+      "breaking": "אין"
     },
     "igaming_industry": {
-      "summary": "אין עסקאות או מגמות חדשות בתעשייה מהשעות האחרונות.",
+      "summary": "לא נמצא מידע עדכני מהיום ב-X על חדשות תעשיית iGaming.",
       "sentiment": "ניטרלי",
-      "breaking": ""
+      "breaking": "אין"
     },
     "overall_sentiment": "ניטרלי",
-    "top_alert": ""
+    "top_alert": "אין מידע עדכני מהיום"
   },
   "sections": {
+    "brag_official": {
+      "title": "BRAG רשמי — 30 יום אחרונים",
+      "icon": "🏢",
+      "color": "rgba(255,214,0,0.15)",
+      "articles": [
+        {
+          "date": "2026-12-19",
+          "title": "Bragg Gaming Group Inc. (BRAG.TO) Stock Price, News, Quote &amp; History - Yahoo! Finance Canada",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE83Sk8wQXgwck01RWZLb0FrN1BvbW82bVJFaHZ2OEVLM1hWWG5jM2N0MF9WQ0FVMGUxQnc0RnlLcHZZUG55S2pyZVREcVVwMFNqT2h3MjlB?oc=5\" target=\"_blank\">Bragg Gaming Group Inc. (BRAG.TO) Stock Price, News, Quote & History</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo",
+          "source": "Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83Sk8wQXgwck01RWZLb0FrN1BvbW82bVJFaHZ2OEVLM1hWWG5jM2N0MF9WQ0FVMGUxQnc0RnlLcHZZUG55S2pyZVREcVVwMFNqT2h3MjlB?oc=5",
+          "sourceKey": "brag_official"
+        },
+        {
+          "date": "2026-12-19",
+          "title": "Bragg Gaming Group Inc. Receives Nasdaq Notification on December 14, 2026 Regarding Minimum Bid Price Deficiency - Nasdaq",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQUVoxNlExZTQwZzNqZ1loOHRiaDF5ZVhPSVdjLUhqTTJ4ZG8zUFNLbVJwQ0FsV2ZfZlFqeUduQ2JoREJTRXd0dWl5cngwa2IxalVYMkpJY2t2QmhUN0QwT1AzX3lIZjB0bWkzN3JVNlM2d0Z6Y3BmejFSbmlmUUN1eF93dFh2Z3QzV09oZ2RrRHRTM0VDVnI0eG93eDRuc0p3YlFUeW00bUUzYnZta1Q3RVRsY29OOUFhWn",
+          "source": "Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUVoxNlExZTQwZzNqZ1loOHRiaDF5ZVhPSVdjLUhqTTJ4ZG8zUFNLbVJwQ0FsV2ZfZlFqeUduQ2JoREJTRXd0dWl5cngwa2IxalVYMkpJY2t2QmhUN0QwT1AzX3lIZjB0bWkzN3JVNlM2d0Z6Y3BmejFSbmlmUUN1eF93dFh2Z3QzV09oZ2RrRHRTM0VDVnI0eG93eDRuc0p3YlFUeW00bUUzYnZta1Q3RVRsY29OOUFhWnR6elF5aw?oc=5",
+          "sourceKey": "brag_official"
+        },
+        {
+          "date": "2026-12-18",
+          "title": "Bragg Gaming Group Receives Nasdaq Notification Regarding Minimum Bid Price Deficiency - TradingView",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxNYkQwU2NDbEpSOGNTZ1Z5UnY4ck84YzQzU1lwV3JKODBhdUtZOWNDOW11UVhwMERCUzk0NmczY2diZWhQTU5zNVVULUtXSU50T3hHUkFWOXRNM0t0UVRHOWxsSWJmcG1MR1VyNThSR04yN1lsZWgtcUVhNk5uMjEzeHJ2TzhyZnhYWUV4M3F5MnNzMnhFRktGTjZJanVaMUZ4SnhRYUNlWlU1bmptanJYU1F6aXJ1Rjhib3",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNYkQwU2NDbEpSOGNTZ1Z5UnY4ck84YzQzU1lwV3JKODBhdUtZOWNDOW11UVhwMERCUzk0NmczY2diZWhQTU5zNVVULUtXSU50T3hHUkFWOXRNM0t0UVRHOWxsSWJmcG1MR1VyNThSR04yN1lsZWgtcUVhNk5uMjEzeHJ2TzhyZnhYWUV4M3F5MnNzMnhFRktGTjZJanVaMUZ4SnhRYUNlWlU1bmptanJYU1F6aXJ1Rjhib3BHcjZGcWlhVjJkVllSZzVDRlBFU0lrM2VDNnlPQTNVZ2d3MUNTWDdtQWRtQWJxMVVuZw?oc=5",
+          "sourceKey": "brag_official"
+        },
+        {
+          "date": "2026-12-18",
+          "title": "Bragg Gaming Group Inc. (BRAG) Stock Price, News, Quote &amp; History - Yahoo! Finance Canada",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXNU96cVlnT3RmeFNVRmRGWmhvWHpadU4wVWUzWVlFUG1kUzhvSGhBNmY4MnNac2VuNV9wQXZaNnVZV3NRVEZocFNETnVVTEZWUXc?oc=5\" target=\"_blank\">Bragg Gaming Group Inc. (BRAG) Stock Price, News, Quote & History</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo! Financ",
+          "source": "Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXNU96cVlnT3RmeFNVRmRGWmhvWHpadU4wVWUzWVlFUG1kUzhvSGhBNmY4MnNac2VuNV9wQXZaNnVZV3NRVEZocFNETnVVTEZWUXc?oc=5",
+          "sourceKey": "brag_official"
+        },
+        {
+          "date": "2026-12-18",
+          "title": "Bragg Gaming gets Nasdaq deficiency notice before planned exit - Investing.com",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSUotOHhwNHhsN012WEdaMTAwcUM5LUtHTURWZkctVnZHOHZPcFJDdjBTdm9mNkM2TmVHWnZEeUpYSlRoSUtYelRhcVp0LUZIckVhU2VVMnpXbTdxUnc0Tk1yTE82TW5XVnJ2eDhZUy1jaWFuS1RIV2ticTZobkV4YlVEY2I2YzBIbkM2UUJQeGZaTzZ3blo1RVFoMUJ1RjZqX1N0aDE4QTdseldlNGJjcWxueVhiNW1zVj",
+          "source": "Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSUotOHhwNHhsN012WEdaMTAwcUM5LUtHTURWZkctVnZHOHZPcFJDdjBTdm9mNkM2TmVHWnZEeUpYSlRoSUtYelRhcVp0LUZIckVhU2VVMnpXbTdxUnc0Tk1yTE82TW5XVnJ2eDhZUy1jaWFuS1RIV2ticTZobkV4YlVEY2I2YzBIbkM2UUJQeGZaTzZ3blo1RVFoMUJ1RjZqX1N0aDE4QTdseldlNGJjcWxueVhiNW1zVjdN?oc=5",
+          "sourceKey": "brag_official"
+        },
+        {
+          "date": "2026-12-18",
+          "title": "Bragg Gaming to delist from Nasdaq, move to OTCQB market - StreetInsider",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMXVDWlhPVWoyRE9MTDd2cmtBSEJwakVIRUdnTUhpakxaNFZCMEhXZlIzbkpxaVRia2doYmdqbHdfeGVSNXdSWk44NG03eW0xS01EdVdsejNTZFJfQ2o2ZXpYS2FFVFUtU1RSbWZxM0JCcmJsdHhjaFM3dTAzbzJmMWQ5RkxYTktpcWpJdUhJRTl6VlFWSFJIRmxJeXQwM042RF9kNzlxeGJ3WVZ2ZEJHVmxGTXNWcjdH?o",
+          "source": "StreetInsider",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMXVDWlhPVWoyRE9MTDd2cmtBSEJwakVIRUdnTUhpakxaNFZCMEhXZlIzbkpxaVRia2doYmdqbHdfeGVSNXdSWk44NG03eW0xS01EdVdsejNTZFJfQ2o2ZXpYS2FFVFUtU1RSbWZxM0JCcmJsdHhjaFM3dTAzbzJmMWQ5RkxYTktpcWpJdUhJRTl6VlFWSFJIRmxJeXQwM042RF9kNzlxeGJ3WVZ2ZEJHVmxGTXNWcjdH?oc=5",
+          "sourceKey": "brag_official"
+        },
+        {
+          "date": "2026-12-18",
+          "title": "Bragg Gaming Group receives Nasdaq notice of noncompliance - TradingView",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxONWFKM1BCbzdDWmpKeXRKaGVkbEhNYXlDYUM3TTdmd2ZyVnVEQjhYRUZkeFpFcHZoLXVENlZwQWtxSHNzeDJnbnpKLUhsY0diVlJSWGlmMUV3UkQ5Q3htUlV0dGFfQUdPNXVJZDhnVXJDVk9HYjdzMGxDSHYyeEFtTVppV0MtdkVIbTU2VHRnQldJdWNET0xsQWNua2pibzNXOTRULW10VnpISUNOT2dNOEJhVnc5QTV0R0",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONWFKM1BCbzdDWmpKeXRKaGVkbEhNYXlDYUM3TTdmd2ZyVnVEQjhYRUZkeFpFcHZoLXVENlZwQWtxSHNzeDJnbnpKLUhsY0diVlJSWGlmMUV3UkQ5Q3htUlV0dGFfQUdPNXVJZDhnVXJDVk9HYjdzMGxDSHYyeEFtTVppV0MtdkVIbTU2VHRnQldJdWNET0xsQWNua2pibzNXOTRULW10VnpISUNOT2dNOEJhVnc5QTV0R0RmZHVB?oc=5",
+          "sourceKey": "brag_official"
+        },
+        {
+          "date": "2026-12-07",
+          "title": "Bragg Gaming Group announces intention to voluntarily delist its common shares from Nasdaq Global Select Market - Focus Gaming News",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE02OElEcm9pRUQ2ZUJiVG1TSG5ScVZSeFFBYjFBdWtVdXlZV05BYVB4UkZnaWtjTXY1N3NBVEYtUGNZMm1DR2VWQXRnc1p6dUZLN3FKZWY1U08tcWJnWlE?oc=5\" target=\"_blank\">Bragg Gaming Group announces intention to voluntarily delist its common shares from Nasdaq Global Se",
+          "source": "Focus Gaming News",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02OElEcm9pRUQ2ZUJiVG1TSG5ScVZSeFFBYjFBdWtVdXlZV05BYVB4UkZnaWtjTXY1N3NBVEYtUGNZMm1DR2VWQXRnc1p6dUZLN3FKZWY1U08tcWJnWlE?oc=5",
+          "sourceKey": "brag_official"
+        }
+      ]
+    },
     "netherlands": {
       "title": "רגולציה - הולנד",
       "icon": "🇳🇱",
@@ -266,7 +337,7 @@ window.intelData = {
           "title": "US soldier convicted on wire fraud, but acquitted on 4 charges in first-ever prediction markets insider trading case",
           "summary_he": "The mixed verdict raises additional questions on how juries will approach other insider trading-related cases on prediction markets, most notably one involving a Google engineer",
           "source": "igamingbusiness.com",
-          "url": "https://igamingbusiness.com/prediction-markets/mixed-verdict-verdict-for-us-soldier-in-polymarket-maduro-case/",
+          "url": "https://igamingbusiness.com/prediction-markets/mixed-verdict-for-us-soldier-in-polymarket-maduro-case/",
           "sourceKey": "igaming_market"
         },
         {
