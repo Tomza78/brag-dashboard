@@ -2,32 +2,32 @@ window.dashboardData = {
   "trends": [],
   "xIntelligence": {
     "brag_stock": {
-      "summary": "אין דיונים משמעותיים על BRAG ב-X היום. אין חדשות או תחזיות חדשות.",
+      "summary": "אין מידע עדכני ב-X מהיום על BRAG.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
     "us_regulation": {
-      "summary": "דיונים מוגבלים על רגולציה בניו יורק. אין עדכונים על חקיקה חדשה.",
+      "summary": "אין עדכונים חדשים ב-X על רגולציה בניו יורק.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
     "brazil_market": {
-      "summary": "אין פוסטים עדכניים על רישיונות או אכיפה בברזיל.",
+      "summary": "אין פוסטים עדכניים על רגולציה בברזיל.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
     "netherlands_ksa": {
-      "summary": "אין התייחסויות חדשות ל-KSA או BetCity.",
+      "summary": "אין חדשות חדשות מ-KSA או BetCity.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
     "igaming_industry": {
-      "summary": "אין עסקאות או מגמות בולטות שדווחו היום.",
+      "summary": "אין עסקאות או מגמות מדווחות היום.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
     "overall_sentiment": "ניטרלי",
     "top_alert": ""
   },
-  "generatedAt": "2026-12-21T14:15:24.470Z"
+  "generatedAt": "2026-12-22T13:29:45.743Z"
 };
