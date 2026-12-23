@@ -1,56 +1,56 @@
 window.intelData = {
   "stock": {
     "price": "0.47",
-    "change": "+0.04",
-    "changePercent": "+10.43%",
+    "change": "+0.05",
+    "changePercent": "+11.37%",
     "priceTSX": "0.68",
     "high52w": "$2.74",
     "low52w": "$0.36",
-    "volume": "95,200",
+    "volume": "20,964",
     "marketCap": "$14M",
     "yoyChange": "-83%",
-    "updatedAt": "22.12.2026 · 13:29",
-    "dayHigh": "$0.49",
-    "dayLow": "$0.41",
+    "updatedAt": "23.12.2026 · 13:05",
+    "dayHigh": "$0.48",
+    "dayLow": "$0.46",
     "changeTSX": "+0.07",
     "changePercentTSX": "+11.48%",
-    "volumeTSX": "19,200"
+    "volumeTSX": "18,641"
   },
   "chartData": {
     "priceLabels": [
-      "11/12",
       "14/12",
       "15/12",
       "16/12",
       "17/12",
       "18/12",
-      "21/12"
+      "21/12",
+      "22/12"
     ],
     "priceValues": [
-      0.69,
       0.68,
       0.72,
       0.71,
       0.66,
       0.61,
-      0.68
+      0.68,
+      null
     ],
     "volumeLabels": [
-      "11/12",
       "14/12",
       "15/12",
       "16/12",
       "17/12",
       "18/12",
-      "21/12"
+      "21/12",
+      "22/12"
     ],
     "volumeValues": [
-      24,
       41,
       15,
       44,
       27,
       51,
+      19,
       19
     ]
   },
@@ -59,23 +59,23 @@ window.intelData = {
     "sentimentLabel": "מעורב-חיובי",
     "opinions": [
       {
-        "text": "אין מידע עדכני ב-X מהיום על BRAG.",
+        "text": "אין עדכונים משמעותיים היום על BRAG. דיונים מוגבלים על ביצועים כלליים.",
         "platform": "X/Grok · brag stock"
       },
       {
-        "text": "אין עדכונים חדשים ב-X על רגולציה בניו יורק.",
+        "text": "דיונים על רגולציה בניו יורק ללא חדשות חדשות. התמקדות ברישיונות קיימים.",
         "platform": "X/Grok · us regulation"
       },
       {
-        "text": "אין פוסטים עדכניים על רגולציה בברזיל.",
+        "text": "שיחות על רגולציה בברזיל, ללא אכיפה חדשה מדווחת היום.",
         "platform": "X/Grok · brazil market"
       },
       {
-        "text": "אין חדשות חדשות מ-KSA או BetCity.",
+        "text": "אין עדכונים על KSA או BetCity. רישיונות קיימים נותרים ללא שינוי.",
         "platform": "X/Grok · netherlands ksa"
       },
       {
-        "text": "אין עסקאות או מגמות מדווחות היום.",
+        "text": "מגמות כלליות ללא עסקאות חדשות בולטות היום.",
         "platform": "X/Grok · igaming industry"
       },
       {
@@ -166,27 +166,27 @@ window.intelData = {
   ],
   "xIntelligence": {
     "brag_stock": {
-      "summary": "אין מידע עדכני ב-X מהיום על BRAG.",
+      "summary": "אין עדכונים משמעותיים היום על BRAG. דיונים מוגבלים על ביצועים כלליים.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
     "us_regulation": {
-      "summary": "אין עדכונים חדשים ב-X על רגולציה בניו יורק.",
+      "summary": "דיונים על רגולציה בניו יורק ללא חדשות חדשות. התמקדות ברישיונות קיימים.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
     "brazil_market": {
-      "summary": "אין פוסטים עדכניים על רגולציה בברזיל.",
+      "summary": "שיחות על רגולציה בברזיל, ללא אכיפה חדשה מדווחת היום.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
     "netherlands_ksa": {
-      "summary": "אין חדשות חדשות מ-KSA או BetCity.",
+      "summary": "אין עדכונים על KSA או BetCity. רישיונות קיימים נותרים ללא שינוי.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
     "igaming_industry": {
-      "summary": "אין עסקאות או מגמות מדווחות היום.",
+      "summary": "מגמות כלליות ללא עסקאות חדשות בולטות היום.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
@@ -199,6 +199,14 @@ window.intelData = {
       "icon": "🏢",
       "color": "rgba(255,214,0,0.15)",
       "articles": [
+        {
+          "date": "2026-12-23",
+          "title": "Bragg Gaming Group Inc. Market Cap – TSX:BRAG - TradingView",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1BYU5abHJrVUFZd3pvaHBIbFdyMlA1UXdFTVhTSDJtOWtYWVg4RmF5YlRrNlAtOTBRdHpoR0xzdF9vdl9nMUlReUd2VWlfb2hmZXhTNXZUNXJETDVoOFhTbVlNUGtCUGxvS1ZhTnJMSkxhM2NoSVE?oc=5\" target=\"_blank\">Bragg Gaming Group Inc. Market Cap – TSX:BRAG</a>&nbsp;&nbsp;<font c",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BYU5abHJrVUFZd3pvaHBIbFdyMlA1UXdFTVhTSDJtOWtYWVg4RmF5YlRrNlAtOTBRdHpoR0xzdF9vdl9nMUlReUd2VWlfb2hmZXhTNXZUNXJETDVoOFhTbVlNUGtCUGxvS1ZhTnJMSkxhM2NoSVE?oc=5",
+          "sourceKey": "brag_official"
+        },
         {
           "date": "2026-12-21",
           "title": "Q1 2025 Bragg Gaming Group Inc Earnings Call Transcript - GuruFocus",
@@ -248,19 +256,11 @@ window.intelData = {
           "sourceKey": "brag_official"
         },
         {
-          "date": "2026-12-18",
-          "title": "Bragg Gaming Group receives Nasdaq notice of noncompliance - TradingView",
-          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxONWFKM1BCbzdDWmpKeXRKaGVkbEhNYXlDYUM3TTdmd2ZyVnVEQjhYRUZkeFpFcHZoLXVENlZwQWtxSHNzeDJnbnpKLUhsY0diVlJSWGlmMUV3UkQ5Q3htUlV0dGFfQUdPNXVJZDhnVXJDVk9HYjdzMGxDSHYyeEFtTVppV0MtdkVIbTU2VHRnQldJdWNET0xsQWNua2pibzNXOTRULW10VnpISUNOT2dNOEJhVnc5QTV0R0",
-          "source": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONWFKM1BCbzdDWmpKeXRKaGVkbEhNYXlDYUM3TTdmd2ZyVnVEQjhYRUZkeFpFcHZoLXVENlZwQWtxSHNzeDJnbnpKLUhsY0diVlJSWGlmMUV3UkQ5Q3htUlV0dGFfQUdPNXVJZDhnVXJDVk9HYjdzMGxDSHYyeEFtTVppV0MtdkVIbTU2VHRnQldJdWNET0xsQWNua2pibzNXOTRULW10VnpISUNOT2dNOEJhVnc5QTV0R0RmZHVB?oc=5",
-          "sourceKey": "brag_official"
-        },
-        {
-          "date": "2026-12-07",
-          "title": "Bragg Gaming Group announces intention to voluntarily delist its common shares from Nasdaq Global Select Market - Focus Gaming News",
-          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE02OElEcm9pRUQ2ZUJiVG1TSG5ScVZSeFFBYjFBdWtVdXlZV05BYVB4UkZnaWtjTXY1N3NBVEYtUGNZMm1DR2VWQXRnc1p6dUZLN3FKZWY1U08tcWJnWlE?oc=5\" target=\"_blank\">Bragg Gaming Group announces intention to voluntarily delist its common shares from Nasdaq Global Se",
+          "date": "2026-12-11",
+          "title": "Bragg Gaming Group publishes shareholder Q&amp;A on Nasdaq delisting - Focus Gaming News",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vMDVseURuUVplclkzY21qSzRXaXdUeUN0RHMwN0xpSm9oZTRDRlVhTVdmOWlMQTdGR2tvdF9iSFc0bllYazJEaDN5MGpxdFRwdUhzLW1kZXdYR21RNDJfbE05LUttV1RQ?oc=5\" target=\"_blank\">Bragg Gaming Group publishes shareholder Q&A on Nasdaq delisting</a>&nbsp;&nbsp;<font c",
           "source": "Focus Gaming News",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02OElEcm9pRUQ2ZUJiVG1TSG5ScVZSeFFBYjFBdWtVdXlZV05BYVB4UkZnaWtjTXY1N3NBVEYtUGNZMm1DR2VWQXRnc1p6dUZLN3FKZWY1U08tcWJnWlE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vMDVseURuUVplclkzY21qSzRXaXdUeUN0RHMwN0xpSm9oZTRDRlVhTVdmOWlMQTdGR2tvdF9iSFc0bllYazJEaDN5MGpxdFRwdUhzLW1kZXdYR21RNDJfbE05LUttV1RQ?oc=5",
           "sourceKey": "brag_official"
         }
       ]
@@ -272,11 +272,27 @@ window.intelData = {
       "articles": [
         {
           "date": "2026-12-22",
-          "title": "Dutch Regulator Confiscates €500,000 from Illegal Skyhills Operator",
-          "summary_he": "The Dutch gambling regulator, Kansspelautoriteit (KSA), has confiscated more than EUR 500,000 ($534,070) in connection with an unlicensed gambling operation in the Netherlands. The KSA seized the funds before they could be sent to a company in Latvia said to have helped process payments for the ille",
-          "source": "gamblingnews.com",
-          "url": "https://www.gamblingnews.com/news/dutch-regulator-confiscates-e500000-from-illegal-skyhills-operator/",
-          "sourceKey": "gambling_news"
+          "title": "Dutch regulator warns Tonybet over player protection failings",
+          "summary_he": "The KSA has issued Tonybet with a warning over shortcomings in its handling of a customer showing signs of excessive gambling.",
+          "source": "igamingbusiness.com",
+          "url": "https://igamingbusiness.com/legal-compliance/dutch-regulator-warns-tonybet-player-protection-failings/",
+          "sourceKey": "igaming_market"
+        },
+        {
+          "date": "2026-12-23",
+          "title": "KSA launches tender for ZEturf Netherlands totaliser successor",
+          "summary_he": "The Netherlands has launched a tender to award a new operating licence for Dutch horseracing’s totaliser system. Application documents were published yesterday by the Kansspelautoriteit (KSA) gambling regulator, which will oversee the tender and licensing process. Dutch horseracing requires a new st",
+          "source": "sbcnews.co.uk",
+          "url": "https://sbcnews.co.uk/europe/2026/12/23/netherlands-zeturf-totaliser/",
+          "sourceKey": "sbc_news"
+        },
+        {
+          "date": "2026-12-21",
+          "title": "Underdog digital rips could unlock new markets for online operators, analysts say",
+          "summary_he": "",
+          "source": "yogonet.com",
+          "url": "https://www.yogonet.com/international/news/2026/12/21/127879-underdog-digital-rips-could-unlock-new-markets-for-online-operators-analysts-say",
+          "sourceKey": "yogonet"
         }
       ]
     },
@@ -286,20 +302,36 @@ window.intelData = {
       "color": "rgba(76,175,80,0.12)",
       "articles": [
         {
-          "date": "2026-12-18",
-          "title": "Brazil government opens door to reimbursing betting operators on ban",
-          "summary_he": "Eighty-five licences brought in approximately BRL2.55 billion, and the government now says returning that money is possible.",
+          "date": "2026-12-22",
+          "title": "Brazil&#8217;s Attorney General&#8217;s Office sues Meta and TikTok over betting ad profits",
+          "summary_he": "Meta and TikTok face legal action in Brazil over thousands of betting advertisements identified after the country's ban.",
           "source": "igamingbusiness.com",
-          "url": "https://igamingbusiness.com/legal-compliance/brazil-government-open-reimbursing-betting-operators-ban/",
+          "url": "https://igamingbusiness.com/legal-compliance/brazil-agu-sues-meta-tiktok-betting-ad-profits/",
           "sourceKey": "igaming_market"
         },
         {
-          "date": "2026-12-18",
-          "title": "Report finds Brazil&#8217;s licensed betting sector was edging the illegal market battle prior to ban",
-          "summary_he": "A new report said Brazil's ban removed the legal gambling market but did nothing to remove consumer demand for betting.",
-          "source": "igamingbusiness.com",
-          "url": "https://igamingbusiness.com/offshore-gaming/brazil-report-licensed-betting-illegal-market-ban/",
-          "sourceKey": "igaming_market"
+          "date": "2026-12-23",
+          "title": "EveryMatrix: delivering high-quality tech in complex markets in 2026",
+          "summary_he": "The debacle in Brazil taught the global gambling industry a harsh lesson: compliance and regulation is the biggest factor driving the sector, and all other factors must be taken into consideration around compliance.&#160; EveryMatrix is aiming to be a top three global supplier of technology to onlin",
+          "source": "sbcnews.co.uk",
+          "url": "https://sbcnews.co.uk/features/interviews/2026/12/23/everymatrix-tech-complex-markets-2026/",
+          "sourceKey": "sbc_news"
+        },
+        {
+          "date": "2026-12-21",
+          "title": "Brazil’s betting ban faces legal uncertainty as Finance Minister Durigan prepares to depart",
+          "summary_he": "",
+          "source": "yogonet.com",
+          "url": "https://www.yogonet.com/international/news/2026/12/21/127881-brazils-betting-ban-faces-legal-uncertainty-as-finance-minister-durigan-prepares-to-depart",
+          "sourceKey": "yogonet"
+        },
+        {
+          "date": "2026-12-22",
+          "title": "SOFTSWISS appoints Cristian Tonanti as Business Development Manager for Latin America",
+          "summary_he": "",
+          "source": "yogonet.com",
+          "url": "https://www.yogonet.com/international/news/2026/12/22/127866-softswiss-appoints-cristian-tonanti-as-business-development-managerfor-latin-america",
+          "sourceKey": "yogonet"
         }
       ]
     },
@@ -317,36 +349,36 @@ window.intelData = {
           "sourceKey": "igaming_market"
         },
         {
-          "date": "2026-12-22",
-          "title": "evoke, IG Group, Bragg undergo major changes ahead of 2027",
-          "summary_he": "The end of the year spells the end of an era for several major PLCs, as they prepare to enter 2027 amid major changes.&#160; In gambling, evoke and Bragg Gaming Group find themselves in transitional periods due to takeovers and delistings, as does prediction markets prospector IG Group. IG Group rel",
-          "source": "sbcnews.co.uk",
-          "url": "https://sbcnews.co.uk/features/comment/2026/12/22/ig-group-evoke-bragg-plcs/",
-          "sourceKey": "sbc_news"
-        },
-        {
-          "date": "2026-12-21",
-          "title": "Exclusive: Matchbook partner gains CFTC approval for US predictions launch",
-          "summary_he": "Matchbook has secured the key regulatory approval it needs to achieve its long-held goal of launching in the US prediction markets sector, SBC News can reveal. The company’s US partner, RSBIX, has been granted designation as a Designated Contract Market (DCM) by the Commodity Futures Trading Commiss",
-          "source": "sbcnews.co.uk",
-          "url": "https://sbcnews.co.uk/technology/2026/12/21/matchbook-us-launch/",
-          "sourceKey": "sbc_news"
-        },
-        {
-          "date": "2026-12-22",
-          "title": "Matchbook Moves into the Prediction Market Sector in the US",
-          "summary_he": "Matchbook will be moving in on prediction markets in the United States, with the company receiving a go-ahead from the Commodity Futures Trading Commission (CFTC) through its US partner, Regulated Sports Book Index Exchange (RSBIX). Matchbook Intends to Tap into Prediction Markets in the US Matchboo",
+          "date": "2026-12-23",
+          "title": "Ohio Problem Gambling Hawks Want Governor to Not Allow Charitable Online Raffles",
+          "summary_he": "Responsible gambling advocates have urged Ohio’s governor, Mike DeWine, to refrain from legalizing charitable online raffles, as critics see these platforms as a potentially dangerous activity that could impact state residents and drive them into excessive gambling and gambling-related harm. Online ",
           "source": "gamblingnews.com",
-          "url": "https://www.gamblingnews.com/news/matchbook-moves-into-the-prediction-market-sector-in-the-us/",
+          "url": "https://www.gamblingnews.com/news/ohio-problem-gambling-hawks-want-governor-to-not-allow-charitable-online-raffles/",
+          "sourceKey": "gambling_news"
+        },
+        {
+          "date": "2026-12-23",
+          "title": "Virginia’s Online Casino Legalization Movement Revives for 2027",
+          "summary_he": "Virginia lawmakers are gearing up for another attempt to bring regulated online casino gambling to the state after negotiations broke down earlier this year. Senator Mamie Locke has introduced Senate Bill 880 to create a legal iGaming market with new obligations for operators. Virginia Online Casino",
+          "source": "gamblingnews.com",
+          "url": "https://www.gamblingnews.com/news/virginias-online-casino-legalization-movement-revives-for-2027/",
           "sourceKey": "gambling_news"
         },
         {
           "date": "2026-12-22",
-          "title": "US Congress Agrees on Banning Death, War, and Assassinations from Prediction Markets",
-          "summary_he": "It may have seemed like an obvious thing, but markets around human tragedy have continued to proliferate on prediction market platforms—from a potential death sentence on Luigi Mangione to how many cities Russia would bomb in Ukraine. Trades on Death and Human Misery Must Stop US Congress Agrees Thi",
-          "source": "gamblingnews.com",
-          "url": "https://www.gamblingnews.com/news/us-congress-agrees-on-banning-death-war-and-assassinations-from-prediction-markets/",
-          "sourceKey": "gambling_news"
+          "title": "California Attorney General sues DraftKings over alleged illegal sports betting",
+          "summary_he": "",
+          "source": "yogonet.com",
+          "url": "https://www.yogonet.com/international/news/2026/12/22/127892-california-attorney-general-sues-draftkings-over-alleged-illegal-sports-betting",
+          "sourceKey": "yogonet"
+        },
+        {
+          "date": "2026-12-22",
+          "title": "Circa Sports to exit Illinois after three years, citing tax increases and prediction market competition",
+          "summary_he": "",
+          "source": "yogonet.com",
+          "url": "https://www.yogonet.com/international/news/2026/12/22/127889-circa-sports-to-exit-illinois-after-three-years-citing-tax-increases-and-prediction-market-competition",
+          "sourceKey": "yogonet"
         }
       ]
     },
@@ -357,7 +389,7 @@ window.intelData = {
       "articles": [
         {
           "date": "2026-12-21",
-          "title": "No survival without RegTech: why compliance technology is no longer optional for iGaming",
+          "title": "No survival without RegTech: Why compliance technology is no longer optional for iGaming",
           "summary_he": "Regulators now expect software to spot risk while the player is still playing. Operators that cannot keep up face fines, market exits or both. Ahead of a new iGB/WorldGaming report, produced with RedCore as strategic partner, the business group explains why RegTech has become a strategic priority.",
           "source": "igamingbusiness.com",
           "url": "https://igamingbusiness.com/tech-innovation/no-survival-regtech/",
@@ -372,11 +404,11 @@ window.intelData = {
           "sourceKey": "igaming_market"
         },
         {
-          "date": "2026-12-22",
-          "title": "Germany’s anti-illegal gambling lead takes on bigger role",
-          "summary_he": "The lead figure for combating illegal gambling in Germany has taken on co-leadership responsibilities at the country’s gaming regulator. Nadja Wierzejewski will join the GGL’s Executive Board on 1 January 2027, working as Co-Chair of the authority alongside long-standing leadership figure Roland Ben",
+          "date": "2026-12-23",
+          "title": "Tonybet: effective regulation depends on enforcement, not just legislation",
+          "summary_he": "Legislative headaches have shaped the direction of iGaming through the past year, as the industry faces an ever increasing backlash. Clampdowns, and in one respect and outright ban, have shaped the trajectory of many businesses. These developments have spread across the global landscape. As some doo",
           "source": "sbcnews.co.uk",
-          "url": "https://sbcnews.co.uk/europe/2026/12/22/germany-illegal-gambling/",
+          "url": "https://sbcnews.co.uk/features/2026/12/23/tonybet-igaming-laws/",
           "sourceKey": "sbc_news"
         },
         {
@@ -389,10 +421,10 @@ window.intelData = {
         },
         {
           "date": "2026-12-22",
-          "title": "Grandstand’s future on the Nasdaq in serious jeopardy",
-          "summary_he": "Affiliate and sports data business Grandstand (formerly Gambling.com Group) has a 180-day period to keep its status as a Nasdaq-listed company. The company has been handed a notification letter from the exchange stating that it is out of compliance with Nasdaq Listing Rule 5550(a), which requires ma",
+          "title": "Germany’s anti-illegal gambling lead takes on bigger role",
+          "summary_he": "The lead figure for combating illegal gambling in Germany has taken on co-leadership responsibilities at the country’s gaming regulator. Nadja Wierzejewski will join the GGL’s Executive Board on 1 January 2027, working as Co-Chair of the authority alongside long-standing leadership figure Roland Ben",
           "source": "sbcnews.co.uk",
-          "url": "https://sbcnews.co.uk/affiliatenews/2026/12/22/grandstand-nasdaq-warning/",
+          "url": "https://sbcnews.co.uk/europe/2026/12/22/germany-illegal-gambling/",
           "sourceKey": "sbc_news"
         }
       ]
@@ -402,6 +434,14 @@ window.intelData = {
       "icon": "🎰",
       "color": "rgba(0,230,118,0.12)",
       "articles": [
+        {
+          "date": "2026-12-22",
+          "title": "Why great content is no longer enough for sportsbooks",
+          "summary_he": "Delasport CEO Oren Cohen Shwartz tells iGB what sportsbook operators can learn from the world’s leading digital consumer brands and why personalisation and product differentiation are increasingly important.",
+          "source": "igamingbusiness.com",
+          "url": "https://igamingbusiness.com/sports-betting/great-content-sportsbooks/",
+          "sourceKey": "igaming_market"
+        },
         {
           "date": "2026-12-21",
           "title": "LaLiga beats Premier League as Betano customers&#8217; top league in 2026",
@@ -435,20 +475,12 @@ window.intelData = {
           "sourceKey": "igaming_market"
         },
         {
-          "date": "2026-12-18",
-          "title": "List of approved Finnish gambling licences",
-          "summary_he": "Consult our manually verified list of companies that have received gambling licences for Finland's upcoming market launch.",
-          "source": "igamingbusiness.com",
-          "url": "https://igamingbusiness.com/legal-compliance/list-of-approved-finnish-gambling-licences/",
-          "sourceKey": "igaming_market"
-        },
-        {
-          "date": "2026-12-21",
-          "title": "U.S. commercial gaming revenue rises 5.8% to $7.22 billion in October",
-          "summary_he": "",
-          "source": "yogonet.com",
-          "url": "https://www.yogonet.com/international/news/2026/12/21/127847-us-commercial-gaming-revenue-rises-58-to-722-billion-in-october",
-          "sourceKey": "yogonet"
+          "date": "2026-12-22",
+          "title": "WSF Odds: €724.5m in turnover &#8211; what’s driving the growth of football props?",
+          "summary_he": "The growth of football props in 2026 extended beyond the FIFA World Cup, with WSF Odds reporting a 44% year-on-year increase in turnover across its portfolio in the five months preceding the tournament. Operators using the specialist football odds supplier generated €724.5m in turnover and almost €1",
+          "source": "sbcnews.co.uk",
+          "url": "https://sbcnews.co.uk/features/2026/12/22/wsf-odds-football-props-growth/",
+          "sourceKey": "sbc_news"
         }
       ]
     }
