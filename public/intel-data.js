@@ -1,57 +1,57 @@
 window.intelData = {
   "stock": {
     "price": "0.48",
-    "change": "+0.01",
-    "changePercent": "+3.11%",
-    "priceTSX": "0.71",
+    "change": "-0.00",
+    "changePercent": "-0.00%",
+    "priceTSX": "0.73",
     "high52w": "$2.74",
     "low52w": "$0.36",
-    "volume": "133,300",
+    "volume": "-",
     "marketCap": "$15M",
     "yoyChange": "-82%",
-    "updatedAt": "24.12.2026 · 13:14",
+    "updatedAt": "25.12.2026 · 13:02",
     "dayHigh": "$0.53",
     "dayLow": "$0.47",
-    "changeTSX": "+0.03",
-    "changePercentTSX": "+4.41%",
-    "volumeTSX": "46,100"
+    "changeTSX": "+0.02",
+    "changePercentTSX": "+2.82%",
+    "volumeTSX": "15,800"
   },
   "chartData": {
     "priceLabels": [
-      "15/12",
       "16/12",
       "17/12",
       "18/12",
       "21/12",
       "22/12",
-      "23/12"
+      "23/12",
+      "24/12"
     ],
     "priceValues": [
-      0.72,
       0.71,
       0.66,
       0.61,
       0.68,
       0.68,
-      0.71
+      0.71,
+      0.73
     ],
     "volumeLabels": [
-      "15/12",
       "16/12",
       "17/12",
       "18/12",
       "21/12",
       "22/12",
-      "23/12"
+      "23/12",
+      "24/12"
     ],
     "volumeValues": [
-      15,
       44,
       27,
       51,
       19,
       19,
-      46
+      46,
+      16
     ]
   },
   "socialMedia": {
@@ -59,23 +59,23 @@ window.intelData = {
     "sentimentLabel": "מעורב-חיובי",
     "opinions": [
       {
-        "text": "אין עדכונים משמעותיים על BRAG היום. משתמשים מציינים יציבות ללא תנודות חדות.",
+        "text": "אין ציוצים עדכניים משמעותיים על BRAG היום.",
         "platform": "X/Grok · brag stock"
       },
       {
-        "text": "דיונים על רגולציה בניו יורק נמשכים ללא חקיקה חדשה. אין רישיונות חדשים מדווחים.",
+        "text": "אין דיונים חדשים על רגולציה בניו יורק.",
         "platform": "X/Grok · us regulation"
       },
       {
-        "text": "שוק ברזיל ממתין לרגולציה סופית. אכיפה נגד אתרים לא מורשים נמשכת.",
+        "text": "אין חדשות על רגולציה או רישיונות בברזיל.",
         "platform": "X/Grok · brazil market"
       },
       {
-        "text": "KSA מחדשת רישיונות קיימים. BetCity מדווחת על ציות מלא.",
+        "text": "אין עדכונים על KSA או BetCity.",
         "platform": "X/Grok · netherlands ksa"
       },
       {
-        "text": "עסקאות שותפויות קטנות מדווחות. מגמה כללית של צמיחה זהירה.",
+        "text": "אין עסקאות או מגמות חדשות.",
         "platform": "X/Grok · igaming industry"
       },
       {
@@ -166,27 +166,27 @@ window.intelData = {
   ],
   "xIntelligence": {
     "brag_stock": {
-      "summary": "אין עדכונים משמעותיים על BRAG היום. משתמשים מציינים יציבות ללא תנודות חדות.",
+      "summary": "אין ציוצים עדכניים משמעותיים על BRAG היום.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
     "us_regulation": {
-      "summary": "דיונים על רגולציה בניו יורק נמשכים ללא חקיקה חדשה. אין רישיונות חדשים מדווחים.",
+      "summary": "אין דיונים חדשים על רגולציה בניו יורק.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
     "brazil_market": {
-      "summary": "שוק ברזיל ממתין לרגולציה סופית. אכיפה נגד אתרים לא מורשים נמשכת.",
+      "summary": "אין חדשות על רגולציה או רישיונות בברזיל.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
     "netherlands_ksa": {
-      "summary": "KSA מחדשת רישיונות קיימים. BetCity מדווחת על ציות מלא.",
+      "summary": "אין עדכונים על KSA או BetCity.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
     "igaming_industry": {
-      "summary": "עסקאות שותפויות קטנות מדווחות. מגמה כללית של צמיחה זהירה.",
+      "summary": "אין עסקאות או מגמות חדשות.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
@@ -200,11 +200,59 @@ window.intelData = {
       "color": "rgba(255,214,0,0.15)",
       "articles": [
         {
-          "date": "2026-12-23",
-          "title": "Bragg Gaming Group Inc. Market Cap – TSX:BRAG - TradingView",
-          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE1BYU5abHJrVUFZd3pvaHBIbFdyMlA1UXdFTVhTSDJtOWtYWVg4RmF5YlRrNlAtOTBRdHpoR0xzdF9vdl9nMUlReUd2VWlfb2hmZXhTNXZUNXJETDVoOFhTbVlNUGtCUGxvS1ZhTnJMSkxhM2NoSVE?oc=5\" target=\"_blank\">Bragg Gaming Group Inc. Market Cap – TSX:BRAG</a>&nbsp;&nbsp;<font c",
+          "date": "2026-12-25",
+          "title": "Total debt of BRAGG GAMING GROUP INC – OTC:BRGGF - TradingView",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxNd3FsZHFZM28xUWczeC1YUUE1VDU4Y2R6Ykg4NHUtaHMxa0J3SHBXanBtTHBVbmY4X0o2bkFUZGdTcG9iWjg5UVF5ZWZlU21GdDNENDA1Q25BanRzbHlZZlhGc29RNVhDS21rbUFMeGFVcFRELUp4VXhZVk9qN3RURUYtYTRiS052M0E?oc=5\" target=\"_blank\">Total debt of BRAGG GAMING GROUP INC – O",
           "source": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BYU5abHJrVUFZd3pvaHBIbFdyMlA1UXdFTVhTSDJtOWtYWVg4RmF5YlRrNlAtOTBRdHpoR0xzdF9vdl9nMUlReUd2VWlfb2hmZXhTNXZUNXJETDVoOFhTbVlNUGtCUGxvS1ZhTnJMSkxhM2NoSVE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNd3FsZHFZM28xUWczeC1YUUE1VDU4Y2R6Ykg4NHUtaHMxa0J3SHBXanBtTHBVbmY4X0o2bkFUZGdTcG9iWjg5UVF5ZWZlU21GdDNENDA1Q25BanRzbHlZZlhGc29RNVhDS21rbUFMeGFVcFRELUp4VXhZVk9qN3RURUYtYTRiS052M0E?oc=5",
+          "sourceKey": "brag_official"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "Bragg Gaming Group Inc. (BRAG.TO) Stock Price, News, Quote &amp; History - Yahoo! Finance Canada",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE83Sk8wQXgwck01RWZLb0FrN1BvbW82bVJFaHZ2OEVLM1hWWG5jM2N0MF9WQ0FVMGUxQnc0RnlLcHZZUG55S2pyZVREcVVwMFNqT2h3MjlB?oc=5\" target=\"_blank\">Bragg Gaming Group Inc. (BRAG.TO) Stock Price, News, Quote & History</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo",
+          "source": "Yahoo! Finance Canada",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83Sk8wQXgwck01RWZLb0FrN1BvbW82bVJFaHZ2OEVLM1hWWG5jM2N0MF9WQ0FVMGUxQnc0RnlLcHZZUG55S2pyZVREcVVwMFNqT2h3MjlB?oc=5",
+          "sourceKey": "brag_official"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "Bragg Gaming Group Common Shares Begin Trading on OTCQB Following Voluntary Nasdaq Delisting - www.marketscreener.com",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMi3AJBVV95cUxPcjZtcG9kSFVBNklZMjlLMHJhSEdxZGpDMllLeHVFRF9mMnVOM1VEcVoxdFZfM3E2TDNkaUNjYl9zSTVsM2hNRHozeXRtZV9uLUI4dHhRM1N6WDZUU3pYSWZpZE14VlFEZXdLMElJcTN6WnVfbEFvVF9rRWNuX1pYZ1RDZE8zcEpDRjdIOURBM1RkUUMtcGJUMDV3VkxBVnB5MGtZdVEyTHpVd0ZBalIxV1ZVQWdwOVFLOT",
+          "source": "www.marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPcjZtcG9kSFVBNklZMjlLMHJhSEdxZGpDMllLeHVFRF9mMnVOM1VEcVoxdFZfM3E2TDNkaUNjYl9zSTVsM2hNRHozeXRtZV9uLUI4dHhRM1N6WDZUU3pYSWZpZE14VlFEZXdLMElJcTN6WnVfbEFvVF9rRWNuX1pYZ1RDZE8zcEpDRjdIOURBM1RkUUMtcGJUMDV3VkxBVnB5MGtZdVEyTHpVd0ZBalIxV1ZVQWdwOVFLOTFqbFJYaTY0YkhCcWIxZVVlZkNMb2NqWnVTNUYxcTZYLUlYX1BoRzFUYnJRS0dfRG0wSUZ5LTJIbnk0VmdWcmM0MjM1Y3lVYmFFYVNsYUUyemFGS2xZYURIaEtVZkZBYnVzVTlrT1h6cDE0VTFDWksxbzZVb29hVmprM1RRdXVDamY4bWZNNVJNUEZzcUd2SmpZVHhXYTJfeUlrOHhVa0xvRjk?oc=5",
+          "sourceKey": "brag_official"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "Bragg Gaming Group Inc (BRGGF) Stock Earnings Transcripts - GuruFocus",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE9laDhhYjZLdzNnX1U2d0w5TTVPSW02Y1YxeUxkVnJMMHJhQlYxS3RiZnZrdF92TnFXMTU2SFJQMFhRRkdtalE5T3huRl95dnd3OTBDX1Z1Q013YXlERUE?oc=5\" target=\"_blank\">Bragg Gaming Group Inc (BRGGF) Stock Earnings Transcripts</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GuruF",
+          "source": "GuruFocus",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9laDhhYjZLdzNnX1U2d0w5TTVPSW02Y1YxeUxkVnJMMHJhQlYxS3RiZnZrdF92TnFXMTU2SFJQMFhRRkdtalE5T3huRl95dnd3OTBDX1Z1Q013YXlERUE?oc=5",
+          "sourceKey": "brag_official"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "Bragg Gaming Group Inc. (BRAG) Begins OTCQB Trading After Nasdaq Delisting - TradingView",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQUkxrOGM0Tk0zRnRwTkZ6UVU1UGlBSGFtU3BQOVlJeFhpRW5rTnF5a1I5TlJpVnlUU1FKeTFfZVRVcUNQR2l6ZDF5ajd5aXdkMV9Ya3E4SV9fWm5paW5fZU1nLUpHM05LYWVENENSUjhXczZEc2dROVhkdndIOUFmLUFQSkhQZVlkOHduUlNIWS1VWHctVzJXZEkyYUMydWU2bGEwV2dtSnJWa1V2ZXltaTZSdlAyd2hidV",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUkxrOGM0Tk0zRnRwTkZ6UVU1UGlBSGFtU3BQOVlJeFhpRW5rTnF5a1I5TlJpVnlUU1FKeTFfZVRVcUNQR2l6ZDF5ajd5aXdkMV9Ya3E4SV9fWm5paW5fZU1nLUpHM05LYWVENENSUjhXczZEc2dROVhkdndIOUFmLUFQSkhQZVlkOHduUlNIWS1VWHctVzJXZEkyYUMydWU2bGEwV2dtSnJWa1V2ZXltaTZSdlAyd2hidVBoRWFHRkR2VldYYVNMN3pUcmV2Zw?oc=5",
+          "sourceKey": "brag_official"
+        },
+        {
+          "date": "2026-12-22",
+          "title": "Bragg Gaming Group Inc.(OTCPK: BRGG.F) dropped from NASDAQ Composite Index - www.marketscreener.com",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQ2RENEpoMzRlOTVvbGdxS3FPNmgwZEZwNVZVaHpsRS1tU29meWdKRTlHQlVMQkVNQ09uZnNZS3ZIeldyU2tZMU5DRjN6QmUtN01xNEZfSVBUWU81X2poLW9DeFFRRnpJMVRnR3NLdnFrQ0FicWdNSnRkZVBfczNjNDd2Ym1vR25IbTlWRXVuZnNLSDY5a0hMMFRkRXBJYnRhRnFBOXB5WkFrTE5GZDBEbzFLOW1HZUJaV0",
+          "source": "www.marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQ2RENEpoMzRlOTVvbGdxS3FPNmgwZEZwNVZVaHpsRS1tU29meWdKRTlHQlVMQkVNQ09uZnNZS3ZIeldyU2tZMU5DRjN6QmUtN01xNEZfSVBUWU81X2poLW9DeFFRRnpJMVRnR3NLdnFrQ0FicWdNSnRkZVBfczNjNDd2Ym1vR25IbTlWRXVuZnNLSDY5a0hMMFRkRXBJYnRhRnFBOXB5WkFrTE5GZDBEbzFLOW1HZUJaV0k0d3BsV2IwQQ?oc=5",
+          "sourceKey": "brag_official"
+        },
+        {
+          "date": "2026-12-21",
+          "title": "BRAG: Bragg Gaming Group Inc Latest Stock Price, Analysis, News and Trading Ideas - Stocktwits",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE54bnBIVTRKSUN1b0FBT3VTOEprUDNHTzRKWmVfT3RVSzVWUkZpbzgxLVNmcUxhX3REYkloZmNrd21CU2NseDFOeG9B?oc=5\" target=\"_blank\">BRAG: Bragg Gaming Group Inc Latest Stock Price, Analysis, News and Trading Ideas</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Stocktwi",
+          "source": "Stocktwits",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE54bnBIVTRKSUN1b0FBT3VTOEprUDNHTzRKWmVfT3RVSzVWUkZpbzgxLVNmcUxhX3REYkloZmNrd21CU2NseDFOeG9B?oc=5",
           "sourceKey": "brag_official"
         },
         {
@@ -221,54 +269,6 @@ window.intelData = {
           "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQUVoxNlExZTQwZzNqZ1loOHRiaDF5ZVhPSVdjLUhqTTJ4ZG8zUFNLbVJwQ0FsV2ZfZlFqeUduQ2JoREJTRXd0dWl5cngwa2IxalVYMkpJY2t2QmhUN0QwT1AzX3lIZjB0bWkzN3JVNlM2d0Z6Y3BmejFSbmlmUUN1eF93dFh2Z3QzV09oZ2RrRHRTM0VDVnI0eG93eDRuc0p3YlFUeW00bUUzYnZta1Q3RVRsY29OOUFhWn",
           "source": "Nasdaq",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUVoxNlExZTQwZzNqZ1loOHRiaDF5ZVhPSVdjLUhqTTJ4ZG8zUFNLbVJwQ0FsV2ZfZlFqeUduQ2JoREJTRXd0dWl5cngwa2IxalVYMkpJY2t2QmhUN0QwT1AzX3lIZjB0bWkzN3JVNlM2d0Z6Y3BmejFSbmlmUUN1eF93dFh2Z3QzV09oZ2RrRHRTM0VDVnI0eG93eDRuc0p3YlFUeW00bUUzYnZta1Q3RVRsY29OOUFhWnR6elF5aw?oc=5",
-          "sourceKey": "brag_official"
-        },
-        {
-          "date": "2026-12-18",
-          "title": "Bragg Gaming Group Receives NASDAQ Notification Regarding Minimum Bid Price Deficiency - Yahoo Finance",
-          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPZkgzejVOM2plcWRJNXhXTExLMFpMSTAtV3B0VnczZDVnMTdSRi1oS3dxajIzd3NRUFlqWXFRZmhmU2IxdW95YkhYdTQ1d3F1SDVFVmF5TlJYSVd5SDktaVlGS1FPelRjZW1nV1N6dW9Ua2EtbzlPbE4ydXFudUFSWXRmY3M5LWFUaDM4MmUzcmFDb2FfSlFkeDZvVjlwMlZM?oc=5\" target=\"_blank\">Bragg Gamin",
-          "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZkgzejVOM2plcWRJNXhXTExLMFpMSTAtV3B0VnczZDVnMTdSRi1oS3dxajIzd3NRUFlqWXFRZmhmU2IxdW95YkhYdTQ1d3F1SDVFVmF5TlJYSVd5SDktaVlGS1FPelRjZW1nV1N6dW9Ua2EtbzlPbE4ydXFudUFSWXRmY3M5LWFUaDM4MmUzcmFDb2FfSlFkeDZvVjlwMlZM?oc=5",
-          "sourceKey": "brag_official"
-        },
-        {
-          "date": "2026-12-18",
-          "title": "Bragg Gaming gets Nasdaq deficiency notice before planned exit - Investing.com",
-          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSUotOHhwNHhsN012WEdaMTAwcUM5LUtHTURWZkctVnZHOHZPcFJDdjBTdm9mNkM2TmVHWnZEeUpYSlRoSUtYelRhcVp0LUZIckVhU2VVMnpXbTdxUnc0Tk1yTE82TW5XVnJ2eDhZUy1jaWFuS1RIV2ticTZobkV4YlVEY2I2YzBIbkM2UUJQeGZaTzZ3blo1RVFoMUJ1RjZqX1N0aDE4QTdseldlNGJjcWxueVhiNW1zVj",
-          "source": "Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSUotOHhwNHhsN012WEdaMTAwcUM5LUtHTURWZkctVnZHOHZPcFJDdjBTdm9mNkM2TmVHWnZEeUpYSlRoSUtYelRhcVp0LUZIckVhU2VVMnpXbTdxUnc0Tk1yTE82TW5XVnJ2eDhZUy1jaWFuS1RIV2ticTZobkV4YlVEY2I2YzBIbkM2UUJQeGZaTzZ3blo1RVFoMUJ1RjZqX1N0aDE4QTdseldlNGJjcWxueVhiNW1zVjdN?oc=5",
-          "sourceKey": "brag_official"
-        },
-        {
-          "date": "2026-12-18",
-          "title": "Bragg Gaming Group (NASDAQ:BRAG) Notified of Nasdaq Minimum Bid Price Deficiency, Plans Voluntary Delisting - Yahoo Finance",
-          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNVk00eGp3azd2SllWd2l1Mkl6RmJIQV9NcVFSYXNSajYyenhrd2pJTzBUSEdMeWVacDNReFZQaXhFaUt6YkZlc2ZMVHBVeE1UbXN2QUJMNDc2TkluYjVubjdIQ01TSEZhYWNpck1ZM0x6Unc1eGpQdUtnLUdOOXJId3l2cE51ZThqc0tCV1ExWUpDeDhCaWljM0JkSQ?oc=5\" target=\"_blank\">Bragg Gaming Grou",
-          "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVk00eGp3azd2SllWd2l1Mkl6RmJIQV9NcVFSYXNSajYyenhrd2pJTzBUSEdMeWVacDNReFZQaXhFaUt6YkZlc2ZMVHBVeE1UbXN2QUJMNDc2TkluYjVubjdIQ01TSEZhYWNpck1ZM0x6Unc1eGpQdUtnLUdOOXJId3l2cE51ZThqc0tCV1ExWUpDeDhCaWljM0JkSQ?oc=5",
-          "sourceKey": "brag_official"
-        },
-        {
-          "date": "2026-12-15",
-          "title": "Bragg Gaming Group Inc. Common Shares (BRAG) Stock Price and Data - Business Insider",
-          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NTWNyVi1kQVJMWkpXS0lJQmh2dEFfaklhWDhYWUtzR0I1ZlFDd0hybDV3Qm5tbzcyTThRakdVMmlEYTN3cWNFMmxEb2RIWWpfTzZaRnZfa2VLSmdCMjNaa1A0amk4M0F4?oc=5\" target=\"_blank\">Bragg Gaming Group Inc. Common Shares (BRAG) Stock Price and Data</a>&nbsp;&nbsp;<font ",
-          "source": "Business Insider",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NTWNyVi1kQVJMWkpXS0lJQmh2dEFfaklhWDhYWUtzR0I1ZlFDd0hybDV3Qm5tbzcyTThRakdVMmlEYTN3cWNFMmxEb2RIWWpfTzZaRnZfa2VLSmdCMjNaa1A0amk4M0F4?oc=5",
-          "sourceKey": "brag_official"
-        },
-        {
-          "date": "2026-12-11",
-          "title": "Bragg Gaming Group publishes shareholder Q&amp;A on Nasdaq delisting - Focus Gaming News",
-          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vMDVseURuUVplclkzY21qSzRXaXdUeUN0RHMwN0xpSm9oZTRDRlVhTVdmOWlMQTdGR2tvdF9iSFc0bllYazJEaDN5MGpxdFRwdUhzLW1kZXdYR21RNDJfbE05LUttV1RQ?oc=5\" target=\"_blank\">Bragg Gaming Group publishes shareholder Q&A on Nasdaq delisting</a>&nbsp;&nbsp;<font c",
-          "source": "Focus Gaming News",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vMDVseURuUVplclkzY21qSzRXaXdUeUN0RHMwN0xpSm9oZTRDRlVhTVdmOWlMQTdGR2tvdF9iSFc0bllYazJEaDN5MGpxdFRwdUhzLW1kZXdYR21RNDJfbE05LUttV1RQ?oc=5",
-          "sourceKey": "brag_official"
-        },
-        {
-          "date": "2026-12-07",
-          "title": "Bragg to Pull Stock From Nasdaq, Chairman-Linked Firm Provides Up to $3M in Financing - Casino.org",
-          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWC1hMGJka0RvVm82OVphWWlQM2tTLURsY1FLcWo5MEpvNnZyemdOaHd5S29nT09Nd3lndDNxY0hvbURPZ1FiMDhXQngteFpTS2VTLUFqel83T0hyS0FEQ0hNWWVhaUNBNjRub21pTWx3cHdKaS1VWmtGbFNNemQ4U09TSG9WM20tbU1ZbU5nemVHR2FIX09NQlIzUE0xb2FzOUJLZnNSdzY?oc=5\" target=\"_blank\">",
-          "source": "Casino.org",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWC1hMGJka0RvVm82OVphWWlQM2tTLURsY1FLcWo5MEpvNnZyemdOaHd5S29nT09Nd3lndDNxY0hvbURPZ1FiMDhXQngteFpTS2VTLUFqel83T0hyS0FEQ0hNWWVhaUNBNjRub21pTWx3cHdKaS1VWmtGbFNNemQ4U09TSG9WM20tbU1ZbU5nemVHR2FIX09NQlIzUE0xb2FzOUJLZnNSdzY?oc=5",
           "sourceKey": "brag_official"
         }
       ]
@@ -317,32 +317,32 @@ window.intelData = {
           "sourceKey": "sbc_news"
         },
         {
+          "date": "2026-12-25",
+          "title": "Sports Gambling Addiction Is Taking a Severe Toll on Young Men",
+          "summary_he": "Online gambling is becoming more popular amongst young men, but this also means that many of them develop an addiction. In an interview with 25-year-old Blaze Blomstrom from Pennsylvania, NBC News explored how one man wagered almost $10 million in just a few years of gambling. Blomstrom Is a Warning",
+          "source": "gamblingnews.com",
+          "url": "https://www.gamblingnews.com/news/sports-gambling-addiction-is-taking-a-severe-toll-on-young-men/",
+          "sourceKey": "gambling_news"
+        },
+        {
           "date": "2026-12-24",
+          "title": "BetMGM: \"In 2026, we focused on the value of each player rather than the raw number of players\"",
+          "summary_he": "",
+          "source": "yogonet.com",
+          "url": "https://www.yogonet.com/international/news/2026/12/24/127857-betmgm-34in-2026-we-focused-on-the-value-of-each-player-rather-than-the-raw-number-of-players-34",
+          "sourceKey": "yogonet"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "AGA: \"Our priority in 2027 is defending the authority of states and tribes to decide whether and how gaming operates in their communities\"",
+          "summary_he": "",
+          "source": "yogonet.com",
+          "url": "https://www.yogonet.com/international/news/2026/12/24/127852-aga-34our-priority-in-2027-is-defending-the-authority-of-states-and-tribes-to-decide-whether-and-how-gaming-operates-in-their-communities-34",
+          "sourceKey": "yogonet"
+        },
+        {
+          "date": "2026-12-25",
           "title": "Outgoing Ohio Gov. Mike DeWine Continues to Express Regrets on Sports Betting Legalization",
-          "summary_he": "",
-          "source": "deadspin.com",
-          "url": "https://deadspin.com/legal-betting/",
-          "sourceKey": "deadspin"
-        },
-        {
-          "date": "2026-12-24",
-          "title": "New Jersey Online Casinos Break 2025 Revenue Record Early",
-          "summary_he": "",
-          "source": "deadspin.com",
-          "url": "https://deadspin.com/legal-betting/",
-          "sourceKey": "deadspin"
-        },
-        {
-          "date": "2026-12-24",
-          "title": "New Poll Shows Most NJ Residents Are Against Sports Betting",
-          "summary_he": "",
-          "source": "deadspin.com",
-          "url": "https://deadspin.com/legal-betting/",
-          "sourceKey": "deadspin"
-        },
-        {
-          "date": "2026-12-24",
-          "title": "Connecticut Sets Sports Betting Record Despite Revenue Slump",
           "summary_he": "",
           "source": "deadspin.com",
           "url": "https://deadspin.com/legal-betting/",
@@ -355,6 +355,22 @@ window.intelData = {
       "icon": "🌍",
       "color": "rgba(156,39,176,0.12)",
       "articles": [
+        {
+          "date": "2026-12-24",
+          "title": "Unlicensed sites win on the offer, not lighter rules, says Gamecheck&#8217;s Elliott",
+          "summary_he": "The verification service's founder says stricter player protection is rarely why players move to unlicensed sites.",
+          "source": "igamingbusiness.com",
+          "url": "https://igamingbusiness.com/legal-compliance/unlicensed-sites-win-on-the-offer-not-lighter-rules-says-gamechecks-elliott/",
+          "sourceKey": "igaming_market"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "Nigerian states tell online betting operators they need local approval",
+          "summary_he": "Nigerian state regulators say online betting sites, including offshore ones, need state approval to serve local players, even if they pay federal tax.",
+          "source": "igamingbusiness.com",
+          "url": "https://igamingbusiness.com/legal-compliance/nigeria-states-online-betting-licences/",
+          "sourceKey": "igaming_market"
+        },
         {
           "date": "2026-12-21",
           "title": "No survival without RegTech: Why compliance technology is no longer optional for iGaming",
@@ -378,22 +394,6 @@ window.intelData = {
           "source": "sbcnews.co.uk",
           "url": "https://sbcnews.co.uk/sportsbook/2026/12/23/world-cup-portuguse-betting/",
           "sourceKey": "sbc_news"
-        },
-        {
-          "date": "2026-12-23",
-          "title": "Tonybet: effective regulation depends on enforcement, not just legislation",
-          "summary_he": "Legislative headaches have shaped the direction of iGaming through the past year, as the industry faces an ever increasing backlash. Clampdowns, and in one respect and outright ban, have shaped the trajectory of many businesses. These developments have spread across the global landscape. As some doo",
-          "source": "sbcnews.co.uk",
-          "url": "https://sbcnews.co.uk/features/2026/12/23/tonybet-igaming-laws/",
-          "sourceKey": "sbc_news"
-        },
-        {
-          "date": "2026-12-23",
-          "title": "UK Gambling Minister falls short of clarity on future banking safeguards",
-          "summary_he": "The UK’s Gambling Minister has provided little clarity on whether gambling safeguards in the financial services sector will be standardised. Two questions were posed to Vicky Foxcroft by Sammy Wilson, a Member of the Democratic Unionist Party, which prompted the Gambling Minister to praise the work ",
-          "source": "igamingexpert.com",
-          "url": "https://igamingexpert.com/news/regulation/uk-gambling-minister/",
-          "sourceKey": "igaming_expert"
         }
       ]
     },
@@ -402,6 +402,14 @@ window.intelData = {
       "icon": "🎰",
       "color": "rgba(0,230,118,0.12)",
       "articles": [
+        {
+          "date": "2026-12-24",
+          "title": "MrQ trials in-house livestreaming in bid to challenge offshore dominance",
+          "summary_he": "MrQ is testing a livestreaming feature that could offer a way to challenge offshore operators' livestreaming dominance.",
+          "source": "igamingbusiness.com",
+          "url": "https://igamingbusiness.com/legal-compliance/mrq-live-in-house-streaming-feature-trial/",
+          "sourceKey": "igaming_market"
+        },
         {
           "date": "2026-12-23",
           "title": "Mauritania orders closure of 311 online gambling platforms",
@@ -427,28 +435,20 @@ window.intelData = {
           "sourceKey": "igaming_market"
         },
         {
-          "date": "2026-12-21",
-          "title": "LaLiga beats Premier League as Betano customers&#8217; top league in 2026",
-          "summary_he": "Kaizen's review of 2026 shows LaLiga took more Betano football bets than the Premier League.",
-          "source": "igamingbusiness.com",
-          "url": "https://igamingbusiness.com/sports-betting/laliga-beats-premier-league-as-betano-customers-top-league-in-2026/",
-          "sourceKey": "igaming_market"
+          "date": "2026-12-25",
+          "title": "Stake Launches Chain, A New Stake Original Where Every Link Between The Dice Has To Hold",
+          "summary_he": "Stake’s new dice game lets players roll a chain of two to six dice, set a rule on every link between them, and pick any risk level from 1.68x up to 45,722.88x in a single game. Stake, the world’s largest online casino and sportsbook, has today launched Chain, a new dice game in the Stake [&#8230;]",
+          "source": "gamblingnews.com",
+          "url": "https://www.gamblingnews.com/news/stake-launches-chain-a-new-stake-original-where-every-link-between-the-dice-has-to-hold/",
+          "sourceKey": "gambling_news"
         },
         {
-          "date": "2026-12-21",
-          "title": "Italy&#8217;s supplier register clears committee as Chamber questions €50 million estimate",
-          "summary_he": "Italy's supplier register has cleared the Chamber's Budget Committee, but for the Chamber's own Budget Service questions remain.",
-          "source": "igamingbusiness.com",
-          "url": "https://igamingbusiness.com/legal-compliance/italys-supplier-register-clears-committee-as-chamber-questions-e50-million-estimate/",
-          "sourceKey": "igaming_market"
-        },
-        {
-          "date": "2026-12-21",
-          "title": "Armenia as an emerging igaming jurisdiction: What operators need to know",
-          "summary_he": "Armenia’s main operating provisions are scheduled to apply from 8 February 2027. What the changes mean for operators depends on the activities they plan to carry out in Armenia and the markets they intend to serve.",
-          "source": "igamingbusiness.com",
-          "url": "https://igamingbusiness.com/legal-compliance/armenia-as-an-emerging-igaming-jurisdiction-what-operators-need-to-know/",
-          "sourceKey": "igaming_market"
+          "date": "2026-12-24",
+          "title": "BC Game Broadens Casino Portfolio with Fourth BC Engine Node",
+          "summary_he": "BC Game is expanding its gaming portfolio by adding more indie game developers to its token-based rewards system. The online casino operator said the addition of distribution platform Engine as the fourth participant in its BC Engine network means more than 1,000 additional games are now available. ",
+          "source": "gamblingnews.com",
+          "url": "https://www.gamblingnews.com/news/bc-game-broadens-casino-portfolio-with-fourth-bc-engine-node/",
+          "sourceKey": "gambling_news"
         }
       ]
     }
