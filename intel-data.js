@@ -9,7 +9,7 @@ window.intelData = {
     "volume": "-",
     "marketCap": "$15M",
     "yoyChange": "-82%",
-    "updatedAt": "27.12.2026 · 12:40",
+    "updatedAt": "28.12.2026 · 15:35",
     "dayHigh": "$0.53",
     "dayLow": "$0.47",
     "changeTSX": "+0.02",
@@ -59,94 +59,24 @@ window.intelData = {
     "sentimentLabel": "מעורב-חיובי",
     "opinions": [
       {
-        "text": "אין עדכונים משמעותיים על BRAG ב-X היום. דיונים מוגבלים על ביצועים שוטפים.",
+        "text": "אין עדכונים משמעותיים על BRAG היום. דיונים מוגבלים על ביצועים כלליים.",
         "platform": "X/Grok · brag stock"
       },
       {
-        "text": "דיונים על רגולציה בניו יורק נמשכים ללא חקיקה חדשה. רישיונות קיימים נשארים יציבים.",
+        "text": "דיונים על רגולציה בניו יורק נמשכים ללא חקיקה חדשה.",
         "platform": "X/Grok · us regulation"
       },
       {
-        "text": "אין דיווחים חדשים על רגולציה או אכיפה בברזיל מהיום.",
+        "text": "אין חדשות על רישיונות או אכיפה בברזיל מהיום.",
         "platform": "X/Grok · brazil market"
       },
       {
-        "text": "אין חידושי רישיונות או אכיפה בולטים בהולנד.",
+        "text": "אין עדכונים על חידוש רישיונות או BetCity.",
         "platform": "X/Grok · netherlands ksa"
       },
       {
-        "text": "מגמות כלליות שקטות, ללא עסקאות גדולות מדווחות.",
+        "text": "מגמות כלליות ללא עסקאות בולטות.",
         "platform": "X/Grok · igaming industry"
-      },
-      {
-        "text": "$LYNX $HAWK $DRIO $RXST $BRAG ®",
-        "platform": "StockTwits · $BRAG",
-        "sentiment": "Bullish",
-        "date": "2026-12-21T20:33:39Z",
-        "username": "Moonku"
-      },
-      {
-        "text": "$BRAG Well this has been a total disaster. When they ran a process I wonder what the highest offer they received was. I want to think it&#39;s at least north of 8.",
-        "platform": "StockTwits · $BRAG",
-        "sentiment": null,
-        "date": "2026-12-21T01:36:43Z",
-        "username": "buyandsold"
-      },
-      {
-        "text": "$BRAG - Goodbye old friend",
-        "platform": "StockTwits · $BRAG",
-        "sentiment": null,
-        "date": "2026-12-14T11:47:26Z",
-        "username": "MrHamilton"
-      },
-      {
-        "text": "A broad sell-off Monday: all 27 PRISM indexes finished lower as selling reached every sector. \n \nComms &amp; media (-0.52%), pet care (-0.90%) and fintech (-0.96%) held up best, while EV (-7.81%) and crypto mining (-7.12%) fell the most. \n \nBiggest single-stock moves:  \n$XTND +33.15% and $DOGZ +17.8",
-        "platform": "StockTwits · $BRAG",
-        "sentiment": null,
-        "date": "2026-12-07T22:02:09Z",
-        "username": "prismmarketview"
-      },
-      {
-        "text": "$BRAG it might move like $NXXT",
-        "platform": "StockTwits · $BRAG",
-        "sentiment": "Bullish",
-        "date": "2026-12-04T22:38:32Z",
-        "username": "Samunar7"
-      },
-      {
-        "text": "$BRAG https://www.stocktitan.net/news/BRAG/bragg-gaming-group-announces-intention-to-voluntarily-delist-its-i66rmup6ym2x.html",
-        "platform": "StockTwits · $BRAG",
-        "sentiment": null,
-        "date": "2026-12-04T22:05:28Z",
-        "username": "RAIK7"
-      },
-      {
-        "text": "$BRAG Delisting.",
-        "platform": "StockTwits · $BRAG",
-        "sentiment": null,
-        "date": "2026-12-04T22:05:14Z",
-        "username": "RAIK7"
-      },
-      {
-        "text": "$BRAG rolled snake eyes. Game over.",
-        "platform": "StockTwits · $BRAG",
-        "sentiment": null,
-        "date": "2026-11-13T15:28:26Z",
-        "username": "Stonkosauruss"
-      },
-      {
-        "text": "https://www.marketbeat.com/earnings/reports/2026-11-13-bragg-gaming-group-inc-stock-2/\n\n$BRAG Bragg Gaming Group Earnings Transcript",
-        "platform": "StockTwits · $BRAG",
-        "sentiment": null,
-        "date": "2026-11-13T14:47:49Z",
-        "username": "EarningsInsider"
-      },
-      {
-        "text": "$BRAG This is actually going to get uglier than it&#39;s been. The hole is dug deeper and the shovel is broke. Salvage what you have left and put it somewhere else...Sorry ! What a bad bet I made. Selling my last shares at even $1.11 feels really good right now.",
-        "platform": "StockTwits · $BRAG",
-        "sentiment": null,
-        "date": "2026-11-13T13:19:01Z",
-        "username": "chazchem"
       }
     ]
   },
@@ -166,32 +96,32 @@ window.intelData = {
   ],
   "xIntelligence": {
     "brag_stock": {
-      "summary": "אין עדכונים משמעותיים על BRAG ב-X היום. דיונים מוגבלים על ביצועים שוטפים.",
+      "summary": "אין עדכונים משמעותיים על BRAG היום. דיונים מוגבלים על ביצועים כלליים.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
     "us_regulation": {
-      "summary": "דיונים על רגולציה בניו יורק נמשכים ללא חקיקה חדשה. רישיונות קיימים נשארים יציבים.",
+      "summary": "דיונים על רגולציה בניו יורק נמשכים ללא חקיקה חדשה.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
     "brazil_market": {
-      "summary": "אין דיווחים חדשים על רגולציה או אכיפה בברזיל מהיום.",
+      "summary": "אין חדשות על רישיונות או אכיפה בברזיל מהיום.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
     "netherlands_ksa": {
-      "summary": "אין חידושי רישיונות או אכיפה בולטים בהולנד.",
+      "summary": "אין עדכונים על חידוש רישיונות או BetCity.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
     "igaming_industry": {
-      "summary": "מגמות כלליות שקטות, ללא עסקאות גדולות מדווחות.",
+      "summary": "מגמות כלליות ללא עסקאות בולטות.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
     "overall_sentiment": "ניטרלי",
-    "top_alert": "אין חדשות בולטות מהשעות האחרונות."
+    "top_alert": ""
   },
   "sections": {
     "brag_official": {
@@ -200,11 +130,19 @@ window.intelData = {
       "color": "rgba(255,214,0,0.15)",
       "articles": [
         {
-          "date": "2026-12-26",
+          "date": "2026-12-27",
           "title": "What is the current Price Target and Forecast for Bragg Gaming Group Inc. (BRGGF) - Zacks Investment Research",
-          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMiiAJBVV95cUxPOXFIcnlGWjRGWkR1eUdxV2Y1cVFyVWlzQk9BVDNUb3VlWVVQMEFTdGNZUXFYMlREdUZNMXJxTFFfYU82cmNLalVjSEZSaXNRdThGa1p1YkQyaks4czhYaDRYVlJnSVdJandGaUFLY1ByN1V5ZHhhTEx3YnRoTEl4RVBCTzBtRnlPb3oyMmxweHJoTFVPaEl4SjYyOUt4VkFRSF9LdUxrTkZOeWFhcGZVQWdWRFdnQzVfRm",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE12ZU1kRVMxMmR5c3RfeUN4bXR3REpUU2NUVm1BYTU4NjlQeUlyaFVpekw1RXk5LWVrazl0cUpyZC02RFJkLXF3NG5FZmE4YnJsWVhiNS1qVFNaUTZHMkc4NDdJZ1A1TGE2RVdrUm1nNzJZZ2tTU0NFUUlR?oc=5\" target=\"_blank\">What is the current Price Target and Forecast for Bragg Gaming ",
           "source": "Zacks Investment Research",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPOXFIcnlGWjRGWkR1eUdxV2Y1cVFyVWlzQk9BVDNUb3VlWVVQMEFTdGNZUXFYMlREdUZNMXJxTFFfYU82cmNLalVjSEZSaXNRdThGa1p1YkQyaks4czhYaDRYVlJnSVdJandGaUFLY1ByN1V5ZHhhTEx3YnRoTEl4RVBCTzBtRnlPb3oyMmxweHJoTFVPaEl4SjYyOUt4VkFRSF9LdUxrTkZOeWFhcGZVQWdWRFdnQzVfRmQtZVRfeDVHbDgxUVU4UjFpcU9nY1lBV19hMm9GbVRpNmdvbHB5U3E3UFBvU3F5UU1CQzFRZ2xNN1ZaM1VqMWg3UmFlSEtLWnVhNW9TSjE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE12ZU1kRVMxMmR5c3RfeUN4bXR3REpUU2NUVm1BYTU4NjlQeUlyaFVpekw1RXk5LWVrazl0cUpyZC02RFJkLXF3NG5FZmE4YnJsWVhiNS1qVFNaUTZHMkc4NDdJZ1A1TGE2RVdrUm1nNzJZZ2tTU0NFUUlR?oc=5",
+          "sourceKey": "brag_official"
+        },
+        {
+          "date": "2026-12-26",
+          "title": "BRGGF: Bragg Gaming Group Inc. - Balance Sheet - Zacks Investment Research",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOG12dGpRT2FVaGNVOGxpYVF6TE1lMTgxLXZlVDJqWml1Qkt6N0s1QW5fTFUyX1N4eHN1bzZHeHBUUEdyY3pZdXJGMndDSmhfRVdheHM1R0hhcTdvT0tNUklqd0lTbkVOSHlOR2xvaGZRUjFWODBudzN6VFdVOF84bjh0aDMzT3hyS0otMUNnTlFETkdhOVNVQXg2WFdKVklLay1qR0J6ckNVSlBwY3pfaFgzclMweUpman",
+          "source": "Zacks Investment Research",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOG12dGpRT2FVaGNVOGxpYVF6TE1lMTgxLXZlVDJqWml1Qkt6N0s1QW5fTFUyX1N4eHN1bzZHeHBUUEdyY3pZdXJGMndDSmhfRVdheHM1R0hhcTdvT0tNUklqd0lTbkVOSHlOR2xvaGZRUjFWODBudzN6VFdVOF84bjh0aDMzT3hyS0otMUNnTlFETkdhOVNVQXg2WFdKVklLay1qR0J6ckNVSlBwY3pfaFgzclMweUpmanpSaktMOHVlMUJKR21MZG5uOFl6WHN6V1ZJVVNTdnNIbGg5dllF?oc=5",
           "sourceKey": "brag_official"
         },
         {
@@ -253,14 +191,6 @@ window.intelData = {
           "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE9laDhhYjZLdzNnX1U2d0w5TTVPSW02Y1YxeUxkVnJMMHJhQlYxS3RiZnZrdF92TnFXMTU2SFJQMFhRRkdtalE5T3huRl95dnd3OTBDX1Z1Q013YXlERUE?oc=5\" target=\"_blank\">Bragg Gaming Group Inc (BRGGF) Stock Earnings Transcripts</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GuruF",
           "source": "GuruFocus",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9laDhhYjZLdzNnX1U2d0w5TTVPSW02Y1YxeUxkVnJMMHJhQlYxS3RiZnZrdF92TnFXMTU2SFJQMFhRRkdtalE5T3huRl95dnd3OTBDX1Z1Q013YXlERUE?oc=5",
-          "sourceKey": "brag_official"
-        },
-        {
-          "date": "2026-12-21",
-          "title": "BRAG: Bragg Gaming Group Inc Latest Stock Price, Analysis, News and Trading Ideas - Stocktwits",
-          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE54bnBIVTRKSUN1b0FBT3VTOEprUDNHTzRKWmVfT3RVSzVWUkZpbzgxLVNmcUxhX3REYkloZmNrd21CU2NseDFOeG9B?oc=5\" target=\"_blank\">BRAG: Bragg Gaming Group Inc Latest Stock Price, Analysis, News and Trading Ideas</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Stocktwi",
-          "source": "Stocktwits",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE54bnBIVTRKSUN1b0FBT3VTOEprUDNHTzRKWmVfT3RVSzVWUkZpbzgxLVNmcUxhX3REYkloZmNrd21CU2NseDFOeG9B?oc=5",
           "sourceKey": "brag_official"
         },
         {
@@ -317,6 +247,22 @@ window.intelData = {
           "sourceKey": "sbc_news"
         },
         {
+          "date": "2026-12-28",
+          "title": "AGA Boss Bill Miller Criticized Kalshi and the CFTC’s Chairman",
+          "summary_he": "Members of the wider gambling industry have often criticized Kalshi and the Commodity Futures Trading Commission (CFTC) for the nebulous status of prediction markets and how they are regulated. Bill Miller, CEO and president of the American Gaming Association (AGA), recently added his voice to those",
+          "source": "gamblingnews.com",
+          "url": "https://www.gamblingnews.com/news/aga-boss-bill-miller-criticized-kalshi-and-the-cftcs-chairman/",
+          "sourceKey": "gambling_news"
+        },
+        {
+          "date": "2026-12-28",
+          "title": "2027 Could Decide the Future of Prediction Markets",
+          "summary_he": "Despite several high-profile developments in the highly contentious prediction market sector in 2026, several vital questions remain unanswered. The most important of these is whether prediction markets are financial derivatives or a form of gambling. With a Supreme Court ruling expected sometime in",
+          "source": "gamblingnews.com",
+          "url": "https://www.gamblingnews.com/news/2027-could-decide-the-future-of-prediction-markets/",
+          "sourceKey": "gambling_news"
+        },
+        {
           "date": "2026-12-25",
           "title": "Sports Gambling Addiction Is Taking a Severe Toll on Young Men",
           "summary_he": "Online gambling is becoming more popular amongst young men, but this also means that many of them develop an addiction. In an interview with 25-year-old Blaze Blomstrom from Pennsylvania, NBC News explored how one man wagered almost $10 million in just a few years of gambling. Blomstrom Is a Warning",
@@ -331,22 +277,6 @@ window.intelData = {
           "source": "yogonet.com",
           "url": "https://www.yogonet.com/international/news/2026/12/24/127857-betmgm-34in-2026-we-focused-on-the-value-of-each-player-rather-than-the-raw-number-of-players-34",
           "sourceKey": "yogonet"
-        },
-        {
-          "date": "2026-12-24",
-          "title": "AGA: \"Our priority in 2027 is defending the authority of states and tribes to decide whether and how gaming operates in their communities\"",
-          "summary_he": "",
-          "source": "yogonet.com",
-          "url": "https://www.yogonet.com/international/news/2026/12/24/127852-aga-34our-priority-in-2027-is-defending-the-authority-of-states-and-tribes-to-decide-whether-and-how-gaming-operates-in-their-communities-34",
-          "sourceKey": "yogonet"
-        },
-        {
-          "date": "2026-12-27",
-          "title": "Outgoing Ohio Gov. Mike DeWine Continues to Express Regrets on Sports Betting Legalization",
-          "summary_he": "",
-          "source": "deadspin.com",
-          "url": "https://deadspin.com/legal-betting/",
-          "sourceKey": "deadspin"
         }
       ]
     },
@@ -380,20 +310,20 @@ window.intelData = {
           "sourceKey": "igaming_market"
         },
         {
-          "date": "2026-12-21",
-          "title": "No survival without RegTech: Why compliance technology is no longer optional for iGaming",
-          "summary_he": "Regulators now expect software to spot risk while the player is still playing. Operators that cannot keep up face fines, market exits or both. Ahead of a new iGB/WorldGaming report, produced with RedCore as strategic partner, the business group explains why RegTech has become a strategic priority.",
-          "source": "igamingbusiness.com",
-          "url": "https://igamingbusiness.com/tech-innovation/no-survival-regtech/",
-          "sourceKey": "igaming_market"
-        },
-        {
           "date": "2026-12-23",
           "title": "World Cup boost can’t stop changing nature of Portuguese gambling",
           "summary_he": "The World Cup was by far the biggest draw for football-mad Portuguese punters over the summer, but casino gaming remains by far the most popular form of gambling in the country. According to Q3 2026 figures released by the SRIJ, Portugal’s gambling regulator, the World Cup accounted for 17% of all f",
           "source": "sbcnews.co.uk",
           "url": "https://sbcnews.co.uk/sportsbook/2026/12/23/world-cup-portuguse-betting/",
           "sourceKey": "sbc_news"
+        },
+        {
+          "date": "2026-12-28",
+          "title": "Brands Exit Austria Ahead of Year-End in Push for Regulated Licenses",
+          "summary_he": "Austria is preparing to launch its fully regulated market in 2027, and as such, the government has put forward a condition: any brand that wishes to apply for a license must exit the market before the end of 2026. Companies Announce Withdrawal from Austrian iGaming Market As a result, a number of pr",
+          "source": "gamblingnews.com",
+          "url": "https://www.gamblingnews.com/news/brands-exit-austria-ahead-of-year-end-in-push-for-regulated-licenses/",
+          "sourceKey": "gambling_news"
         }
       ]
     },
@@ -435,20 +365,20 @@ window.intelData = {
           "sourceKey": "igaming_market"
         },
         {
-          "date": "2026-12-25",
-          "title": "Stake Launches Chain, A New Stake Original Where Every Link Between The Dice Has To Hold",
-          "summary_he": "Stake’s new dice game lets players roll a chain of two to six dice, set a rule on every link between them, and pick any risk level from 1.68x up to 45,722.88x in a single game. Stake, the world’s largest online casino and sportsbook, has today launched Chain, a new dice game in the Stake [&#8230;]",
-          "source": "gamblingnews.com",
-          "url": "https://www.gamblingnews.com/news/stake-launches-chain-a-new-stake-original-where-every-link-between-the-dice-has-to-hold/",
-          "sourceKey": "gambling_news"
+          "date": "2026-12-24",
+          "title": "Palms Casino Resort: \"Our priority for 2027 is to build on our momentum by continuing to enhance the overall guest experience\"",
+          "summary_he": "",
+          "source": "yogonet.com",
+          "url": "https://www.yogonet.com/international/news/2026/12/24/127903-palms-casino-resort-34our-priority-for-2027-is-to-build-on-our-momentum-by-continuing-to-enhance-the-overall-guest-experience-34",
+          "sourceKey": "yogonet"
         },
         {
           "date": "2026-12-24",
-          "title": "BC Game Broadens Casino Portfolio with Fourth BC Engine Node",
-          "summary_he": "BC Game is expanding its gaming portfolio by adding more indie game developers to its token-based rewards system. The online casino operator said the addition of distribution platform Engine as the fourth participant in its BC Engine network means more than 1,000 additional games are now available. ",
-          "source": "gamblingnews.com",
-          "url": "https://www.gamblingnews.com/news/bc-game-broadens-casino-portfolio-with-fourth-bc-engine-node/",
-          "sourceKey": "gambling_news"
+          "title": "\"No other casino company has the amount of development going on that we do at Hard Rock\"",
+          "summary_he": "",
+          "source": "yogonet.com",
+          "url": "https://www.yogonet.com/international/news/2026/12/24/127936--34no-other-casino-company-has-the-amount-of-development-going-on-that-we-do-at-hard-rock-34",
+          "sourceKey": "yogonet"
         }
       ]
     }
