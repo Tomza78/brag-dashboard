@@ -2,32 +2,32 @@ window.dashboardData = {
   "trends": [],
   "xIntelligence": {
     "brag_stock": {
-      "summary": "אין עדכונים משמעותיים על BRAG היום. דיונים מוגבלים על ביצועים כלליים.",
+      "summary": "אין עדכונים משמעותיים על מניית BRAG היום ב-X. אין דיונים בולטים על תחזיות מחיר או חדשות.",
       "sentiment": "ניטרלי",
-      "breaking": ""
+      "breaking": "אין חדשות"
     },
     "us_regulation": {
-      "summary": "דיונים על רגולציה בניו יורק נמשכים ללא חקיקה חדשה.",
+      "summary": "אין דיונים עדכניים על רגולציית iGaming בניו יורק או חקיקה חדשה. אין אזכורים לרישיונות חדשים.",
       "sentiment": "ניטרלי",
-      "breaking": ""
+      "breaking": "אין חדשות"
     },
     "brazil_market": {
-      "summary": "אין חדשות על רישיונות או אכיפה בברזיל מהיום.",
+      "summary": "אין פוסטים עדכניים על רגולציה או רישיונות בברזיל. אין אכיפה חדשה שצוינה.",
       "sentiment": "ניטרלי",
-      "breaking": ""
+      "breaking": "אין חדשות"
     },
     "netherlands_ksa": {
-      "summary": "אין עדכונים על חידוש רישיונות או BetCity.",
+      "summary": "אין מידע חדש על חידוש רישיונות או אכיפה של KSA. אין אזכורים ל-BetCity.",
       "sentiment": "ניטרלי",
-      "breaking": ""
+      "breaking": "אין חדשות"
     },
     "igaming_industry": {
-      "summary": "מגמות כלליות ללא עסקאות בולטות.",
+      "summary": "אין עסקאות או שותפויות שדווחו היום. מגמות כלליות לא מוזכרות.",
       "sentiment": "ניטרלי",
-      "breaking": ""
+      "breaking": "אין חדשות"
     },
     "overall_sentiment": "ניטרלי",
-    "top_alert": ""
+    "top_alert": "אין התראות חשובות מהיום"
   },
-  "generatedAt": "2026-12-28T15:35:58.902Z"
+  "generatedAt": "2026-12-29T14:33:23.049Z"
 };
