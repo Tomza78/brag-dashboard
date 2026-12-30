@@ -1,20 +1,20 @@
 window.intelData = {
   "stock": {
     "price": "0.48",
-    "change": "-0.00",
-    "changePercent": "-0.00%",
-    "priceTSX": "0.67",
+    "change": "+0.07",
+    "changePercent": "+16.35%",
+    "priceTSX": "0.54",
     "high52w": "$2.74",
-    "low52w": "$0.35",
-    "volume": "-",
+    "low52w": "$0.05",
+    "volume": "20,646",
     "marketCap": "$15M",
     "yoyChange": "-82%",
-    "updatedAt": "29.12.2026 · 14:32",
+    "updatedAt": "30.12.2026 · 13:40",
     "dayHigh": "$0.53",
     "dayLow": "$0.47",
-    "changeTSX": "-0.06",
-    "changePercentTSX": "-8.22%",
-    "volumeTSX": "1,670"
+    "changeTSX": "-0.19",
+    "changePercentTSX": "-26.03%",
+    "volumeTSX": "102,900"
   },
   "chartData": {
     "priceLabels": [
@@ -33,7 +33,7 @@ window.intelData = {
       0.68,
       0.71,
       0.73,
-      0.67
+      0.54
     ],
     "volumeLabels": [
       "17/12",
@@ -51,7 +51,7 @@ window.intelData = {
       19,
       46,
       16,
-      2
+      103
     ]
   },
   "socialMedia": {
@@ -59,23 +59,23 @@ window.intelData = {
     "sentimentLabel": "מעורב-חיובי",
     "opinions": [
       {
-        "text": "אין עדכונים משמעותיים על מניית BRAG היום ב-X. אין דיונים בולטים על תחזיות מחיר או חדשות.",
+        "text": "לא נמצא מידע עדכני מהיום ב-X על BRAG.",
         "platform": "X/Grok · brag stock"
       },
       {
-        "text": "אין דיונים עדכניים על רגולציית iGaming בניו יורק או חקיקה חדשה. אין אזכורים לרישיונות חדשים.",
+        "text": "לא נמצא מידע עדכני מהיום ב-X על רגולציה בניו יורק.",
         "platform": "X/Grok · us regulation"
       },
       {
-        "text": "אין פוסטים עדכניים על רגולציה או רישיונות בברזיל. אין אכיפה חדשה שצוינה.",
+        "text": "לא נמצא מידע עדכני מהיום ב-X על שוק ברזיל.",
         "platform": "X/Grok · brazil market"
       },
       {
-        "text": "אין מידע חדש על חידוש רישיונות או אכיפה של KSA. אין אזכורים ל-BetCity.",
+        "text": "לא נמצא מידע עדכני מהיום ב-X על KSA.",
         "platform": "X/Grok · netherlands ksa"
       },
       {
-        "text": "אין עסקאות או שותפויות שדווחו היום. מגמות כלליות לא מוזכרות.",
+        "text": "לא נמצא מידע עדכני מהיום ב-X על חדשות תעשייה.",
         "platform": "X/Grok · igaming industry"
       },
       {
@@ -166,32 +166,32 @@ window.intelData = {
   ],
   "xIntelligence": {
     "brag_stock": {
-      "summary": "אין עדכונים משמעותיים על מניית BRAG היום ב-X. אין דיונים בולטים על תחזיות מחיר או חדשות.",
+      "summary": "לא נמצא מידע עדכני מהיום ב-X על BRAG.",
       "sentiment": "ניטרלי",
-      "breaking": "אין חדשות"
+      "breaking": ""
     },
     "us_regulation": {
-      "summary": "אין דיונים עדכניים על רגולציית iGaming בניו יורק או חקיקה חדשה. אין אזכורים לרישיונות חדשים.",
+      "summary": "לא נמצא מידע עדכני מהיום ב-X על רגולציה בניו יורק.",
       "sentiment": "ניטרלי",
-      "breaking": "אין חדשות"
+      "breaking": ""
     },
     "brazil_market": {
-      "summary": "אין פוסטים עדכניים על רגולציה או רישיונות בברזיל. אין אכיפה חדשה שצוינה.",
+      "summary": "לא נמצא מידע עדכני מהיום ב-X על שוק ברזיל.",
       "sentiment": "ניטרלי",
-      "breaking": "אין חדשות"
+      "breaking": ""
     },
     "netherlands_ksa": {
-      "summary": "אין מידע חדש על חידוש רישיונות או אכיפה של KSA. אין אזכורים ל-BetCity.",
+      "summary": "לא נמצא מידע עדכני מהיום ב-X על KSA.",
       "sentiment": "ניטרלי",
-      "breaking": "אין חדשות"
+      "breaking": ""
     },
     "igaming_industry": {
-      "summary": "אין עסקאות או שותפויות שדווחו היום. מגמות כלליות לא מוזכרות.",
+      "summary": "לא נמצא מידע עדכני מהיום ב-X על חדשות תעשייה.",
       "sentiment": "ניטרלי",
-      "breaking": "אין חדשות"
+      "breaking": ""
     },
     "overall_sentiment": "ניטרלי",
-    "top_alert": "אין התראות חשובות מהיום"
+    "top_alert": "אין גישה למידע בזמן אמת מ-X."
   },
   "sections": {
     "brag_official": {
@@ -200,11 +200,51 @@ window.intelData = {
       "color": "rgba(255,214,0,0.15)",
       "articles": [
         {
-          "date": "2026-12-28",
-          "title": "Bragg Gaming Group Common Shares Begin Trading on OTCQB Following Voluntary Nasdaq Delisting - Nasdaq",
-          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPNThVTDdNcVlRcmNSTGhMWm1IQ3BVcldYR0htLVh3Q3NkbzhHamZWbHFycUdXWVg4S29fWnNTcUVUT010Q2lqdzVGWHJ1ZlJ2aC1jZW83WWZGSVY3UFlQeWZuN3VYQ0FHdHlnbGJETi1RZE9zdUZDREdVd2F1Q2ZfZVRNR1Y3Vm1HSUVGSGQ2YWxEVVRHdXBQb0NwNUN3NTJ2cVZsN1pVbHlITlROcFpTYm1VVFpTcDZYMD",
+          "date": "2026-12-30",
+          "title": "Bragg Gaming Group closes US$2.4 million financing led by Chair Matt Davey - Nasdaq",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNeVhoUGJnZ2FVRG1wMGF5TVhDQTNjZUdEX3pDNFk0cE5yZ3F4QXNydlFGVzI5bHpuNkVxa0YtbVRUU2ZrYmdWdVVTaFAtRUJvS3dMZGxnX3ZYelFkbl9SWVNJdWtnNGdjZXlhNTBOZU81RTNZd3VncUNFeFpRdWd5MnNzWXFVem56ZmlPd25reXpDVUl1NmtiZFZpS0ltb2wtclRrSA?oc=5\" target=\"_blank\">Bragg",
           "source": "Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNThVTDdNcVlRcmNSTGhMWm1IQ3BVcldYR0htLVh3Q3NkbzhHamZWbHFycUdXWVg4S29fWnNTcUVUT010Q2lqdzVGWHJ1ZlJ2aC1jZW83WWZGSVY3UFlQeWZuN3VYQ0FHdHlnbGJETi1RZE9zdUZDREdVd2F1Q2ZfZVRNR1Y3Vm1HSUVGSGQ2YWxEVVRHdXBQb0NwNUN3NTJ2cVZsN1pVbHlITlROcFpTYm1VVFpTcDZYMDg1eWVB?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeVhoUGJnZ2FVRG1wMGF5TVhDQTNjZUdEX3pDNFk0cE5yZ3F4QXNydlFGVzI5bHpuNkVxa0YtbVRUU2ZrYmdWdVVTaFAtRUJvS3dMZGxnX3ZYelFkbl9SWVNJdWtnNGdjZXlhNTBOZU81RTNZd3VncUNFeFpRdWd5MnNzWXFVem56ZmlPd25reXpDVUl1NmtiZFZpS0ltb2wtclRrSA?oc=5",
+          "sourceKey": "brag_official"
+        },
+        {
+          "date": "2026-12-30",
+          "title": "Bragg Gaming Group Inc. Share-Price Weakness Raises Questions Over Near-Term Prospects - kalkine.ca",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQdzhJMlVyd0VTaVc4c21JeHF0dmdDUUpaM3J5QzkzY2otdm81ZVlOVDVES1hxd0pXZE0wWEV2Y20wRUlUVkRtekZ5R0dzb3dvc2J0VWpuOFBRcTlNakt6c1RKMmZxMmxLSXk3a3BaWkNUYWFvN3pCNklZUEJVVU1sU2pOSUxiYkJVVjg5Z0l5cEE1UE9pTm85dGc4emM1U3dZX3UyREZwRHR6SVQ2VHZNUG5oMDBxR1Q3cn",
+          "source": "kalkine.ca",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdzhJMlVyd0VTaVc4c21JeHF0dmdDUUpaM3J5QzkzY2otdm81ZVlOVDVES1hxd0pXZE0wWEV2Y20wRUlUVkRtekZ5R0dzb3dvc2J0VWpuOFBRcTlNakt6c1RKMmZxMmxLSXk3a3BaWkNUYWFvN3pCNklZUEJVVU1sU2pOSUxiYkJVVjg5Z0l5cEE1UE9pTm85dGc4emM1U3dZX3UyREZwRHR6SVQ2VHZNUG5oMDBxR1Q3cnVyUA?oc=5",
+          "sourceKey": "brag_official"
+        },
+        {
+          "date": "2026-12-29",
+          "title": "Bragg Gaming Group (TSX:BRAG) Completes Initial Closing of Private Placement - Yahoo Finance",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPcXEzY1RrbkNzV29JQTdGbUJ4ZVZxR190dmY3MTdtWG5aVG5FLW9QcE5VcDhtZm1jbEFHemJKQnNkWU1PUzZmVk81U1lCdTRPWGN5TTVmN3JDU3YzZ2xjTnVQc25PSHM1eExsaGxYTHZHNHNrZzhmVExXMWxMSUxWT09TSUlsLUJnMTlGR08wQXUxdGNoa0hj?oc=5\" target=\"_blank\">Bragg Gaming Group (TSX",
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcXEzY1RrbkNzV29JQTdGbUJ4ZVZxR190dmY3MTdtWG5aVG5FLW9QcE5VcDhtZm1jbEFHemJKQnNkWU1PUzZmVk81U1lCdTRPWGN5TTVmN3JDU3YzZ2xjTnVQc25PSHM1eExsaGxYTHZHNHNrZzhmVExXMWxMSUxWT09TSUlsLUJnMTlGR08wQXUxdGNoa0hj?oc=5",
+          "sourceKey": "brag_official"
+        },
+        {
+          "date": "2026-12-29",
+          "title": "Bragg Gaming Group Inc. (BRAG) Closes $2.4M Private Placement - TradingView",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVmtaM05RcWlXeUg3TEt3OEVHWGlnRFp2SmN6VUxWU0ZQbEF0SDE2N2tuRFRMWFlzYkJDaXhaT1VsdFBLaE9FYWpDZmtYSDdQOGJ3aV8tYjVpME5Nbnd6N1k2LV9WQl9KX2FzdUV3ZUpCX2c3WmFwRGZKT3F1ei1YV1VaRk8zcTBnR0QzMGVyM2hVV1lEMWtWSmtyUHZWWUpsSlNNY3o2dXRpVm9kYUtURmJvTk5ERDliSl",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVmtaM05RcWlXeUg3TEt3OEVHWGlnRFp2SmN6VUxWU0ZQbEF0SDE2N2tuRFRMWFlzYkJDaXhaT1VsdFBLaE9FYWpDZmtYSDdQOGJ3aV8tYjVpME5Nbnd6N1k2LV9WQl9KX2FzdUV3ZUpCX2c3WmFwRGZKT3F1ei1YV1VaRk8zcTBnR0QzMGVyM2hVV1lEMWtWSmtyUHZWWUpsSlNNY3o2dXRpVm9kYUtURmJvTk5ERDliSl93?oc=5",
+          "sourceKey": "brag_official"
+        },
+        {
+          "date": "2026-12-29",
+          "title": "Bragg Gaming Closes $2.4 Million Initial Tranche of Private Placement - www.marketscreener.com",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNLVVLSmE1dFVCdHFaTC15VGFTZWNHbkFKX1gtbEVobVA3REVvTWEwOHFDZEtIYV9IVGRtQ0h5N0xGZnFWT214bEVjWkllaTNVd0dHSW1JaHNpSEQzeGhsdXJJVF9XVUhfTWJYZ2hoQllydGJnckhTbFVLSWpxdWR4bXdPUHFta3BCc24yOVBKN1gzSjVOMzJXZVB4RjhwWTZkNjF4Z1NMVzNkcXZNTG5kSERVVUVPYXdmZm",
+          "source": "www.marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNLVVLSmE1dFVCdHFaTC15VGFTZWNHbkFKX1gtbEVobVA3REVvTWEwOHFDZEtIYV9IVGRtQ0h5N0xGZnFWT214bEVjWkllaTNVd0dHSW1JaHNpSEQzeGhsdXJJVF9XVUhfTWJYZ2hoQllydGJnckhTbFVLSWpxdWR4bXdPUHFta3BCc24yOVBKN1gzSjVOMzJXZVB4RjhwWTZkNjF4Z1NMVzNkcXZNTG5kSERVVUVPYXdmZmlkOE5B?oc=5",
+          "sourceKey": "brag_official"
+        },
+        {
+          "date": "2026-12-29",
+          "title": "Bragg Gaming Issues US$2.4M in Notes at First Closing - StockTitan",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNM3ZPQ0Naa2dkNFpWMTlnc01wM2JnbTlHbm14b2VkUWZZZVNqVVB6cmt3cGhMZ2l2TlNOYzdxUTU1NTN5Wmx1WjNWcVlqZmJQcjltUFlGbDNEaHBXQThiSWZJQXQzajNzYW1jVTR4WWJmc1I0blg3R0RtUlFMamw3MkVWbS15OTBvZF9udTdRN1VOQmR6UU1KM05MY2hPM2ZaMFk5UlpFbHNtMkRIeTk1Ul9zNWwta3puOV",
+          "source": "StockTitan",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNM3ZPQ0Naa2dkNFpWMTlnc01wM2JnbTlHbm14b2VkUWZZZVNqVVB6cmt3cGhMZ2l2TlNOYzdxUTU1NTN5Wmx1WjNWcVlqZmJQcjltUFlGbDNEaHBXQThiSWZJQXQzajNzYW1jVTR4WWJmc1I0blg3R0RtUlFMamw3MkVWbS15OTBvZF9udTdRN1VOQmR6UU1KM05MY2hPM2ZaMFk5UlpFbHNtMkRIeTk1Ul9zNWwta3puOVJZYW9VUF8?oc=5",
           "sourceKey": "brag_official"
         },
         {
@@ -217,18 +257,10 @@ window.intelData = {
         },
         {
           "date": "2026-12-28",
-          "title": "Bragg Gaming Group secures US$3.0 million financing led by Chair Matt Davey - scanx.trade",
-          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNemx0VDc2Y0RhMUlJQ1FzbWZnbTY4WjlYbHhhNjl3M2k0dE1wQXB2TWpXLWpXSElueTBzdW1fYzZ3WS1tSXY3dW0zNXdCb3ZsTF8wakRFTlY3R0pkRHVqb0pGTnY4UE1zQ1pfN1FPZGd1U09PX3BLbTJBLXRxeHFXVk1NNkRCYVlqNWFaZDc2ckRLQnlSRE9JNmZUcG92NGxPWk8tSGF1cmNRUnR2NHpKS3FhdnhhV2lEVU",
-          "source": "scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNemx0VDc2Y0RhMUlJQ1FzbWZnbTY4WjlYbHhhNjl3M2k0dE1wQXB2TWpXLWpXSElueTBzdW1fYzZ3WS1tSXY3dW0zNXdCb3ZsTF8wakRFTlY3R0pkRHVqb0pGTnY4UE1zQ1pfN1FPZGd1U09PX3BLbTJBLXRxeHFXVk1NNkRCYVlqNWFaZDc2ckRLQnlSRE9JNmZUcG92NGxPWk8tSGF1cmNRUnR2NHpKS3FhdnhhV2lEVU5wamUwV2g?oc=5",
-          "sourceKey": "brag_official"
-        },
-        {
-          "date": "2026-12-28",
-          "title": "Bragg Gaming Group Shares Begin OTCQB Trading After Voluntary Nasdaq Delisting - TipRanks",
-          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNNGNDeG91MHJJVGZOUVFsUWdYc3BZc3BHc3ZJNnJrZTQxd0YyVVRnOHVOT0hKQzFiczdGTV9DMUhNLVVucjR1N0ZDWFRXektPVG00QmN1R2lRamljdXV4czFVUmxRX3B6SHd3d0ZyYVZaSFBKTGtPMzNkMDh6cXVnc3YwcFU2MkVtajdldS1ndWh4a3MzUm1zd3V3NklqNEVMa0VQTm1MemJWVGNGMGpNa0ZXV3RtbXh0R2",
-          "source": "TipRanks",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNGNDeG91MHJJVGZOUVFsUWdYc3BZc3BHc3ZJNnJrZTQxd0YyVVRnOHVOT0hKQzFiczdGTV9DMUhNLVVucjR1N0ZDWFRXektPVG00QmN1R2lRamljdXV4czFVUmxRX3B6SHd3d0ZyYVZaSFBKTGtPMzNkMDh6cXVnc3YwcFU2MkVtajdldS1ndWh4a3MzUm1zd3V3NklqNEVMa0VQTm1MemJWVGNGMGpNa0ZXV3RtbXh0R2tyYkhTb3VZYkZnbnlJd25B?oc=5",
+          "title": "Bragg Gaming Group Common Shares Begin Trading on OTCQB Following Voluntary Nasdaq Delisting - Nasdaq",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPNThVTDdNcVlRcmNSTGhMWm1IQ3BVcldYR0htLVh3Q3NkbzhHamZWbHFycUdXWVg4S29fWnNTcUVUT010Q2lqdzVGWHJ1ZlJ2aC1jZW83WWZGSVY3UFlQeWZuN3VYQ0FHdHlnbGJETi1RZE9zdUZDREdVd2F1Q2ZfZVRNR1Y3Vm1HSUVGSGQ2YWxEVVRHdXBQb0NwNUN3NTJ2cVZsN1pVbHlITlROcFpTYm1VVFpTcDZYMD",
+          "source": "Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNThVTDdNcVlRcmNSTGhMWm1IQ3BVcldYR0htLVh3Q3NkbzhHamZWbHFycUdXWVg4S29fWnNTcUVUT010Q2lqdzVGWHJ1ZlJ2aC1jZW83WWZGSVY3UFlQeWZuN3VYQ0FHdHlnbGJETi1RZE9zdUZDREdVd2F1Q2ZfZVRNR1Y3Vm1HSUVGSGQ2YWxEVVRHdXBQb0NwNUN3NTJ2cVZsN1pVbHlITlROcFpTYm1VVFpTcDZYMDg1eWVB?oc=5",
           "sourceKey": "brag_official"
         },
         {
@@ -238,38 +270,36 @@ window.intelData = {
           "source": "Zacks Investment Research",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE12ZU1kRVMxMmR5c3RfeUN4bXR3REpUU2NUVm1BYTU4NjlQeUlyaFVpekw1RXk5LWVrazl0cUpyZC02RFJkLXF3NG5FZmE4YnJsWVhiNS1qVFNaUTZHMkc4NDdJZ1A1TGE2RVdrUm1nNzJZZ2tTU0NFUUlR?oc=5",
           "sourceKey": "brag_official"
-        },
+        }
+      ]
+    },
+    "netherlands": {
+      "title": "רגולציה - הולנד",
+      "icon": "🇳🇱",
+      "color": "rgba(255,152,0,0.12)",
+      "articles": [
         {
-          "date": "2026-12-24",
-          "title": "Bragg Gaming Group Inc. (BRAG) Begins OTCQB Trading After Nasdaq Delisting - TradingView",
-          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQUkxrOGM0Tk0zRnRwTkZ6UVU1UGlBSGFtU3BQOVlJeFhpRW5rTnF5a1I5TlJpVnlUU1FKeTFfZVRVcUNQR2l6ZDF5ajd5aXdkMV9Ya3E4SV9fWm5paW5fZU1nLUpHM05LYWVENENSUjhXczZEc2dROVhkdndIOUFmLUFQSkhQZVlkOHduUlNIWS1VWHctVzJXZEkyYUMydWU2bGEwV2dtSnJWa1V2ZXltaTZSdlAyd2hidV",
-          "source": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUkxrOGM0Tk0zRnRwTkZ6UVU1UGlBSGFtU3BQOVlJeFhpRW5rTnF5a1I5TlJpVnlUU1FKeTFfZVRVcUNQR2l6ZDF5ajd5aXdkMV9Ya3E4SV9fWm5paW5fZU1nLUpHM05LYWVENENSUjhXczZEc2dROVhkdndIOUFmLUFQSkhQZVlkOHduUlNIWS1VWHctVzJXZEkyYUMydWU2bGEwV2dtSnJWa1V2ZXltaTZSdlAyd2hidVBoRWFHRkR2VldYYVNMN3pUcmV2Zw?oc=5",
-          "sourceKey": "brag_official"
-        },
+          "date": "2026-12-30",
+          "title": "Hacksaw Gaming Invites You to Probe the Mystery of Egypt in Gold of Anubis",
+          "summary_he": "With the year nearly out, Hacksaw Gaming has introduced one of its most ambitious games to date, ushering in Ancient Egyptian mystery, time-tested mechanics, and unshakable precision in detail with Gold of Anubis. The god of the underworld is brought back to life in the supplier’s latest and feature",
+          "source": "gamblingnews.com",
+          "url": "https://www.gamblingnews.com/news/hacksaw-gaming-invites-you-to-probe-the-mystery-of-egypt-in-gold-of-anubis/",
+          "sourceKey": "gambling_news"
+        }
+      ]
+    },
+    "brazil": {
+      "title": "שוק ברזיל",
+      "icon": "🇧🇷",
+      "color": "rgba(76,175,80,0.12)",
+      "articles": [
         {
-          "date": "2026-12-24",
-          "title": "BRGGF (Bragg Gaming Group) 12-1 Month Momentum % : -73.91% (As of Dec. 26, 2026) - GuruFocus",
-          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RLTNhUGQxc1RWZVIzcEd4SE94Zmd0MkVzSmV3Yy1mcGtwdUYwTmZMaS1UTERmN0JZU3VhTG9lVmpWQUszYUlPeHZwNmVHd3J3LThBX2hPY2FlaVNjdk5r?oc=5\" target=\"_blank\">BRGGF (Bragg Gaming Group) 12-1 Month Momentum % : -73.91% (As of Dec. 26, 2026)</a>&nbsp;&nbsp;<fo",
-          "source": "GuruFocus",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RLTNhUGQxc1RWZVIzcEd4SE94Zmd0MkVzSmV3Yy1mcGtwdUYwTmZMaS1UTERmN0JZU3VhTG9lVmpWQUszYUlPeHZwNmVHd3J3LThBX2hPY2FlaVNjdk5r?oc=5",
-          "sourceKey": "brag_official"
-        },
-        {
-          "date": "2026-12-21",
-          "title": "BRAG: Bragg Gaming Group Inc Latest Stock Price, Analysis, News and Trading Ideas - Stocktwits",
-          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE54bnBIVTRKSUN1b0FBT3VTOEprUDNHTzRKWmVfT3RVSzVWUkZpbzgxLVNmcUxhX3REYkloZmNrd21CU2NseDFOeG9B?oc=5\" target=\"_blank\">BRAG: Bragg Gaming Group Inc Latest Stock Price, Analysis, News and Trading Ideas</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Stocktwi",
-          "source": "Stocktwits",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE54bnBIVTRKSUN1b0FBT3VTOEprUDNHTzRKWmVfT3RVSzVWUkZpbzgxLVNmcUxhX3REYkloZmNrd21CU2NseDFOeG9B?oc=5",
-          "sourceKey": "brag_official"
-        },
-        {
-          "date": "2026-12-18",
-          "title": "Bragg Gaming Group Receives NASDAQ Notification Regarding Minimum Bid Price Deficiency - Yahoo Finance",
-          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPZkgzejVOM2plcWRJNXhXTExLMFpMSTAtV3B0VnczZDVnMTdSRi1oS3dxajIzd3NRUFlqWXFRZmhmU2IxdW95YkhYdTQ1d3F1SDVFVmF5TlJYSVd5SDktaVlGS1FPelRjZW1nV1N6dW9Ua2EtbzlPbE4ydXFudUFSWXRmY3M5LWFUaDM4MmUzcmFDb2FfSlFkeDZvVjlwMlZM?oc=5\" target=\"_blank\">Bragg Gamin",
-          "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZkgzejVOM2plcWRJNXhXTExLMFpMSTAtV3B0VnczZDVnMTdSRi1oS3dxajIzd3NRUFlqWXFRZmhmU2IxdW95YkhYdTQ1d3F1SDVFVmF5TlJYSVd5SDktaVlGS1FPelRjZW1nV1N6dW9Ua2EtbzlPbE4ydXFudUFSWXRmY3M5LWFUaDM4MmUzcmFDb2FfSlFkeDZvVjlwMlZM?oc=5",
-          "sourceKey": "brag_official"
+          "date": "2026-12-29",
+          "title": "Brazilian top lawyer: Betting ban was a political decision and could expire in congress",
+          "summary_he": "The end of the regulated market in Brazil did not stem from noncompliance with the rules. Instead it opened the door to the illegal market, says local legal expert.",
+          "source": "igamingbusiness.com",
+          "url": "https://igamingbusiness.com/legal-compliance/brazilian-top-lawyer-betting-ban-was-a-political-decision-and-could-expire-in-congress/",
+          "sourceKey": "igaming_market"
         }
       ]
     },
@@ -280,19 +310,27 @@ window.intelData = {
       "articles": [
         {
           "date": "2026-12-29",
-          "title": "Connecticut Bars Prediction Markets from Accessing Self-Exclusion List",
-          "summary_he": "The Connecticut Department of Consumer Protection (DCP) has declined requests from prediction platforms Kalshi and Novig to gain access to the state’s gambling self-exclusion list. While the two companies claim that the measure would bolster user safety and prevent harm, state officials countered th",
-          "source": "gamblingnews.com",
-          "url": "https://www.gamblingnews.com/news/connecticut-bars-prediction-markets-from-accessing-self-exclusion-list/",
-          "sourceKey": "gambling_news"
+          "title": "2026 Year In Review: The year that prediction markets went mainstream",
+          "summary_he": "A frenzied year in the prediction market space has set the stage for a potential showdown in 2027 before the Supreme Court.",
+          "source": "igamingbusiness.com",
+          "url": "https://igamingbusiness.com/prediction-markets/2026-year-in-review-prediction-markets/",
+          "sourceKey": "igaming_market"
         },
         {
-          "date": "2026-12-29",
-          "title": "LeBron James Criticized for Christmas Polymarket Campaign",
-          "summary_he": "LeBron James is under fire for starring in a Christmas Day commercial with his son, Bronny James, to advertise prediction market platform Polymarket. The “Against All Odds” campaign was met with negative reactions from basketball fans who questioned the NBA star’s decision to endorse a gambling-rela",
-          "source": "gamblingnews.com",
-          "url": "https://www.gamblingnews.com/news/lebron-james-criticized-for-christmas-polymarket-campaign/",
-          "sourceKey": "gambling_news"
+          "date": "2026-12-30",
+          "title": "View from the Top: pathways to growth in Africa, Europe and the Americas",
+          "summary_he": "It would be a lie to say the international gambling industry started 2026 with a sense of optimism. New taxes in key European markets like the UK and the spanner in the works of prediction markets in the US saw to that. It would also be a lie to say that everyone was pessimistic. Companies [&#8230;]",
+          "source": "sbcnews.co.uk",
+          "url": "https://sbcnews.co.uk/features/interviews/2026/12/30/gambling-europe-africa-americas/",
+          "sourceKey": "sbc_news"
+        },
+        {
+          "date": "2026-12-30",
+          "title": "Gambling’s hopes and disappointments of 2026",
+          "summary_he": "Part one of our global gambling regulatory overview looked at some of the biggest stories of the year in countries A to F. In this part two, we bring you the rest of the squad, including our beloved UK &#8211; which was all but quiet throughout 2026. Gibraltar makes history with prediction markets L",
+          "source": "sbcnews.co.uk",
+          "url": "https://sbcnews.co.uk/featurednews/2026/12/30/2026-global-gambling-news/",
+          "sourceKey": "sbc_news"
         },
         {
           "date": "2026-12-24",
@@ -309,14 +347,6 @@ window.intelData = {
           "source": "yogonet.com",
           "url": "https://www.yogonet.com/international/news/2026/12/24/127852-aga-34our-priority-in-2027-is-defending-the-authority-of-states-and-tribes-to-decide-whether-and-how-gaming-operates-in-their-communities-34",
           "sourceKey": "yogonet"
-        },
-        {
-          "date": "2026-12-29",
-          "title": "Ohio Sports Betting Credit Card Ban Nears With Loopholes Unresolved",
-          "summary_he": "",
-          "source": "deadspin.com",
-          "url": "https://deadspin.com/legal-betting/",
-          "sourceKey": "deadspin"
         }
       ]
     },
@@ -389,22 +419,6 @@ window.intelData = {
           "sourceKey": "igaming_market"
         },
         {
-          "date": "2026-12-23",
-          "title": "Mauritania orders closure of 311 online gambling platforms",
-          "summary_he": "The authorities are relying on a 1983 law that makes no mention of the internet, while a new anti-gambling bill is still being drafted.",
-          "source": "igamingbusiness.com",
-          "url": "https://igamingbusiness.com/legal-compliance/mauritania-online-gambling-platforms-closure/",
-          "sourceKey": "igaming_market"
-        },
-        {
-          "date": "2026-12-23",
-          "title": "Las Vegas gets its NBA team after league owners approve expansion franchise",
-          "summary_he": "Las Vegas NBA expansion had always been a matter of when not if – on Tuesday, that inevitability finally came true.",
-          "source": "igamingbusiness.com",
-          "url": "https://igamingbusiness.com/casino/las-vegas-nba-team-approved/",
-          "sourceKey": "igaming_market"
-        },
-        {
           "date": "2026-12-29",
           "title": "The iGaming Daily Wrapped: 2026",
           "summary_he": "And that’s a wrap. Over 250 episodes on, iGaming Daily, powered by Optimove, has completed another year. It’s been a bumper year for the industry’s only daily podcast, with major stories across the gambling landscape discussed. A whole host of internal and external guests have aired their thoughts o",
@@ -413,12 +427,28 @@ window.intelData = {
           "sourceKey": "sbc_news"
         },
         {
-          "date": "2026-12-29",
-          "title": "Report: Polymarket Users Placed Bets on US Strikes on Cuba Hours Before They Landed",
-          "summary_he": "In the early hours of December 28, the US conducted strikes on several targets in Cuba. While the strikes are controversial, betting on them also is. However, it seems that that’s what happened on Polymarket, as, according to analytics firm BETINT, newly created accounts ‌on Polymarket’s offshore pr",
+          "date": "2026-12-30",
+          "title": "Stake Brings Multi-hand Play and Side Bets to Its Blackjack Game",
+          "summary_he": "The latest Stake Originals update lets players play up to five hands per round, adds 21+3 and Perfect Pair side bets, and introduces a refreshed table built around clearer wins and smoother play. Stake, the world’s largest online casino and sportsbook, has today rolled out a major update to its Blac",
           "source": "gamblingnews.com",
-          "url": "https://www.gamblingnews.com/news/report-polymarket-users-placed-bets-on-us-strikes-on-cuba-hours-before-they-landed/",
+          "url": "https://www.gamblingnews.com/news/stake-brings-multi-hand-play-and-side-bets-to-its-blackjack-game/",
           "sourceKey": "gambling_news"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "Palms Casino Resort: \"Our priority for 2027 is to build on our momentum by continuing to enhance the overall guest experience\"",
+          "summary_he": "",
+          "source": "yogonet.com",
+          "url": "https://www.yogonet.com/international/news/2026/12/24/127903-palms-casino-resort-34our-priority-for-2027-is-to-build-on-our-momentum-by-continuing-to-enhance-the-overall-guest-experience-34",
+          "sourceKey": "yogonet"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "\"No other casino company has the amount of development going on that we do at Hard Rock\"",
+          "summary_he": "",
+          "source": "yogonet.com",
+          "url": "https://www.yogonet.com/international/news/2026/12/24/127936--34no-other-casino-company-has-the-amount-of-development-going-on-that-we-do-at-hard-rock-34",
+          "sourceKey": "yogonet"
         }
       ]
     }
