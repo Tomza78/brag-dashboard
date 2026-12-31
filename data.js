@@ -2,32 +2,32 @@ window.dashboardData = {
   "trends": [],
   "xIntelligence": {
     "brag_stock": {
-      "summary": "לא נמצא מידע עדכני מהיום ב-X על BRAG.",
+      "summary": "אין מידע עדכני מהיום ב-X.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
     "us_regulation": {
-      "summary": "לא נמצא מידע עדכני מהיום ב-X על רגולציה בניו יורק.",
+      "summary": "אין מידע עדכני מהיום ב-X.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
     "brazil_market": {
-      "summary": "לא נמצא מידע עדכני מהיום ב-X על שוק ברזיל.",
+      "summary": "אין מידע עדכני מהיום ב-X.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
     "netherlands_ksa": {
-      "summary": "לא נמצא מידע עדכני מהיום ב-X על KSA.",
+      "summary": "אין מידע עדכני מהיום ב-X.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
     "igaming_industry": {
-      "summary": "לא נמצא מידע עדכני מהיום ב-X על חדשות תעשייה.",
+      "summary": "אין מידע עדכני מהיום ב-X.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
     "overall_sentiment": "ניטרלי",
-    "top_alert": "אין גישה למידע בזמן אמת מ-X."
+    "top_alert": "אין גישה למידע בזמן אמת מ-X"
   },
-  "generatedAt": "2026-12-30T13:41:00.724Z"
+  "generatedAt": "2026-12-31T13:54:15.499Z"
 };

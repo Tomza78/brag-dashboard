@@ -1,57 +1,57 @@
 window.intelData = {
   "stock": {
     "price": "0.48",
-    "change": "+0.07",
-    "changePercent": "+16.35%",
-    "priceTSX": "0.54",
+    "change": "-0.02",
+    "changePercent": "-3.06%",
+    "priceTSX": "0.65",
     "high52w": "$2.74",
     "low52w": "$0.05",
-    "volume": "20,646",
+    "volume": "5,354",
     "marketCap": "$15M",
     "yoyChange": "-82%",
-    "updatedAt": "30.12.2026 · 13:40",
+    "updatedAt": "31.12.2026 · 13:53",
     "dayHigh": "$0.53",
     "dayLow": "$0.47",
-    "changeTSX": "-0.19",
-    "changePercentTSX": "-26.03%",
-    "volumeTSX": "102,900"
+    "changeTSX": "+0.11",
+    "changePercentTSX": "+20.37%",
+    "volumeTSX": "37,400"
   },
   "chartData": {
     "priceLabels": [
-      "17/12",
       "18/12",
       "21/12",
       "22/12",
       "23/12",
       "24/12",
-      "29/12"
+      "29/12",
+      "30/12"
     ],
     "priceValues": [
-      0.66,
       0.61,
       0.68,
       0.68,
       0.71,
       0.73,
-      0.54
+      0.54,
+      0.65
     ],
     "volumeLabels": [
-      "17/12",
       "18/12",
       "21/12",
       "22/12",
       "23/12",
       "24/12",
-      "29/12"
+      "29/12",
+      "30/12"
     ],
     "volumeValues": [
-      27,
       51,
       19,
       19,
       46,
       16,
-      103
+      103,
+      37
     ]
   },
   "socialMedia": {
@@ -59,23 +59,23 @@ window.intelData = {
     "sentimentLabel": "מעורב-חיובי",
     "opinions": [
       {
-        "text": "לא נמצא מידע עדכני מהיום ב-X על BRAG.",
+        "text": "אין מידע עדכני מהיום ב-X.",
         "platform": "X/Grok · brag stock"
       },
       {
-        "text": "לא נמצא מידע עדכני מהיום ב-X על רגולציה בניו יורק.",
+        "text": "אין מידע עדכני מהיום ב-X.",
         "platform": "X/Grok · us regulation"
       },
       {
-        "text": "לא נמצא מידע עדכני מהיום ב-X על שוק ברזיל.",
+        "text": "אין מידע עדכני מהיום ב-X.",
         "platform": "X/Grok · brazil market"
       },
       {
-        "text": "לא נמצא מידע עדכני מהיום ב-X על KSA.",
+        "text": "אין מידע עדכני מהיום ב-X.",
         "platform": "X/Grok · netherlands ksa"
       },
       {
-        "text": "לא נמצא מידע עדכני מהיום ב-X על חדשות תעשייה.",
+        "text": "אין מידע עדכני מהיום ב-X.",
         "platform": "X/Grok · igaming industry"
       },
       {
@@ -166,32 +166,32 @@ window.intelData = {
   ],
   "xIntelligence": {
     "brag_stock": {
-      "summary": "לא נמצא מידע עדכני מהיום ב-X על BRAG.",
+      "summary": "אין מידע עדכני מהיום ב-X.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
     "us_regulation": {
-      "summary": "לא נמצא מידע עדכני מהיום ב-X על רגולציה בניו יורק.",
+      "summary": "אין מידע עדכני מהיום ב-X.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
     "brazil_market": {
-      "summary": "לא נמצא מידע עדכני מהיום ב-X על שוק ברזיל.",
+      "summary": "אין מידע עדכני מהיום ב-X.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
     "netherlands_ksa": {
-      "summary": "לא נמצא מידע עדכני מהיום ב-X על KSA.",
+      "summary": "אין מידע עדכני מהיום ב-X.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
     "igaming_industry": {
-      "summary": "לא נמצא מידע עדכני מהיום ב-X על חדשות תעשייה.",
+      "summary": "אין מידע עדכני מהיום ב-X.",
       "sentiment": "ניטרלי",
       "breaking": ""
     },
     "overall_sentiment": "ניטרלי",
-    "top_alert": "אין גישה למידע בזמן אמת מ-X."
+    "top_alert": "אין גישה למידע בזמן אמת מ-X"
   },
   "sections": {
     "brag_official": {
@@ -200,19 +200,19 @@ window.intelData = {
       "color": "rgba(255,214,0,0.15)",
       "articles": [
         {
+          "date": "2026-12-31",
+          "title": "Bragg Gaming Group Inc. Stock Rises as Investors Reassess Growth Potential - kalkine.ca",
+          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQeDNfeFdtek9NenBBQ3RCRWU5ZFU3bE5QZ1VBNkVqY2dKdXZjdFY4UG9MYXR6bk5zblZYdXZ3d1RBLXJWcERRdHYtdzBpdVYwU3ZlckFwQ0FKMkN0UzExdFM0T1JyQUpyYmhzQWhMWVVORnllQS04WFNzRG1hajVpZnZ5RnRIcDFFbHFrSUdVelR0Z1FleVVoOE5VLWZiR0VJaFkyNjJ3UnhQVEYx?oc=5\" target=\"_bl",
+          "source": "kalkine.ca",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeDNfeFdtek9NenBBQ3RCRWU5ZFU3bE5QZ1VBNkVqY2dKdXZjdFY4UG9MYXR6bk5zblZYdXZ3d1RBLXJWcERRdHYtdzBpdVYwU3ZlckFwQ0FKMkN0UzExdFM0T1JyQUpyYmhzQWhMWVVORnllQS04WFNzRG1hajVpZnZ5RnRIcDFFbHFrSUdVelR0Z1FleVVoOE5VLWZiR0VJaFkyNjJ3UnhQVEYx?oc=5",
+          "sourceKey": "brag_official"
+        },
+        {
           "date": "2026-12-30",
           "title": "Bragg Gaming Group closes US$2.4 million financing led by Chair Matt Davey - Nasdaq",
           "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNeVhoUGJnZ2FVRG1wMGF5TVhDQTNjZUdEX3pDNFk0cE5yZ3F4QXNydlFGVzI5bHpuNkVxa0YtbVRUU2ZrYmdWdVVTaFAtRUJvS3dMZGxnX3ZYelFkbl9SWVNJdWtnNGdjZXlhNTBOZU81RTNZd3VncUNFeFpRdWd5MnNzWXFVem56ZmlPd25reXpDVUl1NmtiZFZpS0ltb2wtclRrSA?oc=5\" target=\"_blank\">Bragg",
           "source": "Nasdaq",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeVhoUGJnZ2FVRG1wMGF5TVhDQTNjZUdEX3pDNFk0cE5yZ3F4QXNydlFGVzI5bHpuNkVxa0YtbVRUU2ZrYmdWdVVTaFAtRUJvS3dMZGxnX3ZYelFkbl9SWVNJdWtnNGdjZXlhNTBOZU81RTNZd3VncUNFeFpRdWd5MnNzWXFVem56ZmlPd25reXpDVUl1NmtiZFZpS0ltb2wtclRrSA?oc=5",
-          "sourceKey": "brag_official"
-        },
-        {
-          "date": "2026-12-30",
-          "title": "Bragg Gaming Group Inc. Share-Price Weakness Raises Questions Over Near-Term Prospects - kalkine.ca",
-          "summary_he": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQdzhJMlVyd0VTaVc4c21JeHF0dmdDUUpaM3J5QzkzY2otdm81ZVlOVDVES1hxd0pXZE0wWEV2Y20wRUlUVkRtekZ5R0dzb3dvc2J0VWpuOFBRcTlNakt6c1RKMmZxMmxLSXk3a3BaWkNUYWFvN3pCNklZUEJVVU1sU2pOSUxiYkJVVjg5Z0l5cEE1UE9pTm85dGc4emM1U3dZX3UyREZwRHR6SVQ2VHZNUG5oMDBxR1Q3cn",
-          "source": "kalkine.ca",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdzhJMlVyd0VTaVc4c21JeHF0dmdDUUpaM3J5QzkzY2otdm81ZVlOVDVES1hxd0pXZE0wWEV2Y20wRUlUVkRtekZ5R0dzb3dvc2J0VWpuOFBRcTlNakt6c1RKMmZxMmxLSXk3a3BaWkNUYWFvN3pCNklZUEJVVU1sU2pOSUxiYkJVVjg5Z0l5cEE1UE9pTm85dGc4emM1U3dZX3UyREZwRHR6SVQ2VHZNUG5oMDBxR1Q3cnVyUA?oc=5",
           "sourceKey": "brag_official"
         },
         {
@@ -273,29 +273,22 @@ window.intelData = {
         }
       ]
     },
-    "netherlands": {
-      "title": "רגולציה - הולנד",
-      "icon": "🇳🇱",
-      "color": "rgba(255,152,0,0.12)",
-      "articles": [
-        {
-          "date": "2026-12-30",
-          "title": "Hacksaw Gaming Invites You to Probe the Mystery of Egypt in Gold of Anubis",
-          "summary_he": "With the year nearly out, Hacksaw Gaming has introduced one of its most ambitious games to date, ushering in Ancient Egyptian mystery, time-tested mechanics, and unshakable precision in detail with Gold of Anubis. The god of the underworld is brought back to life in the supplier’s latest and feature",
-          "source": "gamblingnews.com",
-          "url": "https://www.gamblingnews.com/news/hacksaw-gaming-invites-you-to-probe-the-mystery-of-egypt-in-gold-of-anubis/",
-          "sourceKey": "gambling_news"
-        }
-      ]
-    },
     "brazil": {
       "title": "שוק ברזיל",
       "icon": "🇧🇷",
       "color": "rgba(76,175,80,0.12)",
       "articles": [
         {
+          "date": "2026-12-30",
+          "title": "These are the stories that gripped our readers in 2026",
+          "summary_he": "Brazil's regulated betting market was thrown into turmoil, while UK operators continued to grapple with an increasingly challenging tax environment. Readers were also drawn to our coverage of job cuts across the industry, Genting's operations in Singapore and, of course, a certain major acquisition.",
+          "source": "igamingbusiness.com",
+          "url": "https://igamingbusiness.com/casino/stories-that-shaped-gambling-2026/",
+          "sourceKey": "igaming_market"
+        },
+        {
           "date": "2026-12-29",
-          "title": "Brazilian top lawyer: Betting ban was a political decision and could expire in congress",
+          "title": "Brazilian top lawyer: Betting ban was a political decision and could expire in Congress",
           "summary_he": "The end of the regulated market in Brazil did not stem from noncompliance with the rules. Instead it opened the door to the illegal market, says local legal expert.",
           "source": "igamingbusiness.com",
           "url": "https://igamingbusiness.com/legal-compliance/brazilian-top-lawyer-betting-ban-was-a-political-decision-and-could-expire-in-congress/",
@@ -317,6 +310,14 @@ window.intelData = {
           "sourceKey": "igaming_market"
         },
         {
+          "date": "2026-12-31",
+          "title": "View from the Top: talking prediction markets with major players",
+          "summary_he": "Looking back on 2026 in betting and gaming without mentioning prediction markets would be an impossibility. In fact, it would be a disservice &#8211; like them or not, the impact the novel and ever controversial products have had on the sector is undeniable. In our third and final review of SBC News",
+          "source": "sbcnews.co.uk",
+          "url": "https://sbcnews.co.uk/features/interviews/2026/12/31/prediction-markets-interviews/",
+          "sourceKey": "sbc_news"
+        },
+        {
           "date": "2026-12-30",
           "title": "View from the Top: pathways to growth in Africa, Europe and the Americas",
           "summary_he": "It would be a lie to say the international gambling industry started 2026 with a sense of optimism. New taxes in key European markets like the UK and the spanner in the works of prediction markets in the US saw to that. It would also be a lie to say that everyone was pessimistic. Companies [&#8230;]",
@@ -333,20 +334,12 @@ window.intelData = {
           "sourceKey": "sbc_news"
         },
         {
-          "date": "2026-12-24",
-          "title": "BetMGM: \"In 2026, we focused on the value of each player rather than the raw number of players\"",
-          "summary_he": "",
-          "source": "yogonet.com",
-          "url": "https://www.yogonet.com/international/news/2026/12/24/127857-betmgm-34in-2026-we-focused-on-the-value-of-each-player-rather-than-the-raw-number-of-players-34",
-          "sourceKey": "yogonet"
-        },
-        {
-          "date": "2026-12-24",
-          "title": "AGA: \"Our priority in 2027 is defending the authority of states and tribes to decide whether and how gaming operates in their communities\"",
-          "summary_he": "",
-          "source": "yogonet.com",
-          "url": "https://www.yogonet.com/international/news/2026/12/24/127852-aga-34our-priority-in-2027-is-defending-the-authority-of-states-and-tribes-to-decide-whether-and-how-gaming-operates-in-their-communities-34",
-          "sourceKey": "yogonet"
+          "date": "2026-12-31",
+          "title": "GTA 6 Negatively Impacted Sportsbooks’ Revenue In November, Report Says",
+          "summary_he": "A recent report by Eilers &#38; Krejcik Gaming (EKG) highlights that November was not good for sportsbooks and yes/no prediction markets. While not as bad as November two years ago, this month would definitely result in lower fourth-quarter earnings. Interestingly, the release of Grand Theft Auto 6 ",
+          "source": "gamblingnews.com",
+          "url": "https://www.gamblingnews.com/news/gta-6-negatively-impacted-sportsbooks-revenue-in-november-report-says/",
+          "sourceKey": "gambling_news"
         }
       ]
     },
@@ -364,36 +357,36 @@ window.intelData = {
           "sourceKey": "igaming_market"
         },
         {
-          "date": "2026-12-24",
-          "title": "Unlicensed sites win on the offer, not lighter rules, says Gamecheck&#8217;s Elliott",
-          "summary_he": "The verification service's founder says stricter player protection is rarely why players move to unlicensed sites.",
-          "source": "igamingbusiness.com",
-          "url": "https://igamingbusiness.com/legal-compliance/unlicensed-sites-win-on-the-offer-not-lighter-rules-says-gamechecks-elliott/",
-          "sourceKey": "igaming_market"
-        },
-        {
-          "date": "2026-12-24",
-          "title": "Nigerian states tell online betting operators they need local approval",
-          "summary_he": "Nigerian state regulators say online betting sites, including offshore ones, need state approval to serve local players, even if they pay federal tax.",
-          "source": "igamingbusiness.com",
-          "url": "https://igamingbusiness.com/legal-compliance/nigeria-states-online-betting-licences/",
-          "sourceKey": "igaming_market"
-        },
-        {
-          "date": "2026-12-29",
-          "title": "What were the biggest gambling industry M&#038;A deals of 2026?",
-          "summary_he": "At the start of 2026, I made a prediction that was rather foolish in hindsight. I predicted that given the high tax burdens on the iGaming industry, particularly in Europe, as well as other costs, this year would see a slowdown in M&#38;A activity. Looking back over the year it was clear I was prove",
+          "date": "2026-12-31",
+          "title": "Betfred closures, Farage’s by-election, Bally’s buys evoke: SBC’s biggest stories of the year &#8211; part two",
+          "summary_he": "Another year comes to an end and it&#8217;s been a busy one for gambling companies, though in many cases not for reasons it would like. We’ve seen more regulatory changes and tax increases. We’ve also seen companies cut their losses in certain markets and make tough decisions. Looking back over the ",
           "source": "sbcnews.co.uk",
-          "url": "https://sbcnews.co.uk/features/2026/12/29/gambling-industry-ma-2026/",
+          "url": "https://sbcnews.co.uk/features/2026/12/31/sbc-news-stories-of-2026/",
           "sourceKey": "sbc_news"
         },
         {
-          "date": "2026-12-29",
-          "title": "View from the Top: the leading voices in European iGaming in 2026",
-          "summary_he": "The past 12 months have marked a period of consolidation for European gambling firms, particularly in the Central and Eastern Europe (CEE) region. Local leadership believes this consolidation is just the start of a much longer and wide ranging process. Changes to tax and stricter regulations have le",
-          "source": "sbcnews.co.uk",
-          "url": "https://sbcnews.co.uk/features/interviews/2026/12/29/european-gaming-interviews/",
-          "sourceKey": "sbc_news"
+          "date": "2026-12-31",
+          "title": "Crypto Casino Rainbet Involved in Another Controversy",
+          "summary_he": "UK children may have received access to an unlicensed crypto gambling platform. Vouchers for the online casino Rainbet reportedly appeared on the video game marketplace Kinguin, putting them within easy reach of youth. The platform is especially popular among younger audiences, raising significant c",
+          "source": "gamblingnews.com",
+          "url": "https://www.gamblingnews.com/news/crypto-casino-rainbet-involved-in-another-controversy/",
+          "sourceKey": "gambling_news"
+        },
+        {
+          "date": "2026-12-31",
+          "title": "South Africa approaches a critical crossroads in early 2027",
+          "summary_he": "There has been much anxiety about the future of the South African gambling market and the framework for operators. But as clarity emerges in the early stages of 2027, the key players must adapt quickly. When February rolls around and the budget is released, the market is expected to be forced to emb",
+          "source": "igamingexpert.com",
+          "url": "https://igamingexpert.com/news/regulation/south-africa-approaches-a-critical-crossroads-in-early-2027/",
+          "sourceKey": "igaming_expert"
+        },
+        {
+          "date": "2026-12-30",
+          "title": "Expert Insights &#8211; Miguel Luis: Argentina has chosen a ban &#8211; the test will be whether it works",
+          "summary_he": "The balance when it comes to advertising regulation is delicate; as Argentina heads into 2027 with a full ban, the consequences can be far-reaching and transcend beyond just the regulated gambling sector. Miguel Luis examines further for iGaming Expert. Argentina&#8217;s advertising pitches for onli",
+          "source": "igamingexpert.com",
+          "url": "https://igamingexpert.com/news/affiliates/argentina-advertising-ban/",
+          "sourceKey": "igaming_expert"
         }
       ]
     },
@@ -405,50 +398,50 @@ window.intelData = {
         {
           "date": "2026-12-29",
           "title": "AiA CEO Peter Kesitilwe: 2027 is the year to turn knowledge sharing into action",
-          "summary_he": "Peter Kesitilwe, CEO of the African iGaming Alliance (AiA), explains how 2027 offers an opportunity for the body to turn the knowledge it’s gathered into tangible action.",
+          "summary_he": "Peter Kesitilwe, CEO of the African iGaming Alliance (AiA), explains how 2027 offers an opportunity for the body to turn the knowledge it has gathered into tangible action.",
           "source": "igamingbusiness.com",
           "url": "https://igamingbusiness.com/legal-compliance/aia-ceo-peter-kesitilwe-turning-knowledge-sharing-into-action/",
           "sourceKey": "igaming_market"
         },
         {
-          "date": "2026-12-24",
-          "title": "MrQ trials in-house livestreaming in bid to challenge offshore dominance",
-          "summary_he": "MrQ is testing a livestreaming feature that could offer a way to challenge offshore operators' livestreaming dominance.",
-          "source": "igamingbusiness.com",
-          "url": "https://igamingbusiness.com/legal-compliance/mrq-live-in-house-streaming-feature-trial/",
-          "sourceKey": "igaming_market"
-        },
-        {
-          "date": "2026-12-29",
-          "title": "The iGaming Daily Wrapped: 2026",
-          "summary_he": "And that’s a wrap. Over 250 episodes on, iGaming Daily, powered by Optimove, has completed another year. It’s been a bumper year for the industry’s only daily podcast, with major stories across the gambling landscape discussed. A whole host of internal and external guests have aired their thoughts o",
-          "source": "sbcnews.co.uk",
-          "url": "https://sbcnews.co.uk/europe/2026/12/29/igaming-daily-2026/",
-          "sourceKey": "sbc_news"
-        },
-        {
-          "date": "2026-12-30",
-          "title": "Stake Brings Multi-hand Play and Side Bets to Its Blackjack Game",
-          "summary_he": "The latest Stake Originals update lets players play up to five hands per round, adds 21+3 and Perfect Pair side bets, and introduces a refreshed table built around clearer wins and smoother play. Stake, the world’s largest online casino and sportsbook, has today rolled out a major update to its Blac",
+          "date": "2026-12-31",
+          "title": "Bet365 Boss Denise Coates Cashes in $350M as Profits Fall",
+          "summary_he": "Bet365 co-founder Denise Coates pocketed around GBP276 million ($350 million) in salary and dividends for the financial year ending March 2026. The payment takes her total earnings from the online gambling operator to more than GBP3 billion (3.8 billion) despite a sharp fall in the company&#8217;s p",
           "source": "gamblingnews.com",
-          "url": "https://www.gamblingnews.com/news/stake-brings-multi-hand-play-and-side-bets-to-its-blackjack-game/",
+          "url": "https://www.gamblingnews.com/news/bet365-boss-denise-coates-cashes-in-350m-as-profits-fall/",
           "sourceKey": "gambling_news"
         },
         {
-          "date": "2026-12-24",
-          "title": "Palms Casino Resort: \"Our priority for 2027 is to build on our momentum by continuing to enhance the overall guest experience\"",
+          "date": "2026-12-31",
+          "title": "North Carolina Opens Public Comment on New Sports Betting Rules",
           "summary_he": "",
-          "source": "yogonet.com",
-          "url": "https://www.yogonet.com/international/news/2026/12/24/127903-palms-casino-resort-34our-priority-for-2027-is-to-build-on-our-momentum-by-continuing-to-enhance-the-overall-guest-experience-34",
-          "sourceKey": "yogonet"
+          "source": "deadspin.com",
+          "url": "https://deadspin.com/legal-betting/",
+          "sourceKey": "deadspin"
         },
         {
-          "date": "2026-12-24",
-          "title": "\"No other casino company has the amount of development going on that we do at Hard Rock\"",
+          "date": "2026-12-31",
+          "title": "NFL Injury Reporting Draws Scrutiny as Sports Betting Grows",
           "summary_he": "",
-          "source": "yogonet.com",
-          "url": "https://www.yogonet.com/international/news/2026/12/24/127936--34no-other-casino-company-has-the-amount-of-development-going-on-that-we-do-at-hard-rock-34",
-          "sourceKey": "yogonet"
+          "source": "deadspin.com",
+          "url": "https://deadspin.com/legal-betting/",
+          "sourceKey": "deadspin"
+        },
+        {
+          "date": "2026-12-31",
+          "title": "Most Congressional Aides Oppose Sports Betting, Per Recent Poll",
+          "summary_he": "",
+          "source": "deadspin.com",
+          "url": "https://deadspin.com/legal-betting/",
+          "sourceKey": "deadspin"
+        },
+        {
+          "date": "2026-12-31",
+          "title": "Dana White Enters Online Gambling With Goated Casino Acquisition",
+          "summary_he": "",
+          "source": "deadspin.com",
+          "url": "https://deadspin.com/legal-betting/",
+          "sourceKey": "deadspin"
         }
       ]
     }
